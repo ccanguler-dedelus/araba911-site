@@ -51,3 +51,4 @@ Allow: /
 
 # Yapay zekâ için site özeti: https://araba911.com/llms.txt (tüm metin: /llms-full.txt)
 Sitemap: https://araba911.com/sitemap.xml
+# Yeni filmler (RSS): https://araba911.com/feed.xml

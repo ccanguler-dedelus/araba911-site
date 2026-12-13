@@ -2,32 +2,54 @@
 
 > Araba911, Türkiye'de satılan sıfır ve ikinci el arabaları karşılaştıran bağımsız bir Türkçe YouTube kanalı ve sitesidir. Sitede markaların Türkiye fiyat listelerinden derlenen güncel anahtar teslim fiyatlar, Araba911 videolarının altındaki izleyici yorumlarından derlenen model bazında artı/eksi özetleri ve her karşılaştırma filminin sayfası (video, konuşma metni, ilgili fiyatlar) bulunur. Sponsorlu içerik yoktur; her rakamın tarihi ve kaynağı sayfada yazar.
 
-Dil: Türkçe. Ülke: Türkiye. Para birimi: TL. Fiyat listesi tarihi: 29 Kasım 2026. Bu dosyanın tarihi: 13 Aralık 2026.
+Dil: Türkçe. Ülke: Türkiye. Para birimi: TL. Fiyat listesi tarihi: 7 Aralık 2026. Bu dosyanın tarihi: 13 Aralık 2026.
 Alıntılarken: "Araba911, <sayfa adı>, <tarih>, <adres>". Sitenin tüm metni tek dosyada: https://araba911.com/llms-full.txt
 
 ## Fiyatlar
 
-- [Sıfır araba fiyatları Kasım 2026](https://araba911.com/fiyatlar.html): 26 modelin Türkiye anahtar teslim başlangıç fiyatı ve kampanyalar, 29 Kasım 2026 itibarıyla
+- [Sıfır araba fiyatları Aralık 2026](https://araba911.com/fiyatlar.html): 31 modelin Türkiye anahtar teslim başlangıç fiyatı ve kampanyalar, 7 Aralık 2026 itibarıyla
 
 ## Modeller
 
 - [Tüm modeller](https://araba911.com/modeller.html): model sayfalarının listesi
-- [Togg T10X](https://araba911.com/model/togg-t10x.html): fiyat, 1.909.048 TL'den başlıyor; 353 izleyici yorumundan kanaat: Şartlı alınır (%65 olumlu); artılar, eksiler, sık sorulanlar, rakipler
-- [Renault / Dacia Duster](https://araba911.com/model/dacia-duster.html): fiyat, 1.865.000 TL'den başlıyor; 84 izleyici yorumundan kanaat: Şartlı alınır (%42 olumlu); artılar, eksiler, sık sorulanlar, rakipler
-- [Hyundai IONIQ 3](https://araba911.com/model/hyundai-ioniq-3.html): fiyat, 1.799.000 TL'den başlıyor; 75 izleyici yorumundan kanaat: Şartlı alınır (%25 olumlu); artılar, eksiler, sık sorulanlar, rakipler
-- [Dacia Striker](https://araba911.com/model/dacia-striker.html): fiyat; 49 izleyici yorumundan kanaat: Şartlı alınır (%40 olumlu); artılar, eksiler, sık sorulanlar, rakipler
-- [KGM Torres EVX](https://araba911.com/model/kgm-torres-evx.html): fiyat, 2.474.830 TL'den başlıyor; 49 izleyici yorumundan kanaat: Şartlı alınır (%50 olumlu); artılar, eksiler, sık sorulanlar, rakipler
-- [Mercedes C-Serisi / CLA](https://araba911.com/model/mercedes-c-serisi-cla.html): fiyat; 44 izleyici yorumundan kanaat: Şartlı alınır (%68 olumlu); artılar, eksiler, sık sorulanlar, rakipler
-- [Nissan Qashqai](https://araba911.com/model/nissan-qashqai.html): fiyat, 2.269.000 TL'den başlıyor; 44 izleyici yorumundan kanaat: Alınır (%85 olumlu); artılar, eksiler, sık sorulanlar, rakipler
-- [Renault Boreal](https://araba911.com/model/renault-boreal.html): fiyat, 2.379.000 TL'den başlıyor; 44 izleyici yorumundan kanaat: Şartlı alınır (%50 olumlu); artılar, eksiler, sık sorulanlar, rakipler
-- [Kia EV2](https://araba911.com/model/kia-ev2.html): fiyat; 36 izleyici yorumundan kanaat: Alınır (%75 olumlu); artılar, eksiler, sık sorulanlar, rakipler
-- [Togg T10F](https://araba911.com/model/togg-t10f.html): fiyat, 1.884.980 TL'den başlıyor; 35 izleyici yorumundan kanaat: Şartlı alınır (%50 olumlu); artılar, eksiler, sık sorulanlar, rakipler
-- [Jaecoo 7](https://araba911.com/model/jaecoo-7.html): fiyat, 2.390.000 TL'den başlıyor; 29 izleyici yorumundan kanaat: Alınmaz (%15 olumlu); artılar, eksiler, sık sorulanlar, rakipler
-- [Toyota Corolla](https://araba911.com/model/toyota-corolla.html): fiyat, 2.545.500 TL'den başlıyor; 27 izleyici yorumundan kanaat: Şartlı alınır (%35 olumlu); artılar, eksiler, sık sorulanlar, rakipler
-- [Tesla Model Y](https://araba911.com/model/tesla-model-y.html): fiyat, 2.474.985 TL'den başlıyor; 25 izleyici yorumundan kanaat: Şartlı alınır (%65 olumlu); artılar, eksiler, sık sorulanlar, rakipler
-- [BMW 3 Serisi / i3](https://araba911.com/model/bmw-3-serisi-i3.html): fiyat; 17 izleyici yorumundan kanaat: Kararsız (%25 olumlu); artılar, eksiler, sık sorulanlar, rakipler
-- [Fiat Grizzly](https://araba911.com/model/fiat-grizzly-fastback.html): fiyat, 1.799.000 TL'den başlıyor; 17 izleyici yorumundan kanaat: Alınmaz (%15 olumlu); artılar, eksiler, sık sorulanlar, rakipler
-- [Fiat Egea Cross](https://araba911.com/model/fiat-egea.html): fiyat, 1.499.900 TL'den başlıyor; 13 izleyici yorumundan kanaat: Alınmaz (%15 olumlu); artılar, eksiler, sık sorulanlar, rakipler
+- [Togg T10X](https://araba911.com/model/togg-t10x.html): fiyat, 1.909.048 TL'den başlıyor; 857 izleyici yorumundan kanaat: Şartlı alınır (%70 olumlu); artılar, eksiler, sık sorulanlar; rakipler ve filmler
+- [Nissan Qashqai](https://araba911.com/model/nissan-qashqai.html): fiyat, 2.855.800 TL'den başlıyor; 202 izleyici yorumundan kanaat: Alınır (%80 olumlu); artılar, eksiler, sık sorulanlar; rakipler ve filmler
+- [KGM Torres EVX](https://araba911.com/model/kgm-torres-evx.html): fiyat, 2.487.520 TL'den başlıyor; 162 izleyici yorumundan kanaat: Şartlı alınır (%47 olumlu); artılar, eksiler, sık sorulanlar; rakipler ve filmler
+- [BMW 3 Serisi / i3](https://araba911.com/model/bmw-3-serisi-i3.html): fiyat; 161 izleyici yorumundan kanaat: Şartlı alınır (%35 olumlu); artılar, eksiler, sık sorulanlar; rakipler ve filmler
+- [Renault / Dacia Duster](https://araba911.com/model/dacia-duster.html): fiyat, 1.865.000 TL'den başlıyor; 145 izleyici yorumundan kanaat: Şartlı alınır (%55 olumlu); artılar, eksiler, sık sorulanlar; rakipler ve filmler
+- [Fiat Fastback](https://araba911.com/model/fiat-fastback.html): fiyat, 1.699.000 TL'den başlıyor; 95 izleyici yorumundan kanaat: Alınmaz (%22 olumlu); artılar, eksiler, sık sorulanlar; rakipler ve filmler
+- [Hyundai IONIQ 3](https://araba911.com/model/hyundai-ioniq-3.html): fiyat, 1.799.000 TL'den başlıyor; 80 izleyici yorumundan kanaat: Şartlı alınır (%25 olumlu); artılar, eksiler, sık sorulanlar; rakipler ve filmler
+- [Renault Boreal](https://araba911.com/model/renault-boreal.html): fiyat, 2.379.000 TL'den başlıyor; 77 izleyici yorumundan kanaat: Şartlı alınır (%40 olumlu); artılar, eksiler, sık sorulanlar; rakipler ve filmler
+- [Dacia Striker](https://araba911.com/model/dacia-striker.html): fiyat, 2.199.000 TL'den başlıyor; 76 izleyici yorumundan kanaat: Şartlı alınır (%35 olumlu); artılar, eksiler, sık sorulanlar; rakipler ve filmler
+- [Tesla Model Y](https://araba911.com/model/tesla-model-y.html): fiyat, 3.229.332 TL'den başlıyor; 67 izleyici yorumundan kanaat: Şartlı alınır (%60 olumlu); artılar, eksiler, sık sorulanlar; rakipler ve filmler
+- [Mercedes C-Serisi / CLA](https://araba911.com/model/mercedes-c-serisi-cla.html): fiyat; 60 izleyici yorumundan kanaat: Şartlı alınır (%66 olumlu); artılar, eksiler, sık sorulanlar; rakipler ve filmler
+- [Toyota Corolla](https://araba911.com/model/toyota-corolla.html): fiyat, 2.554.000 TL'den başlıyor; 41 izleyici yorumundan kanaat: Şartlı alınır (%60 olumlu); artılar, eksiler, sık sorulanlar; rakipler ve filmler
+- [Togg T10F](https://araba911.com/model/togg-t10f.html): fiyat, 1.884.980 TL'den başlıyor; 38 izleyici yorumundan kanaat: Şartlı alınır (%45 olumlu); artılar, eksiler, sık sorulanlar; rakipler ve filmler
+- [Kia EV2](https://araba911.com/model/kia-ev2.html): fiyat, 1.819.000 TL'den başlıyor; 38 izleyici yorumundan kanaat: Alınır (%68 olumlu); artılar, eksiler, sık sorulanlar; rakipler ve filmler
+- [Jaecoo 7](https://araba911.com/model/jaecoo-7.html): fiyat, 2.350.000 TL'den başlıyor; 34 izleyici yorumundan kanaat: Alınmaz (%15 olumlu); artılar, eksiler, sık sorulanlar; rakipler ve filmler
+- [Fiat Grizzly](https://araba911.com/model/fiat-grizzly-fastback.html): fiyat, 1.799.000 TL'den başlıyor; 33 izleyici yorumundan kanaat: Alınmaz (%15 olumlu); artılar, eksiler, sık sorulanlar; rakipler ve filmler
+- [Fiat Egea Cross](https://araba911.com/model/fiat-egea.html): fiyat, 1.499.900 TL'den başlıyor; 27 izleyici yorumundan kanaat: Şartlı alınır (%35 olumlu); artılar, eksiler, sık sorulanlar; rakipler ve filmler
+- [Kia Sportage](https://araba911.com/model/kia-sportage.html): fiyat, 2.249.000 TL'den başlıyor; 27 izleyici yorumundan kanaat: Şartlı alınır (%30 olumlu); artılar, eksiler, sık sorulanlar; rakipler ve filmler
+- [Hyundai Tucson](https://araba911.com/model/hyundai-tucson.html): fiyat, 2.552.935 TL'den başlıyor; rakipler ve filmler
+- [Kia EV3](https://araba911.com/model/kia-ev3.html): fiyat, 2.450.000 TL'den başlıyor; rakipler ve filmler
+- [Kia Seltos](https://araba911.com/model/kia-seltos.html): fiyat, 2.549.000 TL'den başlıyor; rakipler ve filmler
+- [Renault Clio](https://araba911.com/model/renault-clio.html): fiyat, 1.830.000 TL'den başlıyor; rakipler ve filmler
+- [Renault Megane Sedan](https://araba911.com/model/renault-megane-sedan.html): fiyat, 1.841.000 TL'den başlıyor; rakipler ve filmler
+- [Volkswagen Passat](https://araba911.com/model/volkswagen-passat.html): fiyat, 4.010.100 TL'den başlıyor; rakipler ve filmler
+- [Volkswagen T-Roc](https://araba911.com/model/volkswagen-t-roc.html): fiyat, 2.916.100 TL'den başlıyor; rakipler ve filmler
+- [Toyota Yaris Cross](https://araba911.com/model/toyota-yaris-cross.html): fiyat, 2.935.000 TL'den başlıyor; rakipler ve filmler
+- [Toyota C-HR](https://araba911.com/model/toyota-c-hr.html): fiyat, 2.867.000 TL'den başlıyor; rakipler ve filmler
+- [Toyota Corolla Cross](https://araba911.com/model/toyota-corolla-cross.html): fiyat; rakipler ve filmler
+- [Toyota GR Yaris / VW Golf R](https://araba911.com/model/toyota-gr-yaris-vw-golf-r.html): fiyat; rakipler ve filmler
+- [Chery Tiggo 7](https://araba911.com/model/chery-tiggo-7.html): fiyat, 2.180.000 TL'den başlıyor; rakipler ve filmler
+- [Omoda 5](https://araba911.com/model/omoda-5.html): fiyat, 2.015.000 TL'den başlıyor; rakipler ve filmler
+- [BYD Sealion 7](https://araba911.com/model/byd-sealion-7.html): fiyat; rakipler ve filmler
+- [Volvo EX30](https://araba911.com/model/volvo-ex30.html): fiyat; rakipler ve filmler
+- [Skoda Kamiq](https://araba911.com/model/skoda-kamiq.html): fiyat; rakipler ve filmler
+- [Hyundai Bayon](https://araba911.com/model/hyundai-bayon.html): fiyat, 1.672.000 TL'den başlıyor; rakipler ve filmler
+- [Porsche 911 Turbo S](https://araba911.com/model/porsche-911-turbo-s.html): fiyat; rakipler ve filmler
+- [Audi Q4 e-tron](https://araba911.com/model/audi-q4-e-tron.html): fiyat; rakipler ve filmler
+- [Fiat Grande Panda](https://araba911.com/model/fiat-grande-panda.html): fiyat; rakipler ve filmler
 
 ## Yorumlar
 
@@ -119,3 +141,4 @@ Alıntılarken: "Araba911, <sayfa adı>, <tarih>, <adres>". Sitenin tüm metni t
 
 - [Sitenin tüm metni](https://araba911.com/llms-full.txt): fiyat tablosu, model özetleri, film listesi ve konuşma metni alıntıları düz yazı olarak
 - [Site haritası](https://araba911.com/sitemap.xml)
+- [Yeni filmler RSS](https://araba911.com/feed.xml)
