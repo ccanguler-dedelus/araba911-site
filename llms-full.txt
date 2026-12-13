@@ -1,0 +1,611 @@
+# Araba911: sitenin tüm metni
+
+> Araba911, Türkiye'de satılan sıfır ve ikinci el arabaları karşılaştıran bağımsız bir Türkçe YouTube kanalı ve sitesidir. Sitede markaların Türkiye fiyat listelerinden derlenen güncel anahtar teslim fiyatlar, Araba911 videolarının altındaki izleyici yorumlarından derlenen model bazında artı/eksi özetleri ve her karşılaştırma filminin sayfası (video, konuşma metni, ilgili fiyatlar) bulunur. Sponsorlu içerik yoktur; her rakamın tarihi ve kaynağı sayfada yazar.
+
+Kaynak: https://araba911.com · Bu dosyanın tarihi: 13 Aralık 2026 · Alıntı: "Araba911, <sayfa adı>, <tarih>, <adres>"
+
+## Sıfır araba fiyatları Kasım 2026
+
+Adres: https://araba911.com/fiyatlar.html · Liste tarihi: 29 Kasım 2026
+
+Markaların Kasım 2026 Türkiye fiyat listelerinden (marka sitesi ve fiyat listesini yayımlayan haber siteleri), en ucuz donanımın anahtar teslim liste fiyatı. Kampanya fiyatı ayrıca yazılı. Bayiye göre değişebilir; almadan önce markanın sitesine bakın.
+
+| Marka | Model | Başlangıç (anahtar teslim) | En üst donanım | Kampanya |
+|---|---|---|---|---|
+| Fiat | Egea Sedan | 1.499.900 TL | 2.090.900 TL | Nakit 1.449.900 TL'den (üretim bitti, stoktan) |
+| Fiat | Fastback | 1.699.000 TL | 2.099.000 TL | Lansman fiyatı 1.499.000 TL'den |
+| Hyundai | IONIQ 3 | 1.799.000 TL | 3.220.000 TL | - |
+| Fiat | Grizzly | 1.799.000 TL | 2.199.000 TL | Lansman fiyatı 1.599.000 TL'den |
+| Renault | Clio | 1.830.000 TL | 2.035.000 TL | - |
+| Renault | Megane Sedan | 1.841.000 TL | 2.699.000 TL | - |
+| Dacia | Duster | 1.865.000 TL | 2.920.000 TL | - |
+| Togg | T10F | 1.884.980 TL | 3.217.937 TL | 4More: 1,5 milyon TL 10 ay 0 faiz |
+| Togg | T10X | 1.909.048 TL | 3.218.137 TL | 4More: 1,5 milyon TL 10 ay 0 faiz |
+| Fiat | Egea Cross | 1.990.900 TL | 2.099.900 TL | Nakit 1.890.900 TL'den (stoktan) |
+| Kia | Sportage | 2.249.000 TL | 3.500.000 TL | Kampanyalı 2.139.000 TL'den |
+| Kia | Seltos | 2.249.000 TL | 3.149.000 TL | - |
+| Chery | Tiggo 7 | 2.264.400 TL | - | - |
+| Nissan | Qashqai | 2.269.000 TL | - | - |
+| Omoda | 5 | 2.275.000 TL | - | - |
+| Renault | Boreal | 2.379.000 TL | 3.399.000 TL | Kampanyalı 2.269.000 TL'den |
+| Jaecoo | 7 | 2.390.000 TL | - | - |
+| Kia | EV3 (Long Range) | 2.450.000 TL | 3.790.000 TL | - |
+| KGM | Torres EVX | 2.474.830 TL | - | - |
+| Tesla | Model Y (RWD) | 2.474.985 TL | 4.966.500 TL | - |
+| Toyota | Corolla | 2.545.500 TL | 3.297.500 TL | Kasım kampanyası 1.965.000 TL'den |
+| Hyundai | Tucson | 2.599.000 TL | - | - |
+| Toyota | C-HR Hybrid | 2.859.000 TL | 3.577.000 TL | Kasım kampanyası 2.290.000 TL'den |
+| Volkswagen | T-Roc | 2.916.100 TL | 3.620.100 TL | - |
+| Toyota | Yaris Cross Hybrid | 2.926.000 TL | 3.637.000 TL | Kasım kampanyası 2.545.000 TL'den |
+| Toyota | Corolla Hybrid | 2.968.000 TL | 3.297.000 TL | Kasım kampanyası 2.540.000 TL'den |
+
+## Modeller: fiyat ve izleyici yorumları
+
+### Togg T10X
+
+Adres: https://araba911.com/model/togg-t10x.html · Güncelleme: 13 Aralık 2026
+
+- Fiyat (29 Kasım 2026): Togg T10X anahtar teslim 1.909.048 TL'den, en üst donanım 3.218.137 TL. Kampanya: 4More: 1,5 milyon TL 10 ay 0 faiz
+- İzleyici kanaati: Şartlı alınır (%65 olumlu, 353 yorumdan). Araç kalite ve sürüş açısından beğeniliyor, ancak servis, yedek parça ve yazılım sorunları çözülmeden gönül rahatlığıyla alınamayacağı düşünülüyor.
+- Özet: Togg T10X'i kullananlar sürüş konforundan, yol tutuşundan, performansından ve iç mekân kalitesinden genel olarak memnun. Araç fiyatına göre üst segment hissi veren, verimli bir elektrikli SUV olarak görülüyor. Buna karşılık servis randevularının ve yedek parçanın gecikmesi, yazılım ve elektronik arızalar en sık dile getirilen şikâyetler. Türkiye'deki yüksek fiyat ve Almanya'daki zayıf satış stratejisi de eleştiriliyor.
+- Beğenilenler: Sürüş konforu ve yol tutuşu; Güçlü hızlanma ve performans; Kaliteli iç mekân; Fiyatına göre üst segment hissi; Düşük tüketim ve bakım maliyeti
+- Şikâyet edilenler: Servis ağı yetersiz, randevular uzun; Yedek parça gecikmesi (OBC, TCU gibi); Yazılım, ekran ve elektronik arızalar; Türkiye'de vergiler yüzünden yüksek fiyat; Isı pompası yok, kışın menzil düşüyor
+- Filmler: Almanya'daki Usta Togg'u Lifte Kaldırdı: Altından Ne Çıktı? "Önü Qashqai, Arkası BMW" (https://araba911.com/film/almanya-daki-usta-togg-u-lifte-kaldirdi-altindan-ne-cikti-onu-qashqai.html); Togg T10X mi Kia EV3 mü? Aynı Paraya Kışın 55 Km Fark (2026) (https://araba911.com/film/togg-t10x-mi-kia-ev3-mu-ayni-paraya-kisin-55-km-fark-2026.html); Togg ile Kaza Yaptı, 274.000 TL'yi Cebinden Ödedi: Neden? (2026) (https://araba911.com/film/togg-ile-kaza-yapti-274-000-tl-yi-cebinden-odedi-neden-2026.html); Togg T10X mı Dacia Striker mı? Hangisi Daha Az Yakıyor, Hangisi Sana Uygun (2026) (https://araba911.com/film/togg-t10x-mi-dacia-striker-mi-hangisi-daha-az-yakiyor-hangisi-sana.html); Togg mu Tesla mı KGM Torres mi? Aynı Paraya Hangisi?  Model Y T10X EVX (https://araba911.com/film/togg-mu-tesla-mi-kgm-torres-mi-ayni-paraya-hangisi-model-y-t10x-evx.html); Almanlar Togg'un Kusurlarını Söyledi: Güncelleme Düzeltti mi? | Togg T10X Almanya (2026) (https://araba911.com/film/almanlar-togg-un-kusurlarini-soyledi-guncelleme-duzeltti-mi-togg-t10x.html)
+- Not: yorumlar kullanıcı görüşüdür, test sonucu değildir.
+
+### Renault / Dacia Duster
+
+Adres: https://araba911.com/model/dacia-duster.html · Güncelleme: 13 Aralık 2026
+
+- Fiyat (29 Kasım 2026): Dacia Duster anahtar teslim 1.865.000 TL'den, en üst donanım 2.920.000 TL
+- İzleyici kanaati: Şartlı alınır (%42 olumlu, 84 yorumdan). Kullanıcılar sağlamlık ve şanzıman konusunda olumlu konuşuyor ama yüksek fiyat ve alt paket kalitesi yüzünden ancak pazarlıklı fiyat ve doğru motor-paket seçimiyle öneriliyor.
+- Özet: Duster sahipleri en çok uzun süre sorunsuz kullanımdan, 7 ileri ıslak çift kavramalı EDC şanzımandan ve full hibrit versiyonun düşük yakıt tüketiminden memnun. Öte yandan fiyatın 1,8-1,9 milyon TL bandına çıkması, alt paketlerdeki işçilik ve sert, kalitesiz malzeme sık eleştiriliyor. Bazı izleyiciler aynı paraya Boreal'i ya da Qashqai'yi daha mantıklı buluyor.
+- Beğenilenler: Yıllarca sorunsuz kullanım deneyimleri; 7 ileri ıslak çift kavramalı EDC şanzıman; Full hibritte düşük şehir içi tüketim; 4x4 versiyonla köy yolu ve arazi kabiliyeti; Düşük bakım masrafı
+- Şikâyet edilenler: Fiyat çok yükseldi; Alt paketlerde işçilik zayıf; Sert sürüş ve kalitesiz malzeme hissi; Bazı kullanıcılarda yüksek yakıt ve yağ tüketimi; Boreal ve Qashqai karşısında geride kalıyor
+- Filmler: Boreal mı Duster mı Qashqai mı? Aynı Paraya Hangisi? (2026) (https://araba911.com/film/boreal-mi-duster-mi-qashqai-mi-ayni-paraya-hangisi-2026.html); 4 Ülke Test Etti: Duster mı Qashqai mı? 2026 Karşılaştırma, Aynı 1.3 TCe Motor, 69 Bin Fark (https://araba911.com/film/4-ulke-test-etti-duster-mi-qashqai-mi-2026-karsilastirma-ayni-1-3-tce.html); Yeni Duster'ı Avrupa'da 4 Test Kanalı Sürdü: Çölde, Yağmurda, Otoyolda Ne Dediler? (https://araba911.com/film/yeni-duster-i-avrupa-da-4-test-kanali-surdu-colde-yagmurda-otoyolda-ne.html); Egea Cross mu Duster mı? 2026 Karşılaştırma: Arada 160 Bin Var, Hangisi Alınır? (https://araba911.com/film/egea-cross-mu-duster-mi-2026-karsilastirma-arada-160-bin-var-hangisi.html); Dacia Striker mı, Duster mı, Renault Boreal mı? Hangisi Alınır | Hakem Kararı Şaşırttı (https://araba911.com/film/dacia-striker-mi-duster-mi-renault-boreal-mi-hangisi-alinir-hakem.html)
+- Not: yorumlar kullanıcı görüşüdür, test sonucu değildir.
+
+### Hyundai IONIQ 3
+
+Adres: https://araba911.com/model/hyundai-ioniq-3.html · Güncelleme: 13 Aralık 2026
+
+- Fiyat (29 Kasım 2026): Hyundai IONIQ 3 anahtar teslim 1.799.000 TL'den, en üst donanım 3.220.000 TL
+- İzleyici kanaati: Şartlı alınır (%25 olumlu, 75 yorumdan). Araç genel olarak fena bulunmuyor ama mevcut fiyat pahalı görülüyor; fiyatı rakiplerle aynı ya da daha düşük olursa ve evde şarj imkânı varsa tercih edilebileceği düşünülüyor.
+- Özet: İzleyiciler IONIQ 3'ün tasarımını, bagajını ve menzilini kısmen beğeniyor ama en çok fiyatına tepki gösteriyor. Yerli üretim olmasına rağmen yurt dışından çok daha pahalı satılması sert eleştiriliyor. Türkiye paketlerinde donanımın eksik kalması, gerçek menzilin açıklanandan düşük olacağı düşüncesi ve iç hacim ile malzeme kalitesi hakkındaki çelişkili yorumlar da öne çıkıyor; fiyatı gören birçok kişi rakip modellere yöneldiğini söylüyor.
+- Beğenilenler: Geniş bagaj hacmi; Bazılarına göre ferah iç mekân ve arka alan; Cesur, farklı tasarım; Rakiplerine göre iyi menzil; Şehir içi kullanıma uygun
+- Şikâyet edilenler: Yüksek fiyat, yurt dışına göre çok pahalı; Türkiye paketlerinde eksik donanım; Gerçek menzilin açıklanandan düşük olması; Basık kabin ve tartışmalı malzeme kalitesi; Konsoldan kopuk büyük ekran, Tesla'ya benzeyen arka tasarım
+- Filmler: IONIQ 3 mü Torres EVX mi? 2,4 Milyona Elektrikli SUV, Aradaki Fark 125 Bin (2026) (https://araba911.com/film/ioniq-3-mu-torres-evx-mi-2-4-milyona-elektrikli-suv-aradaki-fark-125.html); Corolla Cross Hybrid mi, IONIQ 3 mü? Arada 1,1 Milyon Var, Hangisi Alınır? (https://araba911.com/film/corolla-cross-hybrid-mi-ioniq-3-mu-arada-1-1-milyon-var-hangisi-alinir.html); Grande Panda, EV2, IONIQ 3: 2 Milyona Alınacak Sıfır Arabalar (Ekim 2026) (https://araba911.com/film/grande-panda-ev2-ioniq-3-2-milyona-alinacak-sifir-arabalar-ekim-2026.html); Kia EV2 mi, Hyundai IONIQ 3 mü? Üç Arkadaş Tartışıyor | Aynı Batarya, Aynı Para, Hangisi Alınır? (https://araba911.com/film/kia-ev2-mi-hyundai-ioniq-3-mu-uc-arkadas-tartisiyor-ayni-batarya-ayni.html); Hyundai IONIQ 3 İnceleme: Türkiye Fiyatı 1.799.000 TL | Artıları ve Eksileri, İzmit Üretimi | 4K (https://araba911.com/film/hyundai-ioniq-3-inceleme-turkiye-fiyati-1-799-000-tl-artilari-ve.html)
+- Not: yorumlar kullanıcı görüşüdür, test sonucu değildir.
+
+### Dacia Striker
+
+Adres: https://araba911.com/model/dacia-striker.html · Güncelleme: 13 Aralık 2026
+
+- İzleyici kanaati: Şartlı alınır (%40 olumlu, 49 yorumdan). Çoğu izleyici fiyat 2 milyon TL'nin altında kalırsa almayı düşünüyor, aksi halde Boreal ya da rakipleri tercih edeceğini söylüyor.
+- Özet: İzleyiciler Striker'ı en çok fiyatına göre değerlendiriyor. Başlangıç fiyatı 2 milyon TL'nin altında olursa satacağı düşünülüyor. LPG'li turbo motor ve geniş gövde ilgi çekiyor. Sert plastik iç mekân, 3 silindirli motorun sesi, perdesiz cam tavan ve Boreal'e yakın bir fiyat ise kaygı yaratıyor.
+- Beğenilenler: LPG'li ve turbolu motor seçeneği; LPG ile düşük yakıt maliyeti; Geniş, station wagon benzeri yapı; Uygun fiyatlanırsa iyi fiyat/performans; Dolu donanım paketine ilgi var
+- Şikâyet edilenler: İç mekânda sert plastik kullanımı; 3 silindirli motorun yüksek hızda ses yapma kaygısı; Perdesiz cam tavan yazın sorun olabilir; Fiyatı Boreal'e yaklaşırsa tercih edilmez; Ne sedan ne SUV, kimliği belirsiz bulunuyor
+- Filmler: Togg T10X mı Dacia Striker mı? Hangisi Daha Az Yakıyor, Hangisi Sana Uygun (2026) (https://araba911.com/film/togg-t10x-mi-dacia-striker-mi-hangisi-daha-az-yakiyor-hangisi-sana.html); Dacia Striker mı, Fiat Grizzly mi, VW T-Roc mu? Hangisini Almak Mantıklı (2026) (https://araba911.com/film/dacia-striker-mi-fiat-grizzly-mi-vw-t-roc-mu-hangisini-almak-mantikli.html); Dacia Striker 3 Silindir mi 4 Silindir mi? 1.2 Turbo mu 1.8 Hibrit mi? Hangisi Alınır (2026) (https://araba911.com/film/dacia-striker-3-silindir-mi-4-silindir-mi-1-2-turbo-mu-1-8-hibrit-mi.html); Dacia Striker İnceleme: Türkiye Fiyatı, Bagaj ve Arka Koltuk (2026) Bursa'nın Yeni Dacia (https://araba911.com/film/dacia-striker-inceleme-turkiye-fiyati-bagaj-ve-arka-koltuk-2026-bursa.html); Dacia Striker mı, Duster mı, Renault Boreal mı? Hangisi Alınır | Hakem Kararı Şaşırttı (https://araba911.com/film/dacia-striker-mi-duster-mi-renault-boreal-mi-hangisi-alinir-hakem.html); Beklenen Dacia Striker Bu mu? Bursa'da Üretilecek, Fiyatı Ne Olmalı? (https://araba911.com/film/beklenen-dacia-striker-bu-mu-bursa-da-uretilecek-fiyati-ne-olmali.html)
+- Not: yorumlar kullanıcı görüşüdür, test sonucu değildir.
+
+### KGM Torres EVX
+
+Adres: https://araba911.com/model/kgm-torres-evx.html · Güncelleme: 13 Aralık 2026
+
+- Fiyat (29 Kasım 2026): KGM Torres EVX anahtar teslim 2.474.830 TL'den
+- İzleyici kanaati: Şartlı alınır (%50 olumlu, 49 yorumdan). Fiyat-donanım dengesi ve az arıza beğenilse de sürüş kalitesi, teknoloji ve servis konusunda ciddi şikayetler var.
+- Özet: Yorumlarda Torres EVX en çok sorunsuz yazılımı, LFP bataryası, geniş bagajı ve fiyatına göre dolu donanımıyla öne çıkıyor; arıza derdi yaşamak istemeyenler bu modeli tercih ettiklerini söylüyor. Buna karşılık bazı sahipleri sert süspansiyondan, yol tutuş ve rot-kamber ayarı sorunlarından, zayıf yalıtımdan ve yüksek tüketimden şikayet ediyor. Teknolojisinin eski kalması ve servis deneyimi de sık eleştiriliyor.
+- Beğenilenler: Sorunsuz yazılım, az arıza; LFP batarya; Geniş bagaj; Fiyatına göre zengin donanım (koltuk soğutma, sunroof); Yüksek oturuş ve konfor
+- Şikâyet edilenler: Sert süspansiyon ve zayıf yalıtım; Yol tutuş ve rot-kamber ayarı sorunları; Yüksek tüketim, uzun şarj süresi; Eski teknoloji, OTA güncelleme yok; Servis ve ikame araç şikayetleri
+- Filmler: Koreli Usta Torres'i Lifte Kaldırdı: 1 Aylık Araba Altında Ne Var? (https://araba911.com/film/koreli-usta-torres-i-lifte-kaldirdi-1-aylik-araba-altinda-ne-var.html); Togg mu Tesla mı KGM Torres mi? Aynı Paraya Hangisi?  Model Y T10X EVX (https://araba911.com/film/togg-mu-tesla-mi-kgm-torres-mi-ayni-paraya-hangisi-model-y-t10x-evx.html); Togg T10X mi KGM Torres EVX mi? Aynı Para: 839 Litre Bagaj mı, Arkadan İtiş mi? (2026) (https://araba911.com/film/togg-t10x-mi-kgm-torres-evx-mi-ayni-para-839-litre-bagaj-mi-arkadan.html); IONIQ 3 mü Torres EVX mi? 2,4 Milyona Elektrikli SUV, Aradaki Fark 125 Bin (2026) (https://araba911.com/film/ioniq-3-mu-torres-evx-mi-2-4-milyona-elektrikli-suv-aradaki-fark-125.html); KGM Torres EVX mi, Tesla Model Y mi? Almanlar Test Etti: Arada 155 Lira (2026) (https://araba911.com/film/almanlar-test-etti-kgm-torres-evx-mi-tesla-model-y-mi-arada-155-lira.html); Togg T10X V2 Uzun Menzil mi, KGM Torres EVX mi? 839 Litre Bagaj, Hakem Kararı (2026) (https://araba911.com/film/togg-t10x-mi-kgm-torres-evx-mi-ayni-para-839-litre-bagaj-hakem-karari.html)
+- Not: yorumlar kullanıcı görüşüdür, test sonucu değildir.
+
+### Mercedes C-Serisi / CLA
+
+Adres: https://araba911.com/model/mercedes-c-serisi-cla.html · Güncelleme: 13 Aralık 2026
+
+- İzleyici kanaati: Şartlı alınır (%68 olumlu, 44 yorumdan). Kalitesi ve konforu beğeniliyor ama fiyatı birçok izleyiciye fazla geliyor.
+- Özet: Yorumların çoğu Togg karşılaştırması etrafında dönüyor. Mercedes C-Serisi / CLA hakkında görüş bildirenler daha çok konforu, iç tasarımı, menzili ve marka kalitesini öne çıkarıyor. En sık eleştiri yüksek fiyat; bazı izleyiciler aynı paraya başka seçenekleri ya da bir üst model olan GLC'yi düşünebileceğini söylüyor.
+- Beğenilenler: Yüksek konfor; Beğenilen iç tasarım; Uzun menzil ve iyi aerodinamik; Güçlü marka itibarı ve kalite algısı; Üst segment hissi
+- Şikâyet edilenler: Yüksek fiyat; Fiyatına göre değeri tartışmalı; Açılır cam tavan yok; Aküyle ilgili kaygılar
+- Filmler: Elektrikli Mercedes C 6,36 Milyon TL: 762 km Gerçek mi? Artıları ve Eksileri (2026) (https://araba911.com/film/elektrikli-mercedes-c-6-36-milyon-tl-762-km-gercek-mi-artilari-ve.html); Almanlar Togg T10X mi, Mercedes GLC mi? Arada 3,8 Milyon Var, Hangisi Alınır? (https://araba911.com/film/almanlar-togg-t10x-mi-mercedes-glc-mi-arada-3-8-milyon-var-hangisi.html); Togg T10X mi Mercedes CLA mı? Aynı Alman İkisini de Sürdü: 3-2 | Almanlar Ne Diyor (https://araba911.com/film/togg-t10x-mi-mercedes-cla-mi-ayni-alman-ikisini-de-surdu-3-2-almanlar.html); Elektrikli Mercedes C mi, BMW i3 mü? Arada 150 km Var, Hangisi Alınır? (https://araba911.com/film/elektrikli-mercedes-c-mi-bmw-i3-mu-arada-150-km-var-hangisi-alinir.html)
+- Not: yorumlar kullanıcı görüşüdür, test sonucu değildir.
+
+### Nissan Qashqai
+
+Adres: https://araba911.com/model/nissan-qashqai.html · Güncelleme: 13 Aralık 2026
+
+- Fiyat (29 Kasım 2026): Nissan Qashqai anahtar teslim 2.269.000 TL'den
+- İzleyici kanaati: Alınır (%85 olumlu, 44 yorumdan). Qashqai hakkında görüş bildirenlerin neredeyse tamamı güvenilirliğini ve kalitesini öne çıkarıp aracı tavsiye ediyor.
+- Özet: Qashqai hakkındaki yorumlar az ama büyük çoğunluğu olumlu. Kullanıcılar özellikle 1.3 motorun yıllarca sorunsuz çalıştığını, aracın modern ve kaliteli göründüğünü ve Duster'a göre belirgin şekilde üstün olduğunu söylüyor. Eleştiri olarak motor, şanzıman ve platformun Renault ile ortak olduğu hatırlatılıyor.
+- Beğenilenler: 1.3 motor uzun süre sorunsuz; Modern ve kaliteli görünüm; Duster'dan belirgin şekilde üstün; Fiyat farkına değer bulunuyor
+- Şikâyet edilenler: Motor, şanzıman ve platform Renault ile ortak; Duster'a göre daha pahalı
+- Filmler: Almanya'daki Usta Togg'u Lifte Kaldırdı: Altından Ne Çıktı? "Önü Qashqai, Arkası BMW" (https://araba911.com/film/almanya-daki-usta-togg-u-lifte-kaldirdi-altindan-ne-cikti-onu-qashqai.html); Boreal mı Duster mı Qashqai mı? Aynı Paraya Hangisi? (2026) (https://araba911.com/film/boreal-mi-duster-mi-qashqai-mi-ayni-paraya-hangisi-2026.html); 4 Ülke Test Etti: Duster mı Qashqai mı? 2026 Karşılaştırma, Aynı 1.3 TCe Motor, 69 Bin Fark (https://araba911.com/film/4-ulke-test-etti-duster-mi-qashqai-mi-2026-karsilastirma-ayni-1-3-tce.html)
+- Not: yorumlar kullanıcı görüşüdür, test sonucu değildir.
+
+### Renault Boreal
+
+Adres: https://araba911.com/model/renault-boreal.html · Güncelleme: 13 Aralık 2026
+
+- Fiyat (29 Kasım 2026): Renault Boreal anahtar teslim 2.379.000 TL'den, en üst donanım 3.399.000 TL. Kampanya: Kampanyalı 2.269.000 TL'den
+- İzleyici kanaati: Şartlı alınır (%50 olumlu, 44 yorumdan). Üst paketlerin kalitesi ve donanımı beğeniliyor, ama yüksek fiyat ve alt paketlerdeki işçilik sorunları alıcıyı paket seçiminde dikkatli olmaya zorluyor.
+- Özet: Yorumcular Boreal'i aynı gruptaki Striker ve Duster'dan daha kaliteli, daha donanımlı ve bagajı daha geniş buluyor. Motoru ve şanzımanı da beğeniliyor. Buna karşılık fiyatı yüksek bulunuyor, alt paketlerdeki işçilik ve EDC şanzımanın servis sorunları eleştiriliyor. Görüşler ikiye bölünmüş, tercih fiyata ve paket seçimine göre değişiyor.
+- Beğenilenler: Geniş bagaj; Üst paketlerde zengin donanım; Motor ve şanzıman uyumlu; İç kalitesi Striker ve Duster'dan yüksek; Alanlar memnun olduğunu söylüyor
+- Şikâyet edilenler: Fiyatı yüksek; Alt paketlerde işçilik zayıf; İşçilik hatası şikayetleri; EDC şanzımanda servis sorunları; Rakiplerine göre fiyatına değer mi tartışmalı
+- Filmler: Boreal mı Duster mı Qashqai mı? Aynı Paraya Hangisi? (2026) (https://araba911.com/film/boreal-mi-duster-mi-qashqai-mi-ayni-paraya-hangisi-2026.html); Renault Boreal İncelemesi: 2,3 Milyona Alınır mı? (https://araba911.com/film/renault-boreal-incelemesi-2-3-milyona-alinir-mi.html); Dacia Striker mı, Duster mı, Renault Boreal mı? Hangisi Alınır | Hakem Kararı Şaşırttı (https://araba911.com/film/dacia-striker-mi-duster-mi-renault-boreal-mi-hangisi-alinir-hakem.html)
+- Not: yorumlar kullanıcı görüşüdür, test sonucu değildir.
+
+### Kia EV2
+
+Adres: https://araba911.com/model/kia-ev2.html · Güncelleme: 13 Aralık 2026
+
+- İzleyici kanaati: Alınır (%75 olumlu, 36 yorumdan). Görüş bildirenlerin büyük kısmı Ioniq 3 yerine EV2'yi alacağını söylüyor, bazıları da almış bile.
+- Özet: İzleyicilerin çoğu, Ioniq 3'ün fiyatı açıklandıktan sonra EV2'yi daha mantıklı seçenek olarak görüyor. Bazıları kapora vermiş, bazıları da satın almış bile. Bütünleşik ekran, donanım ve kabin ferahlığı beğeniliyor. En büyük şikâyet, aracın stokta olmaması ve teslim tarihinin belirsizliği. GT Line paketinin Türkiye'ye gelmemesi de üzüyor.
+- Beğenilenler: Ioniq 3'e göre fiyatı daha mantıklı; Donanımı daha dolu; Kabin Ioniq 3'ten daha ferah; Konsolla bütünleşik, kompakt ekran; Sağlam marka algısı
+- Şikâyet edilenler: Stok yok, teslim tarihi belirsiz; GT Line paketi Türkiye'ye gelmiyor; Ambiyans aydınlatma ve 360 kamera gibi yurt dışı donanımları eksik; Kutu tasarımı ve arka stoplar tartışmalı; Bir izleyiciye göre malzeme, bagaj ve menzilde Ioniq 3 önde
+- Filmler: Grande Panda, EV2, IONIQ 3: 2 Milyona Alınacak Sıfır Arabalar (Ekim 2026) (https://araba911.com/film/grande-panda-ev2-ioniq-3-2-milyona-alinacak-sifir-arabalar-ekim-2026.html); Kia EV2 mi, Hyundai IONIQ 3 mü? Üç Arkadaş Tartışıyor | Aynı Batarya, Aynı Para, Hangisi Alınır? (https://araba911.com/film/kia-ev2-mi-hyundai-ioniq-3-mu-uc-arkadas-tartisiyor-ayni-batarya-ayni.html); Kia EV2 İnceleme: Artıları ve Eksileri | Türkiye Fiyatı, 448 km Menzil, Geniş İç Mekân (https://araba911.com/film/kia-ev2-inceleme-artilari-ve-eksileri-turkiye-fiyati-448-km-menzil.html)
+- Not: yorumlar kullanıcı görüşüdür, test sonucu değildir.
+
+### Togg T10F
+
+Adres: https://araba911.com/model/togg-t10f.html · Güncelleme: 13 Aralık 2026
+
+- Fiyat (29 Kasım 2026): Togg T10F anahtar teslim 1.884.980 TL'den, en üst donanım 3.217.937 TL. Kampanya: 4More: 1,5 milyon TL 10 ay 0 faiz
+- İzleyici kanaati: Şartlı alınır (%50 olumlu, 35 yorumdan). Araç beğeniliyor ama CarPlay eksikliği, şarj hızı, fiyat ve servis sorunları kararı şarta bağlıyor.
+- Özet: İzleyiciler Togg T10F'in tasarımını, rengini ve gerçek kullanımdaki menzilini genel olarak beğeniyor. En sık şikâyet CarPlay ve Android Auto olmaması. Bunu düşük şarj hızı, yüksek fiyat ve ÖTV dilimi, servisteki uzun parça beklemeleri izliyor.
+- Beğenilenler: Kullanıcıların bildirdiği yeterli menzil (yazın 450-550 km); Beğenilen renk ve tasarım; Genel olarak kaliteli bulunması; Kendi yazılım ekosistemini kurma yaklaşımı; Donanımına göre makul görülen fiyat
+- Şikâyet edilenler: CarPlay ve Android Auto yok; Rakiplere göre düşük şarj hızı; Yüksek fiyat ve üst ÖTV dilimine geçmesi; Serviste uzun parça bekleme süresi; Koltuk soğutma, masaj gibi lüks donanımların eksikliği
+- Filmler: Corolla Hybrid mi Togg T10F mi? 8 Soruda Sana Hangisi Uygun (2026) (https://araba911.com/film/corolla-hybrid-mi-togg-t10f-mi-8-soruda-sana-hangisi-uygun-2026.html); Togg T10F Almanya Yorumları: Almanlar T10F İçin Ne Diyor? | Yabancı İnceleme (https://araba911.com/film/togg-t10f-almanya-yorumlari-almanlar-t10f-icin-ne-diyor-yabanci.html); Togg T10F Ayder: 1.885.000 TL'den, Ekim'de %0 Faiz | İnceleme, Fiyat Listesi, Artıları ve Eksileri (https://araba911.com/film/togg-t10f-ayder-1-885-000-tl-den-ekim-de-0-faiz-inceleme-fiyat-listesi.html)
+- Not: yorumlar kullanıcı görüşüdür, test sonucu değildir.
+
+### Jaecoo 7
+
+Adres: https://araba911.com/model/jaecoo-7.html · Güncelleme: 13 Aralık 2026
+
+- Fiyat (29 Kasım 2026): Jaecoo 7 anahtar teslim 2.390.000 TL'den
+- İzleyici kanaati: Alınmaz (%15 olumlu, 29 yorumdan). Yakıt maliyeti ve Çin menşeli araçlara duyulan güvensizlik, sürüş keyfi ve hızlı yakıt ikmali gibi sınırlı övgülerden ağır basıyor.
+- Özet: Yorumların çoğu Jaecoo 7'ye mesafeli. En çok yüksek yakıt maliyeti, Çin menşeli benzinli bir aracın ileride çıkarabileceği bakım ve arıza masrafları eleştiriliyor; açıklanan menzilin gerçek kullanımda tutmayacağı da söyleniyor. Az sayıda izleyici sürüş keyfini ve benzin almanın şarja göre çok daha kısa sürmesini olumlu buluyor.
+- Beğenilenler: Sürüş keyfi beğeniliyor; Benzin birkaç dakikada alınıyor, şarj beklemesi yok; Bir depoyla uzun yol gidebiliyor
+- Şikâyet edilenler: Kilometre başına yakıt maliyeti elektrikliye göre kat kat yüksek; Çin menşeli araçlarda uzun vadeli arıza ve masraf kaygısı; Benzinli motorun bakım ve tamir yükü; Açıklanan menzile şehir içinde ulaşılamayacağı düşüncesi; Kalitesi ve özgünlüğü sorgulanıyor
+- Filmler: Jaecoo 7 mi Togg mu? Jaecoo 7 vs Togg T10X Karşılaştırma 2026: Fiyat, 4x4, Menzil (https://araba911.com/film/jaecoo-7-mi-togg-mu-jaecoo-7-vs-togg-t10x-karsilastirma-2026-fiyat-4x4.html)
+- Not: yorumlar kullanıcı görüşüdür, test sonucu değildir.
+
+### Toyota Corolla
+
+Adres: https://araba911.com/model/toyota-corolla.html · Güncelleme: 13 Aralık 2026
+
+- Fiyat (29 Kasım 2026): Toyota Corolla anahtar teslim 2.545.500 TL'den, en üst donanım 3.297.500 TL. Kampanya: Kasım kampanyası 1.965.000 TL'den
+- Fiyat (29 Kasım 2026): Toyota Corolla Hybrid anahtar teslim 2.968.000 TL'den, en üst donanım 3.297.000 TL. Kampanya: Kasım kampanyası 2.540.000 TL'den
+- İzleyici kanaati: Şartlı alınır (%35 olumlu, 27 yorumdan). Araç ekonomik ve güvenilir bulunuyor, ancak fiyatı birçok izleyiciye göre çok yüksek.
+- Özet: Yorumların çoğu videodaki elektrikli araç kıyaslamasına ve fiyata odaklanıyor. Corolla'nın düşük yakıt tüketimi, ikinci el değerini koruması ve menzil kaygısı yaratmaması beğeniliyor; aracı alan bir kullanıcı da memnun. Buna karşılık yüksek fiyat, finansman yükü ve Türkiye'de eski kasanın satılması sık eleştiriliyor.
+- Beğenilenler: Düşük yakıt tüketimi (100 km'de 3,8–5 litre); İkinci el değerini iyi koruyor; Şarj ve menzil derdi yok; Uzun garanti süresi; Marka güveni
+- Şikâyet edilenler: Fiyatı çok yüksek, vergi yükü ağır; Kredi ile alındığında finansman maliyeti yüksek; Türkiye'de yurt dışındakinden eski kasa satılıyor; Garanti kapsamına güvensizlik; Kısa günlük yolda hibritin avantajı az
+- Filmler: Corolla Hybrid mi Togg T10F mi? 8 Soruda Sana Hangisi Uygun (2026) (https://araba911.com/film/corolla-hybrid-mi-togg-t10f-mi-8-soruda-sana-hangisi-uygun-2026.html); TÜV 2027: 2. Elde Uzak Durun! Clio, Megane, Sandero | En Sorunsuz 8 Araba: Corolla, i20, Golf (https://araba911.com/film/tuv-2027-2-elde-uzak-durun-clio-megane-sandero-en-sorunsuz-8-araba.html); ÖTV İndirimi Teklifi Geçerse Corolla 603 Bin, Egea 442 Bin Ucuzlar! Kimler Alabilir? (2026) (https://araba911.com/film/otv-indirimi-teklifi-gecerse-corolla-603-bin-egea-442-bin-ucuzlar.html); Megane 124 Bin Ucuz Ama Manuel! Otomatikte Corolla 234 Bin Ucuz: Hangisi Alınır? (2026) (https://araba911.com/film/megane-124-bin-ucuz-ama-manuel-otomatikte-corolla-234-bin-ucuz-hangisi.html); Toyota Corolla 2026 Türk mü Amerikan mı? Motor, Donanım Farkları ve ABD Yorumları (https://araba911.com/film/toyota-corolla-2026-turk-mu-amerikan-mi-motor-donanim-farklari-ve-abd.html); Corolla Cross Hybrid mi, IONIQ 3 mü? Arada 1,1 Milyon Var, Hangisi Alınır? (https://araba911.com/film/corolla-cross-hybrid-mi-ioniq-3-mu-arada-1-1-milyon-var-hangisi-alinir.html)
+- Not: yorumlar kullanıcı görüşüdür, test sonucu değildir.
+
+### Tesla Model Y
+
+Adres: https://araba911.com/model/tesla-model-y.html · Güncelleme: 13 Aralık 2026
+
+- Fiyat (29 Kasım 2026): Tesla Model Y (RWD) anahtar teslim 2.474.985 TL'den, en üst donanım 4.966.500 TL
+- İzleyici kanaati: Şartlı alınır (%65 olumlu, 25 yorumdan). Yazılımı ve verimliliği çok beğeniliyor ama yüksek fiyat ve uzun teslim süresi alıcıları düşündürüyor.
+- Özet: Yorumcular Model Y'yi en çok yazılımı, enerji verimliliği ve şarj planlamasının başarısı için övüyor. Araç sahipleri konfor ve teknolojiden memnun. Öte yandan karşılaştırılan premium paketin fiyatı yüksek bulunuyor, uzun teslim süreleri ve iç mekân tasarımı da eleştiriliyor. Konfor ve sürüş yüksekliğinde rakibi daha iyi bulanlar da var.
+- Beğenilenler: Yazılım ve teknolojide önde; Yüksek enerji verimliliği ve iyi ısı yönetimi; Menzil ve şarj tahmini doğru çıkıyor; Akıllı saatle anahtar ve uzaktan kontrol; Sahipleri konfordan memnun
+- Şikâyet edilenler: Premium paket fiyatı çok yüksek; Teslimat 4-5 ay sürüyor, ikinci el fiyatı liste fiyatını aşıyor; İç mekân bazılarınca beğenilmiyor; Konfor ve yükseklikte rakip daha iyi bulunuyor; Bakım maliyeti ve uzun yolda şarj kaygısı
+- Filmler: Almanlar En Ucuz Tesla Model Y Test Etti:534 km Otoyolda 272 km (https://araba911.com/film/almanlar-en-ucuz-tesla-model-y-test-etti-534-km-otoyolda-272-km.html); Togg mu Tesla mı KGM Torres mi? Aynı Paraya Hangisi?  Model Y T10X EVX (https://araba911.com/film/togg-mu-tesla-mi-kgm-torres-mi-ayni-paraya-hangisi-model-y-t10x-evx.html); KGM Torres EVX mi, Tesla Model Y mi? Almanlar Test Etti: Arada 155 Lira (2026) (https://araba911.com/film/almanlar-test-etti-kgm-torres-evx-mi-tesla-model-y-mi-arada-155-lira.html); Togg mu Tesla mı? T10X vs Model Y Kış Menzili | Erzurum'da 375 km, 340 km (https://araba911.com/film/togg-mu-tesla-mi-t10x-vs-model-y-kis-menzili-erzurum-da-375-km-340-km.html)
+- Not: yorumlar kullanıcı görüşüdür, test sonucu değildir.
+
+### BMW 3 Serisi / i3
+
+Adres: https://araba911.com/model/bmw-3-serisi-i3.html · Güncelleme: 13 Aralık 2026
+
+- İzleyici kanaati: Kararsız (%25 olumlu, 17 yorumdan). Menzil ilgi çekiyor ama tasarım, dokunmatik kontroller ve maliyet konusundaki eleştiriler ağır basıyor.
+- Özet: Yeni BMW i3 / 3 Serisi'nde en çok 750-800 km'lik menzil ilgi çekiyor. Bazı izleyiciler onu rakiplerine alternatif olarak görüyor. Buna karşılık dokunmatik klima kontrolleri, dış tasarım ve iç mekân eleştiriliyor. Yüksek fiyat ve vergi de çekince yaratıyor; görüş bildiren yorum sayısı az ve çoğu olumsuz.
+- Beğenilenler: 750-800 km civarı uzun menzil; Rakip elektrikli sedanlara güçlü alternatif; Genel görünümü beğenenler var
+- Şikâyet edilenler: Klima kontrollerinin dokunmatik olması; Dış tasarım beğenilmedi; İç tasarım Mercedes'in gerisinde bulundu; Açılır cam tavan yok; Yüksek fiyat ve vergi
+- Filmler: Almanya'daki Usta Togg'u Lifte Kaldırdı: Altından Ne Çıktı? "Önü Qashqai, Arkası BMW" (https://araba911.com/film/almanya-daki-usta-togg-u-lifte-kaldirdi-altindan-ne-cikti-onu-qashqai.html); 2.500.000 TL: BMW mi, Togg mu? 🤔 2,5 Milyonluk Karar, Bölüm 1 #Shorts (https://araba911.com/film/2-500-000-tl-bmw-mi-togg-mu-2-5-milyonluk-karar-bolum-1-shorts.html); Yeni BMW 3 Serisi mi Elektrikli BMW i3 mü? Benzinli mi Elektrikli mi | Polonyalı İnceledi (https://araba911.com/film/yeni-bmw-3-serisi-mi-elektrikli-bmw-i3-mu-benzinli-mi-elektrikli-mi.html); Yeni BMW i3: Türkiye'ye Kaça Gelir? | İnceleme, Artıları ve Eksileri | 912 km Menzil, 400 kW Şarj (https://araba911.com/film/yeni-bmw-i3-turkiye-ye-kaca-gelir-inceleme-artilari-ve-eksileri-912-km.html); Elektrikli Mercedes C mi, BMW i3 mü? Arada 150 km Var, Hangisi Alınır? (https://araba911.com/film/elektrikli-mercedes-c-mi-bmw-i3-mu-arada-150-km-var-hangisi-alinir.html); Yeni BMW i3 2026 İnceleme: 912 km Menzil, 469 HP, Neue Klasse Tasarım | 4K (https://araba911.com/film/yeni-bmw-i3-2026-inceleme-912-km-menzil-469-hp-neue-klasse-tasarim-4k.html)
+- Not: yorumlar kullanıcı görüşüdür, test sonucu değildir.
+
+### Fiat Grizzly
+
+Adres: https://araba911.com/model/fiat-grizzly-fastback.html · Güncelleme: 13 Aralık 2026
+
+- Fiyat (29 Kasım 2026): Fiat Grizzly anahtar teslim 1.799.000 TL'den, en üst donanım 2.199.000 TL. Kampanya: Lansman fiyatı 1.599.000 TL'den
+- Fiyat (29 Kasım 2026): Fiat Fastback anahtar teslim 1.699.000 TL'den, en üst donanım 2.099.000 TL. Kampanya: Lansman fiyatı 1.499.000 TL'den
+- İzleyici kanaati: Alınmaz (%15 olumlu, 17 yorumdan). Yorumların çoğu motora güvenmiyor ve fiyatın yüksek olmasını bekliyor, olumlu görüşler ise motor ya da fiyat şartına bağlı.
+- Özet: İzleyiciler Fiat Grizzly'ye çoğunlukla şüpheyle bakıyor. En büyük endişe Stellantis'in 3 silindirli 1.2 PureTech motoru ve şanzımanının dayanıklılığı. Fiyat 1,8 milyon TL civarında kalırsa ilgi görebileceği, 2 milyonu geçerse Duster gibi rakiplerin gerisinde kalacağı düşünülüyor.
+- Beğenilenler: Doğru fiyatla iyi satabilir; Triger zincirine geçildiği söyleniyor; Türkiye'de üretilme ihtimali var; Tasarımı yeni ve dikkat çekici
+- Şikâyet edilenler: 1.2 PureTech 3 silindirli motora güven yok; Yağlı triger kayışı endişesi; 100 beygir, rakiplere göre güçsüz; Manuel vites seçeneği yok, otomatik şanzımana şüpheyle bakılıyor; 2 milyon TL üstü fiyat beklentisi
+- Filmler: Dacia Striker mı, Fiat Grizzly mi, VW T-Roc mu? Hangisini Almak Mantıklı (2026) (https://araba911.com/film/dacia-striker-mi-fiat-grizzly-mi-vw-t-roc-mu-hangisini-almak-mantikli.html); Fiat Fastback Hangi Paket Alınır? Icon mu La Prima mı, Manuel mi Hibrit mi (2026) (https://araba911.com/film/fiat-fastback-hangi-paket-alinir-icon-mu-la-prima-mi-manuel-mi-hibrit.html); Fiat Fastback 1.2 Turbo: 3 Silindirli Motora Güvenilir mi? (2026) (https://araba911.com/film/fiat-fastback-3-silindirli-motora-guvenilir-mi-fiat-fastback-in-motoru.html); Fiat Fastback'in İçi Gerçekten Kalitesiz mi? (2026) 1.499.000 TL, Fransız Gazeteci İnceledi (https://araba911.com/film/fiat-fastback-in-ici-gercekten-kalitesiz-mi-2026-1-499-000-tl-fransiz.html); Fiat Fastback mi Grizzly mi? (2026) Türkiye Fiyatı 1.499.000 TL, ÖTV Hesabı, Bagaj, Arka Koltuk (https://araba911.com/film/fiat-fastback-mi-grizzly-mi-2026-turkiye-fiyati-1-499-000-tl-otv.html); Egea'nın Yerine mi? Yeni Fiat Grizzly ve Grizzly Fastback: 608 Litre Bagaj, 20 Bin Euro (https://araba911.com/film/egea-nin-yerine-mi-yeni-fiat-grizzly-ve-grizzly-fastback-608-litre.html)
+- Not: yorumlar kullanıcı görüşüdür, test sonucu değildir.
+
+### Fiat Egea Cross
+
+Adres: https://araba911.com/model/fiat-egea.html · Güncelleme: 13 Aralık 2026
+
+- Fiyat (29 Kasım 2026): Fiat Egea Sedan anahtar teslim 1.499.900 TL'den, en üst donanım 2.090.900 TL. Kampanya: Nakit 1.449.900 TL'den (üretim bitti, stoktan)
+- Fiyat (29 Kasım 2026): Fiat Egea Cross anahtar teslim 1.990.900 TL'den, en üst donanım 2.099.900 TL. Kampanya: Nakit 1.890.900 TL'den (stoktan)
+- İzleyici kanaati: Alınmaz (%15 olumlu, 13 yorumdan). İzleyicilerin çoğu 1.2 PureTech motora güvenmiyor ve fiyatı yüksek buluyor; ancak bazıları motor değişirse alınabileceğini söylüyor.
+- Özet: Yorumların çoğu yeni Egea Cross'ta 1.2 PureTech üç silindirli motor ve yağlı triger kayışı kullanılmasına tepkili. İzleyiciler, Fiat'ın sağlam motor imajını kaybedeceğini düşünüyor; şanzıman ve Türkiye fiyatı da eleştiriliyor. Mevcut 1.5 hibrit sahibi bir izleyici ise otoyol performansından ve yakıt tüketiminden memnun.
+- Beğenilenler: 1.5 hibrit otoyolda güçlü ve sollamada rahat; Yakıt tüketimi verimli; Zincirli trigere geçildiği belirtiliyor; Türkiye'de üretilme ihtimali
+- Şikâyet edilenler: 1.2 PureTech üç silindirli motora güvensizlik; Yağlı triger kayışı endişesi; Kapalı kutu şanzımana çekince; Türkiye fiyatı yüksek bulunuyor; Dört silindirli ya da dizel seçenek yok
+- Filmler: ÖTV İndirimi Teklifi Geçerse Corolla 603 Bin, Egea 442 Bin Ucuzlar! Kimler Alabilir? (2026) (https://araba911.com/film/otv-indirimi-teklifi-gecerse-corolla-603-bin-egea-442-bin-ucuzlar.html); Egea Cross mu Duster mı? 2026 Karşılaştırma: Arada 160 Bin Var, Hangisi Alınır? (https://araba911.com/film/egea-cross-mu-duster-mi-2026-karsilastirma-arada-160-bin-var-hangisi.html); Egea'nın Yerine mi? Yeni Fiat Grizzly ve Grizzly Fastback: 608 Litre Bagaj, 20 Bin Euro (https://araba911.com/film/egea-nin-yerine-mi-yeni-fiat-grizzly-ve-grizzly-fastback-608-litre.html)
+- Not: yorumlar kullanıcı görüşüdür, test sonucu değildir.
+
+## Filmler
+
+### Koreli Usta Torres'i Lifte Kaldırdı: 1 Aylık Araba Altında Ne Var?
+
+Sayfa: https://araba911.com/film/koreli-usta-torres-i-lifte-kaldirdi-1-aylik-araba-altinda-ne-var.html · YouTube: https://www.youtube.com/watch?v=pkgKWV9e8ZE · Yayın: 11 Aralık 2026 · Süre: 12:50 dk
+Fiyatlar (29 Kasım 2026): KGM Torres EVX 2.474.830 TL'den
+
+### Almanya'daki Usta Togg'u Lifte Kaldırdı: Altından Ne Çıktı? "Önü Qashqai, Arkası BMW"
+
+Sayfa: https://araba911.com/film/almanya-daki-usta-togg-u-lifte-kaldirdi-altindan-ne-cikti-onu-qashqai.html · YouTube: https://www.youtube.com/watch?v=BjPWqPhRF0A · Yayın: 8 Aralık 2026 · Süre: 8:26 dk
+Fiyatlar (29 Kasım 2026): Togg T10X 1.909.048 TL'den; Nissan Qashqai 2.269.000 TL'den
+
+### Almanlar En Ucuz Tesla Model Y Test Etti:534 km Otoyolda 272 km
+
+Sayfa: https://araba911.com/film/almanlar-en-ucuz-tesla-model-y-test-etti-534-km-otoyolda-272-km.html · YouTube: https://www.youtube.com/watch?v=s2KCGnjKTzs · Yayın: 6 Aralık 2026 · Süre: 14:35 dk
+Fiyatlar (29 Kasım 2026): Tesla Model Y (RWD) 2.474.985 TL'den
+
+### Togg T10X mi Kia EV3 mü? Aynı Paraya Kışın 55 Km Fark (2026)
+
+Sayfa: https://araba911.com/film/togg-t10x-mi-kia-ev3-mu-ayni-paraya-kisin-55-km-fark-2026.html · YouTube: https://www.youtube.com/watch?v=v-j2p2LYTro · Yayın: 6 Aralık 2026 · Süre: 8:35 dk
+Fiyatlar (29 Kasım 2026): Togg T10X 1.909.048 TL'den; Kia EV3 (Long Range) 2.450.000 TL'den
+
+### Togg ile Kaza Yaptı, 274.000 TL'yi Cebinden Ödedi: Neden? (2026)
+
+Sayfa: https://araba911.com/film/togg-ile-kaza-yapti-274-000-tl-yi-cebinden-odedi-neden-2026.html · YouTube: https://www.youtube.com/watch?v=-0yyopoD1TM · Yayın: 5 Aralık 2026 · Süre: 8:24 dk
+Fiyatlar (29 Kasım 2026): Togg T10X 1.909.048 TL'den
+
+### Togg T10X mı Dacia Striker mı? Hangisi Daha Az Yakıyor, Hangisi Sana Uygun (2026)
+
+Sayfa: https://araba911.com/film/togg-t10x-mi-dacia-striker-mi-hangisi-daha-az-yakiyor-hangisi-sana.html · YouTube: https://www.youtube.com/watch?v=Q_qs2B3lfFI · Yayın: 5 Aralık 2026 · Süre: 9:28 dk
+Fiyatlar (29 Kasım 2026): Togg T10X 1.909.048 TL'den
+
+### Dacia Striker mı, Fiat Grizzly mi, VW T-Roc mu? Hangisini Almak Mantıklı (2026)
+
+Sayfa: https://araba911.com/film/dacia-striker-mi-fiat-grizzly-mi-vw-t-roc-mu-hangisini-almak-mantikli.html · YouTube: https://www.youtube.com/watch?v=haPyamiLo3k · Yayın: 4 Aralık 2026 · Süre: 8:42 dk
+Fiyatlar (29 Kasım 2026): Volkswagen T-Roc 2.916.100 TL'den; Fiat Grizzly 1.799.000 TL'den
+
+### Fiat Fastback Hangi Paket Alınır? Icon mu La Prima mı, Manuel mi Hibrit mi (2026)
+
+Sayfa: https://araba911.com/film/fiat-fastback-hangi-paket-alinir-icon-mu-la-prima-mi-manuel-mi-hibrit.html · YouTube: https://www.youtube.com/watch?v=4BQHAm6-CG4 · Yayın: 3 Aralık 2026 · Süre: 5:53 dk
+Fiyatlar (29 Kasım 2026): Fiat Fastback 1.699.000 TL'den
+
+### Dacia Striker 3 Silindir mi 4 Silindir mi? 1.2 Turbo mu 1.8 Hibrit mi? Hangisi Alınır (2026)
+
+Sayfa: https://araba911.com/film/dacia-striker-3-silindir-mi-4-silindir-mi-1-2-turbo-mu-1-8-hibrit-mi.html · YouTube: https://www.youtube.com/watch?v=4cV-uJjcNhI · Yayın: 2 Aralık 2026 · Süre: 8:03 dk
+
+### Togg mu Tesla mı KGM Torres mi? Aynı Paraya Hangisi?  Model Y T10X EVX
+
+Sayfa: https://araba911.com/film/togg-mu-tesla-mi-kgm-torres-mi-ayni-paraya-hangisi-model-y-t10x-evx.html · YouTube: https://www.youtube.com/watch?v=xltr_Xkt4H4 · Yayın: 1 Aralık 2026 · Süre: 10:40 dk
+Fiyatlar (29 Kasım 2026): Togg T10X 1.909.048 TL'den; Tesla Model Y (RWD) 2.474.985 TL'den; KGM Torres EVX 2.474.830 TL'den
+
+### Dacia Striker İnceleme: Türkiye Fiyatı, Bagaj ve Arka Koltuk (2026) Bursa'nın Yeni Dacia
+
+Sayfa: https://araba911.com/film/dacia-striker-inceleme-turkiye-fiyati-bagaj-ve-arka-koltuk-2026-bursa.html · YouTube: https://www.youtube.com/watch?v=kY9RFHEMaig · Yayın: 1 Aralık 2026 · Süre: 11:33 dk
+
+### Almanlar Togg'un Kusurlarını Söyledi: Güncelleme Düzeltti mi? | Togg T10X Almanya (2026)
+
+Sayfa: https://araba911.com/film/almanlar-togg-un-kusurlarini-soyledi-guncelleme-duzeltti-mi-togg-t10x.html · YouTube: https://www.youtube.com/watch?v=7qF0xh7SZDQ · Yayın: 29 Kasım 2026 · Süre: 9:06 dk
+Fiyatlar (29 Kasım 2026): Togg T10X 1.909.048 TL'den
+
+### Corolla Hybrid mi Togg T10F mi? 8 Soruda Sana Hangisi Uygun (2026)
+
+Sayfa: https://araba911.com/film/corolla-hybrid-mi-togg-t10f-mi-8-soruda-sana-hangisi-uygun-2026.html · YouTube: https://www.youtube.com/watch?v=p-XQTiPydYo · Yayın: 29 Kasım 2026 · Süre: 8:45 dk
+Fiyatlar (29 Kasım 2026): Togg T10F 1.884.980 TL'den; Toyota Corolla Hybrid 2.968.000 TL'den
+
+### Passat B8 1.6 TDI, 1.4 TSI DSG Bozulur mu? B7, B6 Kuru ve Yağlı DSG Arızaları (2026)
+
+Sayfa: https://araba911.com/film/passat-b8-1-6-tdi-1-4-tsi-dsg-bozulur-mu-b7-b6-kuru-ve-yagli-dsg.html · YouTube: https://www.youtube.com/watch?v=BZelHDxBn_Y · Yayın: 29 Kasım 2026 · Süre: 9:56 dk
+
+### Togg Bataryası Kaç Yıl Dayanır? 200.000 km Testi ve Gerçek Veriler (2026)
+
+Sayfa: https://araba911.com/film/togg-bataryasi-kac-yil-dayanir-200-000-km-testi-ve-gercek-veriler-2026.html · YouTube: https://www.youtube.com/watch?v=Y45yUrxoC54 · Yayın: 28 Kasım 2026 · Süre: 8:03 dk
+Fiyatlar (29 Kasım 2026): Togg T10X 1.909.048 TL'den
+
+### Fiat Fastback 1.2 Turbo: 3 Silindirli Motora Güvenilir mi? (2026)
+
+Sayfa: https://araba911.com/film/fiat-fastback-3-silindirli-motora-guvenilir-mi-fiat-fastback-in-motoru.html · YouTube: https://www.youtube.com/watch?v=Q-RzhDsYteU · Yayın: 26 Kasım 2026 · Süre: 9:18 dk
+Fiyatlar (29 Kasım 2026): Fiat Fastback 1.699.000 TL'den
+
+### Fiat Fastback'in İçi Gerçekten Kalitesiz mi? (2026) 1.499.000 TL, Fransız Gazeteci İnceledi
+
+Sayfa: https://araba911.com/film/fiat-fastback-in-ici-gercekten-kalitesiz-mi-2026-1-499-000-tl-fransiz.html · YouTube: https://www.youtube.com/watch?v=QIaVNbXvY7M · Yayın: 25 Kasım 2026 · Süre: 8:25 dk
+Fiyatlar (29 Kasım 2026): Fiat Fastback 1.699.000 TL'den
+
+### Fiat Fastback mi Grizzly mi? (2026) Türkiye Fiyatı 1.499.000 TL, ÖTV Hesabı, Bagaj, Arka Koltuk
+
+Sayfa: https://araba911.com/film/fiat-fastback-mi-grizzly-mi-2026-turkiye-fiyati-1-499-000-tl-otv.html · YouTube: https://www.youtube.com/watch?v=IE0kH8tXP9M · Yayın: 23 Kasım 2026 · Süre: 8:38 dk
+Fiyatlar (29 Kasım 2026): Fiat Fastback 1.699.000 TL'den; Fiat Grizzly 1.799.000 TL'den
+
+### TÜV 2027: 2. Elde Uzak Durun! Clio, Megane, Sandero | En Sorunsuz 8 Araba: Corolla, i20, Golf
+
+Sayfa: https://araba911.com/film/tuv-2027-2-elde-uzak-durun-clio-megane-sandero-en-sorunsuz-8-araba.html · YouTube: https://www.youtube.com/watch?v=Tha0K3Ln-PA · Yayın: 23 Kasım 2026 · Süre: 5:03 dk
+Fiyatlar (29 Kasım 2026): Renault Megane Sedan 1.841.000 TL'den; Renault Clio 1.830.000 TL'den; Toyota Corolla 2.545.500 TL'den
+
+### Togg 4More Kâğıtta 468 Km, Alman Testinde 319! 15 Elektrikli Arabanın Menzil Testinde Neden Yok?
+
+Sayfa: https://araba911.com/film/togg-4more-kagitta-468-km-alman-testinde-319-15-elektrikli-arabanin.html · YouTube: https://www.youtube.com/watch?v=4RS1YdhL2Cs · Yayın: 22 Kasım 2026 · Süre: 4:35 dk
+Fiyatlar (29 Kasım 2026): Togg T10X 1.909.048 TL'den
+
+### Kia Sportage mı Hyundai Tucson mu? Kampanyayla Fark 110 Bine İndi: Aynı Paraya Hangisi? (2026)
+
+Sayfa: https://araba911.com/film/kia-sportage-mi-hyundai-tucson-mu-kampanyayla-fark-110-bine-indi-ayni.html · YouTube: https://www.youtube.com/watch?v=U0_JFEDanKk · Yayın: 21 Kasım 2026 · Süre: 4:45 dk
+Fiyatlar (29 Kasım 2026): Hyundai Tucson 2.599.000 TL'den; Kia Sportage 2.249.000 TL'den
+Konuşma metni (alıntı): Hyundai bugün Tucson'a kampanya başlattı. Liste fiyatından 300.000 lira aşağı: 2.249.000. Bu rakam tanıdık geldi mi? Kia Sportage'ın liste fiyatı. Kuruşu kuruşuna aynı. Ama Kia da boş durmadı. Kampanyalı Sportage 2.139.000. Arada 110.000 lira var. Aynı motor, 30 beygir fazlası, daha büyük bagaj. 110.000'e değmez mi? Ekvador'dan, İngiltere'den ve Polonya'dan test ekiplerine soracağız. Ben Kerem, Sportage'çıyım. Ben de Mert, Tucson'cuyum. 6 raunt. Başlıyoruz. Birinci raunt para. Kia'nın 14 Kasım listesi: Sportage Live, 1.6 turbo, 150 beygir, otomatik. Liste 2.249.000, kampanyayla 2.139.000. Hyundai'nin bugünkü listesi: Tucson Comfort, yine 1.6 turbo, ama 180 beygir. Liste 2.558.000, kampanyayla 2.249.000. Ve o kampanya 30 Kasım'da bitiyor. Yetişemeyen Tucson'cu 300.000 fazla ödeyecek. Haklısın, bu raunt Sportage'ın. Ama 110.000 farkın ne aldığına bakalım. İkisinin de kaputunu açınca aynı motoru görüyorsun. Aynı 1.6 turbo, aynı 7 ileri çift kavramalı şanzıman. Çünkü bunlar ikiz. Ekvadorlu yorumcular bile aynısını söylüyor: aynı motor, aynı platform, kardeş arabalar. Ama Türkiye'de Kia önden çekişli Sportage'ı 150 beygirde tutuyor. Hyundai aynı motordan 180 beygir veriyor. Sıfırdan yüze Tucson 8,8 saniye. Sportage 9,4. Yarım saniyeden fazla. Üstelik bunu İngiliz test sürücüsü de hissetmiş. 150 beygirlik Sportage için 10 saniyenin altında ama biraz uyuşuk dedi. Uyuşuk değil, sakin. Ama tamam, bu raunt senin. Şimdi asıl soru. Aynı paraya, en ucuz paketlerde ne geliyor? Tucson…
+
+### GR Yaris mi Golf R mı? 1,5 Milyon Fark, Aynı Adam İkisini de Test Etti (2026)
+
+Sayfa: https://araba911.com/film/gr-yaris-mi-golf-r-mi-1-5-milyon-fark-ayni-adam-ikisini-de-test-etti.html · YouTube: https://www.youtube.com/watch?v=qyZineHSWd8 · Yayın: 20 Kasım 2026 · Süre: 5:53 dk
+
+### Elektrikli Mercedes C 6,36 Milyon TL: 762 km Gerçek mi? Artıları ve Eksileri (2026)
+
+Sayfa: https://araba911.com/film/elektrikli-mercedes-c-6-36-milyon-tl-762-km-gercek-mi-artilari-ve.html · YouTube: https://www.youtube.com/watch?v=ZaJBXznhZiM · Yayın: 19 Kasım 2026 · Süre: 7:29 dk
+
+### Porsche 911 Turbo S 2026: 711 Beygir, 0-100 2,5 Saniye! Nürburgring'de 7:03 (İnceleme)
+
+Sayfa: https://araba911.com/film/porsche-911-turbo-s-2026-711-beygir-0-100-2-5-saniye-nurburgring-de-7.html · YouTube: https://www.youtube.com/watch?v=N5sD0aqjK4U · Yayın: 18 Kasım 2026 · Süre: 8:02 dk
+
+### Togg T10X mi KGM Torres EVX mi? Aynı Para: 839 Litre Bagaj mı, Arkadan İtiş mi? (2026)
+
+Sayfa: https://araba911.com/film/togg-t10x-mi-kgm-torres-evx-mi-ayni-para-839-litre-bagaj-mi-arkadan.html · YouTube: https://www.youtube.com/watch?v=_jyZ-aMo_HA · Yayın: 17 Kasım 2026 · Süre: 9:36 dk
+Fiyatlar (29 Kasım 2026): Togg T10X 1.909.048 TL'den; KGM Torres EVX 2.474.830 TL'den
+Konuşma metni (alıntı): Aynı paraya iki elektrikli SUV. Biri yüzde yüz yerli Togg T10X, öbürü Koreli KGM Torres. Arada sadece 63 bin lira var. Ama biri 839 litre bagaj diyor, öbürü 441. Biri önden çekiş, öbürü arkadan itiş. Kâğıtta ikisi de mükemmel. Bu filmde kâğıdı bırakıyoruz. Kanalımıza yazdığınız bütün soruları topladık: patinaj, kış menzili, bagaj hilesi, bakım parası, servis. Hepsine tek tek cevap veriyoruz. Önce para. Togg'un 2.411.000 TL'lik fiyatı anahtar teslim; MTV, plaka, tescil içinde. Torres'in 2.474.830 TL'si ise MTV ve tescil hariç. Yorumlarda biri şöyle yazmış: Togg'a paketleri ekleyince 3.250.000 TL'ye çıkıyor. Hesapladık, öyle değil. V2'ye kış paketi, akıllı destek, cam tavan ve Meridian ses sisteminin hepsini eklersen 2.596.000 TL oluyor. 3,2 milyonluk olan dört tekerden çekişli 4More, o bambaşka bir araba. Ama şunu kabul et: Torres'te o paketlerin çoğu zaten standart. Cam tavan, ısıtmalı ve soğutmalı ön koltuklar, ısıtmalı arka koltuk, hepsi fiyatın içinde. Dışarıdan bakınca Torres daha büyük görünüyor, çünkü gerçekten büyük. 4,71 metre boy, Togg'dan 11,5 santim uzun, yaklaşık 5 santim de yüksek. Kutu gibi, dik duruşlu, tam bir arazi aracı havası. Önde o boydan boya ışık şeridi var, arkada yedek lastik kapağını andıran bir tasarım detayı. Togg ise daha alçak ve sportif. Ama asıl sürpriz aks mesafesinde. Togg'da 2,89 metre, Torres'te 2,68 metre. Yani araba kısa ama tekerlekler arası 21 santim daha uzun. Bunun sonucunu arka koltukta göreceğiz. Bu arada her hafta böyle bir…
+
+### Kamiq 1,96 Milyon, Yaris Cross 2,55! Aynı Paraya Hangisi? Kamiq mi Taigo mu Yaris Cross mu (2026)
+
+Sayfa: https://araba911.com/film/kamiq-1-96-milyon-yaris-cross-2-55-ayni-paraya-hangisi-kamiq-mi-taigo.html · YouTube: https://www.youtube.com/watch?v=AOshrRg8v9I · Yayın: 16 Kasım 2026 · Süre: 6:21 dk
+Fiyatlar (29 Kasım 2026): Toyota Yaris Cross Hybrid 2.926.000 TL'den
+
+### ÖTV İndirimi Teklifi Geçerse Corolla 603 Bin, Egea 442 Bin Ucuzlar! Kimler Alabilir? (2026)
+
+Sayfa: https://araba911.com/film/otv-indirimi-teklifi-gecerse-corolla-603-bin-egea-442-bin-ucuzlar.html · YouTube: https://www.youtube.com/watch?v=EDk92RMf1B8 · Yayın: 16 Kasım 2026 · Süre: 6:00 dk
+Fiyatlar (29 Kasım 2026): Toyota Corolla 2.545.500 TL'den; Fiat Egea Sedan 1.499.900 TL'den
+
+### Megane 124 Bin Ucuz Ama Manuel! Otomatikte Corolla 234 Bin Ucuz: Hangisi Alınır? (2026)
+
+Sayfa: https://araba911.com/film/megane-124-bin-ucuz-ama-manuel-otomatikte-corolla-234-bin-ucuz-hangisi.html · YouTube: https://www.youtube.com/watch?v=ITtKs_RmLnY · Yayın: 14 Kasım 2026 · Süre: 5:51 dk
+Fiyatlar (29 Kasım 2026): Renault Megane Sedan 1.841.000 TL'den; Toyota Corolla 2.545.500 TL'den
+
+### 2.500.000 TL: BMW mi, Togg mu? 🤔 2,5 Milyonluk Karar, Bölüm 1 #Shorts
+
+Sayfa: https://araba911.com/film/2-500-000-tl-bmw-mi-togg-mu-2-5-milyonluk-karar-bolum-1-shorts.html · YouTube: https://www.youtube.com/watch?v=TCcWOC5qkIc · Yayın: 14 Kasım 2026 · Süre: 2:36 dk
+Fiyatlar (29 Kasım 2026): Togg T10X 1.909.048 TL'den
+
+### Togg %9, Passat %24 Kaybetti! Sıfır Togg mu, 2. El Passat mı? 3 Yılda 512 Bin Fark (2026)
+
+Sayfa: https://araba911.com/film/togg-9-passat-24-kaybetti-sifir-togg-mu-2-el-passat-mi-3-yilda-512-bin.html · YouTube: https://www.youtube.com/watch?v=9uNzNxKsO5U · Yayın: 13 Kasım 2026 · Süre: 5:21 dk
+Fiyatlar (29 Kasım 2026): Togg T10X 1.909.048 TL'den
+Konuşma metni (alıntı): Diyelim cebinde 2 milyon var. Ben sıfır Togg alıyorum. Ben aynı paraya 2019 Passat alıyorum. Dizel, otomatik, Alman. 3 yıl sonra ikimiz de satıyoruz. Kim daha çok para kaybetti? Bugünkü ilanlardan hesapladık. Arada yarım milyona yakın fark çıktı Kimin lehine, sona kadar söylemiyoruz. Önce sahipler konuşsun. Ben Emre, hakem benim. Mert Togg'cu, Kerem Passat'çı. Rakamlar bugünkü ilanlardan ve resmi listelerden. Kavgayı da gerçek sahipler yapacak. Birinci raunt: fiyat. Bugün arabam.com'da 50 tane 2019 model Passat 1.6 TDI ilanına baktık. Ortalama fiyat 1.867.000 lira. Ortalama kilometre? 155.000. Togg T10X, V1 Standart Menzil. Sıfır kilometre, anahtar teslim 1.909.000. Arada sadece 41.000 lira var. Ama Passat bana koca bir sedan veriyor. 586 litre bagaj. Togg'da 441 litre. Tamam, bagajda sen öndesin. B8 kasa Passat, 365.000 kilometre. Bir kere bile klima ya da direksiyon arızası yaşamadım. Freni de mükemmel ötesi. 1,5 yıldır Togg kullanıyorum, V1 Standart Menzil. Çok memnunum. 2019 dizelini aldım. Çok az yakıyor, geniş. Tam bir aile arabası, daha ne olsun? 6 aydır kullanıyorum. Aracın toplam ortalaması 100 kilometrede 15 kilovatsaat. İnanmayana tüketim fotoğraflarımı atarım. İkinci raunt: yakıt. Hesabımız yılda 20.000 kilometre, 3 yıl. Kerem, Passat ne yakıyor? Kâğıtta 100 kilometrede 4 litre civarı. Ama gerçek hayatta öyle değil. İngiltere'de sürücülerin kendi ölçümlerinin ortalaması 5,7 litre. Motorin İstanbul'da 95 lira. Yılda 108.000 lira, 3 yılda 325.000. Dizel bu, ne…
+
+### IONIQ 3 mü Torres EVX mi? 2,4 Milyona Elektrikli SUV, Aradaki Fark 125 Bin (2026)
+
+Sayfa: https://araba911.com/film/ioniq-3-mu-torres-evx-mi-2-4-milyona-elektrikli-suv-aradaki-fark-125.html · YouTube: https://www.youtube.com/watch?v=kA0354sMrOI · Yayın: 12 Kasım 2026 · Süre: 7:08 dk
+Fiyatlar (29 Kasım 2026): KGM Torres EVX 2.474.830 TL'den; Hyundai IONIQ 3 1.799.000 TL'den
+
+### Togg Alan Pişman mı? 551 Sahip Yorumu, 80 Bin Km Sonra Gerçekler (2026)
+
+Sayfa: https://araba911.com/film/togg-alanlar-ne-diyor-551-yorum-eksi-ve-sikayetvar-gercek-kullanici.html · YouTube: https://www.youtube.com/watch?v=PdaN5dymJw4 · Yayın: 11 Kasım 2026 · Süre: 8:41 dk
+Fiyatlar (29 Kasım 2026): Togg T10X 1.909.048 TL'den
+
+### Kia EV3 Kâğıtta 600 Km, Kışın 300! 2,45 Milyona Alınır mı? 3 Ülke Test Etti
+
+Sayfa: https://araba911.com/film/kia-ev3-alinir-mi-3-ulke-test-etti-almanya-polonya-belcika-yorumlari.html · YouTube: https://www.youtube.com/watch?v=KKfre-j4V3Y · Yayın: 11 Kasım 2026 · Süre: 3:53 dk
+Fiyatlar (29 Kasım 2026): Kia EV3 (Long Range) 2.450.000 TL'den
+
+### Boreal mı Duster mı Qashqai mı? Aynı Paraya Hangisi? (2026)
+
+Sayfa: https://araba911.com/film/boreal-mi-duster-mi-qashqai-mi-ayni-paraya-hangisi-2026.html · YouTube: https://www.youtube.com/watch?v=oKmso8gYvJM · Yayın: 9 Kasım 2026 · Süre: 9:23 dk
+Fiyatlar (29 Kasım 2026): Renault Boreal 2.379.000 TL'den; Dacia Duster 1.865.000 TL'den; Nissan Qashqai 2.269.000 TL'den
+
+### Jaecoo 7 mi Togg mu? Jaecoo 7 vs Togg T10X Karşılaştırma 2026: Fiyat, 4x4, Menzil
+
+Sayfa: https://araba911.com/film/jaecoo-7-mi-togg-mu-jaecoo-7-vs-togg-t10x-karsilastirma-2026-fiyat-4x4.html · YouTube: https://www.youtube.com/watch?v=DkC99zsszzQ · Yayın: 8 Kasım 2026 · Süre: 3:52 dk
+Fiyatlar (29 Kasım 2026): Togg T10X 1.909.048 TL'den; Jaecoo 7 2.390.000 TL'den
+
+### Togg T10X Almanya'da mı Türkiye'de mi? Hamburg-Berlin ve İzmir-Ağrı, Kim Haklı?
+
+Sayfa: https://araba911.com/film/togg-t10x-almanya-da-mi-turkiye-de-mi-hamburg-berlin-ve-izmir-agri-kim.html · YouTube: https://www.youtube.com/watch?v=JxsCNSNW_TM · Yayın: 7 Kasım 2026 · Süre: 8:55 dk
+Fiyatlar (29 Kasım 2026): Togg T10X 1.909.048 TL'den
+
+### 4 Ülke Test Etti: Duster mı Qashqai mı? 2026 Karşılaştırma, Aynı 1.3 TCe Motor, 69 Bin Fark
+
+Sayfa: https://araba911.com/film/4-ulke-test-etti-duster-mi-qashqai-mi-2026-karsilastirma-ayni-1-3-tce.html · YouTube: https://www.youtube.com/watch?v=AlxKuaLaWlU · Yayın: 6 Kasım 2026 · Süre: 8:39 dk
+Fiyatlar (29 Kasım 2026): Dacia Duster 1.865.000 TL'den; Nissan Qashqai 2.269.000 TL'den
+
+### KGM Torres EVX mi, Tesla Model Y mi? Almanlar Test Etti: Arada 155 Lira (2026)
+
+Sayfa: https://araba911.com/film/almanlar-test-etti-kgm-torres-evx-mi-tesla-model-y-mi-arada-155-lira.html · YouTube: https://www.youtube.com/watch?v=35XExlUplec · Yayın: 5 Kasım 2026 · Süre: 5:14 dk
+Fiyatlar (29 Kasım 2026): Tesla Model Y (RWD) 2.474.985 TL'den; KGM Torres EVX 2.474.830 TL'den
+Konuşma metni (alıntı): Bu, KGM Torres. Hiç duymadınız, hiç görmediniz. Çin arabası gibi duruyor ama değil, Güney Kore yapımı. Türkiye'de bu arabayla Tesla Model Y arasında kaç lira var, biliyor musun? Yüz elli beş lira. Ben Kerem, bu Mert. Torres'i Ubi sürdü, Tesla'yı Dommi, ikisi de Alman. Hakem benim, Emre. Altı raund. Birinci raund: iç mekân ve ekran. İçeride her şey temiz işlenmiş; plastik çok ama düzgün. Asıl derdim ekran: tepkisi yavaş, sistem de geç açılıyor. Direksiyondaki küçük tuşlara alışmak ayrıca zaman istiyor. Sinyal kolu için videolarda ucuz plastik deniyordu, ama bence gayet kaliteli. Ön kamera da çok net. Yalnız arka cam neredeyse işe yaramıyor. Hiç koymasalar olurmuş. Orta sırtlığı katladım, şimdi geri kaldırıyorum... kilitlenmiyor. Tesla burada tasarruf etmiş. Ubi Torres'in ekranına kızıyor, Dommi de Tesla'da kilitlenmeyen koltuğa. Bence ekran her gün baktığın şey, orta koltuğu ayda bir katlarsın. Sizce hangisi daha çok can sıkar? Yorumlara yazın. Birinci raund Model Y'nin. Bir sıfır. Bu arada, Almanların sürdüğü arabaları Türkiye fiyatıyla yan yana koyuyoruz. Abone olursan yeni bölümü kaçırmazsın. İkinci raund: sürüş ve konfor. Süspansiyon gayet konforlu, rüzgâr sesi az, motor neredeyse duyulmuyor. Ama önden çekişli; gaza yüklenince ön tekerler kolay patinaj yapıyor. Üzerindeki kış lastikleri de pek iyi değildi, onu da söyleyeyim. Otobanda çok dengeli, gaza basınca müthiş çekiyor. Otopilot şeridi benim Model 3'ümden bile iyi tutuyor. Ama tek tıkla direksiyon asistanı devreye…
+
+### En Sorunsuz 10 SUV 2026: Türkiye'de Hangisi Alınır? | TÜV, ADAC Verileri
+
+Sayfa: https://araba911.com/film/en-sorunsuz-10-suv-2026-turkiye-de-hangisi-alinir-tuv-adac-verileri.html · YouTube: https://www.youtube.com/watch?v=lMWEeb5nNQM · Yayın: 3 Kasım 2026 · Süre: 4:58 dk
+
+### Volvo EX30 mi Togg T10X mi? Hangisi Daha Sağlam? 2026
+
+Sayfa: https://araba911.com/film/volvo-ex30-mi-togg-t10x-mi-hangisi-daha-saglam-2026.html · YouTube: https://www.youtube.com/watch?v=bRfCrLlPJRg · Yayın: 2 Kasım 2026 · Süre: 4:07 dk
+Fiyatlar (29 Kasım 2026): Togg T10X 1.909.048 TL'den
+
+### Togg T10X V2 Uzun Menzil mi, 4More mu? Arada 807 Bin Var: Fark Neye Gidiyor?
+
+Sayfa: https://araba911.com/film/togg-t10x-v2-uzun-menzil-mi-4more-mu-arada-807-bin-var-fark-neye.html · YouTube: https://www.youtube.com/watch?v=wQGG8EGp5PU · Yayın: 2 Kasım 2026 · Süre: 3:04 dk
+Fiyatlar (29 Kasım 2026): Togg T10X 1.909.048 TL'den
+
+### Toyota Corolla 2026 Türk mü Amerikan mı? Motor, Donanım Farkları ve ABD Yorumları
+
+Sayfa: https://araba911.com/film/toyota-corolla-2026-turk-mu-amerikan-mi-motor-donanim-farklari-ve-abd.html · YouTube: https://www.youtube.com/watch?v=47CgbGnMePY · Yayın: 1 Kasım 2026 · Süre: 7:56 dk
+Fiyatlar (29 Kasım 2026): Toyota Corolla 2.545.500 TL'den
+
+### Almanlar Togg T10X mi, Mercedes GLC mi? Arada 3,8 Milyon Var, Hangisi Alınır?
+
+Sayfa: https://araba911.com/film/almanlar-togg-t10x-mi-mercedes-glc-mi-arada-3-8-milyon-var-hangisi.html · YouTube: https://www.youtube.com/watch?v=d6G9WdUvReo · Yayın: 1 Kasım 2026 · Süre: 4:21 dk
+Fiyatlar (29 Kasım 2026): Togg T10X 1.909.048 TL'den
+Konuşma metni (alıntı): Kendi EQS'im üçüncü kez serviste. Yerine bu GLC 400'ü verdiler. Açıkçası, beni şaşırttı. Bu Alman, Hagen. Kendi arabası Mercedes'in en pahalı elektriklisi. Togg'u ise Almanya'da bir usta ile sahibi, lifte kaldırıp inceledi. Ben Kerem, bu Mert. Togg T10X mi, Mercedes GLC mi? Türkiye'de arada tam üç milyon sekiz yüz bin lira var. Hakem benim, Emre. Beş raund, sonunda karar. Birinci raund: kalite. GLC'de hiçbir şey sallanmıyor, hiçbir şey gıcırdamıyor. Her şey betondan dökülmüş gibi. Demek ki Mercedes yapabiliyormuş. Bak, şu plaka ne kadar kalın. Bataryanın beyni burada; vidaları sökersin, bataryayı indirirsin, modülleri tek tek çıkarırsın. / Arkada çok bağlantılı aks var. Önü bence Qashqai gibi, arkası BMW, Mercedes gibi. Gerçekten sağlam yapmışlar. Hagen GLC'ye beton gibi diyor. Almanya'daki usta da Togg'un altına bakıp, arkası BMW, Mercedes gibi sağlam diyor. O zaman bu raund berabere. Yoksa sizce Mercedes kalitesi başka bir şey mi? Yorumlara yazın. Birinci raund berabere. İkisine de birer puan, bir bir. Bu arada, Almanların Togg hakkında söylediklerini seriyle topluyoruz. Abone olursan yeni bölümü kaçırmazsın. İkinci raund: her gün kullanım. GLC'de koltuk ısıtmanın kapıda düğmesi yok, her seferinde menüye girmem lazım. Direksiyonda ana ekran tuşu da yok. Sürerken öne eğilip ekranı kurcalamak dikkat dağıtıyor. Garajdan çıkarken de bir kere ileri geri yapmam gerekiyor. Arka tekerler dönüyor ama dört buçuk derece; EQS'te on derece. Küçük şeyler, ama her gün. Şu direksiyona…
+
+### Benzinli Clio mu, Elektrikli Grande Panda mı? 2 Milyona Hangisi?
+
+Sayfa: https://araba911.com/film/benzinli-clio-mu-elektrikli-grande-panda-mi-2-milyona-hangisi.html · YouTube: https://www.youtube.com/watch?v=4mXHhJHT7x8 · Yayın: 31 Ekim 2026 · Süre: 4:11 dk
+Fiyatlar (29 Kasım 2026): Renault Clio 1.830.000 TL'den
+Konuşma metni (alıntı): Bir milyon yedi yüz on beş bin. Clio. Otomatik. Türkiye'nin en çok satanı. Konu kapandı. Yüz otuz bin lira ucuza elektrikli Panda var, Mert. Panda mı? Oyuncak o. Şehir arabası. Fransızlar öyle demiyor ama. Fransızlar Clio'yu sever, bilirim ben. Bahse var mısın? Sonunda kim haklı, izleyenler söylesin. Tamam, hakem benim. Fransızların testi, altı raund. Ama bu sefer son kararı ben değil, siz vereceksiniz. Birinci raund: fiyat. Grande Panda elektrikli, La Prima. Nakit kampanyayla bir milyon beş yüz seksen dört bin dokuz yüz. Clio da ekim kampanyasıyla bir milyon yedi yüz on beş bin. Listede bir milyon sekiz yüz otuz. Yani bugün arada yüz otuz bin var. Clio'nun kampanyası ay sonunda bitiyor; o zaman fark iki yüz kırk beş bine çıkıyor. Hı. Panda'nın kampanyası da bitecek ama. Kasımın ikisinde. Clio'dan iki gün sonra. Fiyat Panda'nın. Bir sıfır. İkinci raund: şehir içi. Şehirde Clio'nun otomatiği yağ gibi. Fransız dergi de yazmış: EDC şanzıman yumuşak, hiç vuruntu yok, trafikte kendini bırakıyorsun. Panda'yı test eden Fransız ne demiş peki? Ses yok, titreşim yok, tork anında geliyor. Park ederken direksiyonu tek parmakla çevirmiş. Clio'yla da park edilir yani. Edilir. Ama senin dergi yazmış: yoğun şehir trafiğinde Clio yüz kilometrede sekiz litre yakıyor. Iıı... dur bir dakika. Şehirde Panda'nın. İki sıfır. Durun durun, daha otobana çıkmadık. Clio'cular neredesiniz? Yorumlara Clio yazın, ben burada yalnız kaldım. Panda'cılar da Panda yazsın. Hepsini sayacağız; kim kazandı, ayrı…
+
+### Kia Seltos mu Sportage mı? Polonya Testi: Aynı Cool Pakette Arada 401 Bin Var
+
+Sayfa: https://araba911.com/film/kia-seltos-mu-sportage-mi-polonya-testi-ayni-cool-pakette-arada-401.html · YouTube: https://www.youtube.com/watch?v=s2bk0bLL-hQ · Yayın: 31 Ekim 2026 · Süre: 3:34 dk
+Fiyatlar (29 Kasım 2026): Kia Sportage 2.249.000 TL'den; Kia Seltos 2.249.000 TL'den
+
+### Togg T10F Almanya Yorumları: Almanlar T10F İçin Ne Diyor? | Yabancı İnceleme
+
+Sayfa: https://araba911.com/film/togg-t10f-almanya-yorumlari-almanlar-t10f-icin-ne-diyor-yabanci.html · YouTube: https://www.youtube.com/watch?v=J5jZvodLTLQ · Yayın: 30 Ekim 2026 · Süre: 5:00 dk
+Fiyatlar (29 Kasım 2026): Togg T10F 1.884.980 TL'den
+Konuşma metni (alıntı): Togg T10F artık Almanya'da. Üç Alman kanalı bu sedanı test etti: biri hız sınırı olmayan otobanda, biri sahibiyle dağ yolunda, biri de Münih'te herkesten önce. Peki Almanlar ne diyor? Kendi sözleri, Türkçe. Dürüst olayım, çok heyecanlıyım. Bu arabayı Almanya'da ilk süren medya biziz. Şehir merkezinde hiç bu kadar fotoğrafım çekilmemişti. İnsanlar el salladı, korna çaldı, alkışladı. Bunu hiç beklemiyordum. Bugün bir nevi Türk ID.7sini, ya da Türk CLA'sını sürüyoruz. Dışarıdan sakin görünüyor, ama dört çekerlisi sıfırdan yüze dört saniye. Trafik ışığında bir AMG'yi geride bırakır. Büyük sürpriz, değil mi? Hız sınırı olmayan otobandayız. Altmıştan yüz yirmiye bir anda çıktı. Yüz yirmiden sonra yüz yetmiş, ve en yüksek hız yüz yetmiş yedide kesiliyor. Yüksek hızda şerit değiştirirken bile hiç huzursuzlanmıyor. Gerçekten iyi. Ama yüz elliden sonra sesli. Camlarda yalıtımlı katman yok, düz cam. Bana göre rahat seyir hızı yüz yirmi. SUV olan T10X biraz daha sessizdi diye hatırlıyorum. Otoban için tek büyük dileğim bu: biraz daha sessiz olsun. Kokpitte işleri başkalarından çok farklı yapmışlar: uçtan uca yirmi dokuz inç ekran, altta klima için ayrı bir ekran. Ama Apple CarPlay ve Android Auto yok. Togg kendi ekosistemini kurmak istiyor, Tesla da öyle düşünüyor. Ben katılmıyorum; müşterilerin çoğu bunları ister. Siz CarPlay'siz bir araba alır mıydınız? Yorumlara yazın, merak ediyoruz. Köln'den merhaba. Yasin, T10F'i Almanya'da kendisi için satın alan ilk kişilerden biri. İlk…
+
+### Volvo EX30 vs Mini Countryman vs Skoda Elroq 2026: Hangisi Alınır? Fiyat, Menzil, 10 Soru
+
+Sayfa: https://araba911.com/film/volvo-ex30-vs-mini-countryman-vs-skoda-elroq-2026-hangisi-alinir-fiyat.html · YouTube: https://www.youtube.com/watch?v=LUWF4mQIuAo · Yayın: 29 Ekim 2026 · Süre: 4:05 dk
+Konuşma metni (alıntı): Bu üç elektrikli SUV'un ikisi neredeyse aynı para. Üçüncüsü bir buçuk milyon lira daha pahalı. Volvo EX30, MINI Countryman E, Škoda Elroq. İnternette bu üçü için en çok sorulan on soruyu topladık, tek tek cevaplıyoruz. İlk soru hep aynı: hangisi kaç para? Volvo EX30, uzun menzilli tek motor: iki milyon dört yüz yetmiş iki bin lira. Škoda Elroq altmış, kampanyalı fiyatıyla iki milyon dört yüz seksen bir bin; liste fiyatı üç milyon üç yüz bin. MINI Countryman E ise üç milyon dokuz yüz yirmi bir bin lira. Volvo ile Škoda arasında dokuz bin lira var. MINI bir buçuk milyon daha pahalı. İkinci soru buradan çıkıyor: MINI neden bu kadar pahalı? Cevap vergi. MINI'nin resmi fiyat listesinde ÖTV yüzde elli beş. Volvo'nun listesinde yüzde yirmi beş. Yani aradaki farkın büyük kısmı arabadan değil, vergiden geliyor. Bu arada, bu karşılaştırmaları her hafta yapıyoruz; kaçırmamak için abone olun. Siz olsanız bu vergi farkını öder miydiniz? Yorumlara yazın. Üçüncü soru: gerçek menzil kaç? Kâğıtta EX30 dört yüz yetmiş beş, MINI beş yüze kadar, Elroq dört yüz kırk beş kilometre. Bağımsız EV Database'in tahmini daha gerçekçi: yazın, otoyolda yüz on ile MINI üç yüz elli beş, Volvo üç yüz otuz beş, Elroq üç yüz on beş kilometre gidiyor. Dördüncü soru kış. Eksi on derece, kalorifer açık, otoyol. Aynı kaynağa göre MINI iki yüz yetmiş beş, Volvo iki yüz altmış, Elroq iki yüz kırk beş kilometre. Herkesin sorduğu ısı pompası: EX30 ve MINI'de standart. Elroq'ta Avrupa'da opsiyonel, Türkiye kataloğunda…
+
+### Şanzıman Yağı Değişirse Ne Olur? Amerikalı Usta Denedi | Otomatik Şanzıman Yağı Değişimi
+
+Sayfa: https://araba911.com/film/sanziman-yagi-degisirse-ne-olur-amerikali-usta-denedi-otomatik.html · YouTube: https://www.youtube.com/watch?v=2WE5PO9zxU4 · Yayın: 29 Ekim 2026 · Süre: 6:03 dk
+Konuşma metni (alıntı): Yüksek kilometreli şanzımanın yağı değiştirilmez, değiştirirsen şanzıman biter. Bunu hepimiz bir ustadan duymuşuzdur. Amerikalı bir usta, Man Vs Cars kanalında bunu kendi arabasında denedi. Kendi görüntüleri, Türkçe çeviriyle. Ustalar der ki: kilometresi yüksek, yağı kararmış ve vites geçişlerinde sorun olan bir şanzımanın yağını değiştirirseniz onu öldürürsünüz. Bugünkü arabada tam olarak bu var. Şu yağa bakın: simsiyah. Ve kokuyor. Bu teoriyi kendi şanzımanımı riske atarak deneyeceğim. Mantık şu: yeni yağ, eski kirli yağın bıraktığı tortuyu yerinden oynatır. Hatta disklerdeki sürtünme malzemesini söker, valf gövdesinde bir şeyleri gevşetir. Sonuç: şanzıman kaçırmaya ya da sert vites atmaya başlar. Araba iki bin dokuz model Subaru Forester, dört ileri otomatik. Göstergede yüz yetmiş bin mil, yani iki yüz yetmiş bin kilometreden fazla. Yağı kararmış, kokuyor; üstüne vitesler sert geçiyor, iki ve üçe geçerken titriyor. Bakın, her vites geçişinde hafif bir titreme var, bir tereddüt. Şimdi titriyor. İkinci vites. Üçe sert geçti. Tam durdum, gaza basıyorum. İkide titreme. Üçüncü de titriyor. Dördüncü viteste her şey normal. Sorun sadece ikide ve üçte. İnternete sordum, çoğu aynı şeyi söyledi: Bu kilometrede makineyle yağ basma, sadece boşalt ve doldur. Tortu yerinden oynar, sorun çıkar. Biri de şöyle yazmış: bozulursa zaten gidiciydi. Şimdi de gerçek servisleri arayalım. – İki bin dokuz Forester'ım var. İki ve üçe geçerken titriyor, yağ simsiyah. Başka bir yer yağı değiştirmeyin…
+
+### Yeni BMW 3 Serisi mi Elektrikli BMW i3 mü? Benzinli mi Elektrikli mi | Polonyalı İnceledi
+
+Sayfa: https://araba911.com/film/yeni-bmw-3-serisi-mi-elektrikli-bmw-i3-mu-benzinli-mi-elektrikli-mi.html · YouTube: https://www.youtube.com/watch?v=WRWTUgaTA2Q · Yayın: 28 Ekim 2026 · Süre: 6:09 dk
+Konuşma metni (alıntı): Aynı gövde, iki ayrı kalp. Biri sıralı altı silindirli benzinli üç serisi, öbürü dokuz yüz kilometre menzil vaat eden yeni elektrikli i üç. Polonyalı Autowizja kanalı ikisini yan yana koydu. Kendi görüntüleri, Türkçe çeviriyle. Merhaba, ben Bartek. Bunlar aynı araba değil, ilk bakışta çok benzeseler de. BMW'nin istediği de buydu: yeni i üç, üç serisinin elektrikli hâli. Bu arada eski i üçle, o küçük şehir arabasıyla hiçbir ilgisi yok. Önden ve arkadan neredeyse aynılar, ama yandan bakınca fark belli. Benzinlinin kaputu daha uzun, ön ve arka cam açıları farklı, dingil mesafesi farklı. Çünkü ikisi ayrı platformda: benzinli eski üç serisinin altyapısında, i üç yeni elektrikli Neue Klasse'de. Boyları neredeyse aynı, dört metre yetmiş altı. Ama elektriklinin dingil mesafesi dört santim uzun, kendisi de biraz daha geniş ve yüksek. Bana sorarsanız benzinlinin oranları daha güzel. Uzun kaput, kısa arka; yandan biraz Alfa Romeo Giulia'yı andırıyor. Yabancı kanalların testlerini Türkçe izlemek istiyorsanız abone olun, bir sonrakini kaçırmayın. Şimdi bagaja bakalım. i üçün arka bagajı dört yüz yirmi litre, ama önde otuz bir litrelik bir bagajı daha var. Toplam dört yüz elli bir. Benzinlide dört yüz elli, yani sadece bir litre az. Ama eski kasa üç serisinde dört yüz seksen litreydi; otuz litre küçülmüş. İkisinde de bagaj kapağının içi çıplak sac, kaplama yok. Bu zayıf. Benzinlide arka koltukları bagajdan yatırabiliyorsunuz, i üçte içeri girip yatırmanız gerekiyor. Garip. Yatırınca da…
+
+### Togg T10X mi Mercedes CLA mı? Aynı Alman İkisini de Sürdü: 3-2 | Almanlar Ne Diyor
+
+Sayfa: https://araba911.com/film/togg-t10x-mi-mercedes-cla-mi-ayni-alman-ikisini-de-surdu-3-2-almanlar.html · YouTube: https://www.youtube.com/watch?v=Xguk6coZGfo · Yayın: 27 Ekim 2026 · Süre: 8:39 dk
+Fiyatlar (29 Kasım 2026): Togg T10X 1.909.048 TL'den
+
+### Yeni Duster'ı Avrupa'da 4 Test Kanalı Sürdü: Çölde, Yağmurda, Otoyolda Ne Dediler?
+
+Sayfa: https://araba911.com/film/yeni-duster-i-avrupa-da-4-test-kanali-surdu-colde-yagmurda-otoyolda-ne.html · YouTube: https://www.youtube.com/watch?v=mNtPFdIATAs · Yayın: 25 Ekim 2026 · Süre: 4:10 dk
+Fiyatlar (29 Kasım 2026): Dacia Duster 1.865.000 TL'den
+Konuşma metni (alıntı): Yeni Duster'ı Avrupa'da dört test kanalı sürdü: çölde, yağmurda, otoyolda. Ne dediklerini kendi görüntüleri ve sesleriyle, Türkçeye çevirerek izliyoruz. Gelelim dört çeker macerasına. Eko ve otomatik modun yanında kar, kum ve sistemi dört çekere kilitleyen bir mod var. Bununla inanılmaz yerlerden geçebiliyorsun. Asıl olay şu: harika. Agafay çölünde engel geçişleri yaptık, çukurlu tepelere tırmandık; ne gerektiyse yaptık, araba geçti. Sistem her şeyi kendisi hallediyor. Arka tekerin ittiğini gerçekten hissediyorsun: ön teker yolu tutmaya çalışıyor, arka teker itiyor. Normalde geçemeyeceğin yerlerden geçiyorsun. Bunda otuz bir derecelik yaklaşma açısının da payı büyük. Sistem gerçekten çok iyi çalışıyor; arkadaki elektrik motorunun elektriği hiç bitmiyor. Saatlerce dört çekerle gidip Agafay'ın tadını çıkarabiliyorsun. Biraz da kusur bulayım: sürüş modlarını değiştirirken bazen küçük sarsıntılar oluyor. Biraz daha yumuşak olmasını isterdim. Otoyolda Duster iyi hissettiriyor. Motorun gücü yüz altmış, yüz seksene kadar hızlanmaya yetiyor; hiçbir zaman güçsüz hissetmiyorsun. Çünkü nispeten hafif bir araç: bizimki bir virgül dört tona yakın. Yeni Duster'ın güçlü yanı ne? Tek tük kısa çukurlarda süspansiyon eskisinden çok daha konforlu, darbeyi daha iyi yutuyor. Ama ağaç kökleri, bozuk asfalt gibi art arda gelen darbelerde yenisi biraz zıplıyor, trampolin gibi. Eskisi orada daha iyiydi. Bence yeni Duster'ın asıl eksi noktası direksiyon. Yoldan pek his vermiyor; eskisi de vermiyordu,…
+
+### Togg T10X Almanya Yorumları 2026: Almanlar Togg İçin Ne Diyor? | Yabancı İnceleme
+
+Sayfa: https://araba911.com/film/togg-t10x-almanya-yorumlari-2026-almanlar-togg-icin-ne-diyor-yabanci.html · YouTube: https://www.youtube.com/watch?v=q8q16LP8Hfw · Yayın: 24 Ekim 2026 · Süre: 4:35 dk
+Fiyatlar (29 Kasım 2026): Togg T10X 1.909.048 TL'den
+Konuşma metni (alıntı): Togg artık Almanya'da satılıyor. Peki Almanlar ne diyor? İki Alman kanalı: biri iki hafta boyunca günlük araba olarak kullandı, öbürü tamirhanede kaldırıp altına baktı. Kendi görüntüleri, Türkçe çeviriyle. Bu araba Alman pazarında yepyeni. Geldiği ülke Çin değil, Vietnam değil, Avrupa Birliği değil, Amerika da değil. Bu bir Togg, ve tamamen Türkiye'den geliyor. Bataryalar dahil neredeyse her şeyi kendileri yapıyor. On dört gün Togg T10X kullandım. İşe gittim, alışverişe gittim, Berlin'e gittim, şarja gittim. Kendi EQS'imi kenara koydum, iki hafta yalnızca bunu sürdüm. Donanım sağlam: güven veren, sürüşü çok konforlu bir araba. Masajlı koltuk yok, havalı süspansiyon yok; ama bir EQS parasına bunlardan üç tane alırsın. Fiyat performans müthiş. Bu test aracı, bütün paketleriyle, kırk altı bin iki yüz elli avro. İçerideki kalite hissi çok iyi. Hiçbir yer gıcırdamıyor, tıkırdamıyor, oynamaması gereken hiçbir şey oynamıyor. Eksik dersem: önde bagaj yok, şarj kablosu arkada bir kapağın altında. Bu araba çok konforlu; süspansiyon, sürüş hissi harika, koltukta çok rahatım. Tek kusur: emniyet kemerinin yüksekliği ayarlanmıyor, kemer boynuma sürtüyor. Ben bir yetmiş yedi boyundayım, ortalama biriyim. Şerit takip sistemi ise zordu: bazen sola çekiyor, kendimi güvende hissetmedim. Bir hafta sonra sorunu bildirdim; Togg internetten gelen bir güncellemeyle düzeltti. Şimdi gerçekten çok iyi çalışıyor. Bu adaptif hız sabitleyici, şimdiye kadar kullandığım en iyisi. Sinyali verdiğim an hemen…
+
+### Togg T10X mi, Chery Tiggo 7 mi? Arada 260 Bin Var, Hangisi Alınır?
+
+Sayfa: https://araba911.com/film/togg-t10x-mi-chery-tiggo-7-mi-arada-260-bin-var-hangisi-alinir.html · YouTube: https://www.youtube.com/watch?v=rV9a4zx1N_Q · Yayın: 23 Ekim 2026 · Süre: 3:49 dk
+Fiyatlar (29 Kasım 2026): Togg T10X 1.909.048 TL'den; Chery Tiggo 7 2.264.400 TL'den
+
+### Egea Cross mu Duster mı? 2026 Karşılaştırma: Arada 160 Bin Var, Hangisi Alınır?
+
+Sayfa: https://araba911.com/film/egea-cross-mu-duster-mi-2026-karsilastirma-arada-160-bin-var-hangisi.html · YouTube: https://www.youtube.com/watch?v=g1aDYduuqD0 · Yayın: 23 Ekim 2026 · Süre: 3:54 dk
+Fiyatlar (29 Kasım 2026): Dacia Duster 1.865.000 TL'den; Fiat Egea Cross 1.990.900 TL'den
+Konuşma metni (alıntı): – Bir milyon sekiz yüz doksan bin. Otomatik, dizel, Egea Cross. Stok bitmeden alacaksın, o kadar. – Hı. Üretimi biten arabayı. – Bitti diye kötü mü oldu? Yıllarca Türkiye'nin en çok satanıydı bu— – Aynı paraya yepyeni Duster var, Mert. Yepyeni. – Duster'ın otomatiği iki milyonu geçiyor ama. – Geçsin. Bakacağız. – Tamam, susun. Hakem benim, beş raund. Birinci raund: fiyat. – Egea Cross artık tek motorla satılıyor. 1.6 dizel, yüz otuz beygir, otomatik. Bir milyon sekiz yüz doksan bin. – Duster bir milyon sekiz yüz altmış beşten başlıyor. Senden ucuz. – O manuel. LPG'li olan. Otomatik Duster kaç? – Iıı... iki milyon elli. – Otomatiğe otomatik, yüz altmış bine yakın fark. Kusura bakma. – Tamam da yüz altmış bin için üretimi bitmiş bir arabaya— – Onu beşinci raunda sakla. Fiyat Mert'in. Bir sıfır. – İkinci raund: boy, bagaj. – Heh. Bak şimdi, Duster aslında daha kısa. Dört otuz dört. Egea Cross dört otuz dokuz. Ama bagaj... Duster beş yüz doksan dört litreye kadar. – Egea Cross dört yüz kırk. – Yüz elli litre, Mert. Bir valiz değil, iki valiz. Haha. – Ya tamam, bagajcı mısın sen— – Dur, bitmedi. Arkada yirmi santim diz mesafesi yazıyor. Yerden yükseklik yirmi bir santim. Egea Cross'un kataloğunda yerden yükseklik yazmıyor bile. – Ekran aynı ama. İkisinde de on inç ekran, yedi inç gösterge. – Arka koltuk da asimetrik katlanıyor Egea'da. Uzun bir şey alacaksan işe yarar. – Duster'da da üçte bir, üçte iki. Bir de YouClip diye bir şey var, kabine, bagaja askı takıyorsun. – Askı mı?…
+
+### Corolla Cross Hybrid mi, IONIQ 3 mü? Arada 1,1 Milyon Var, Hangisi Alınır?
+
+Sayfa: https://araba911.com/film/corolla-cross-hybrid-mi-ioniq-3-mu-arada-1-1-milyon-var-hangisi-alinir.html · YouTube: https://www.youtube.com/watch?v=0FRaChSdk78 · Yayın: 22 Ekim 2026 · Süre: 7:24 dk
+Fiyatlar (29 Kasım 2026): Hyundai IONIQ 3 1.799.000 TL'den
+Konuşma metni (alıntı): – Bir milyon yedi yüz doksan dokuz bin. IONIQ üç, elektrikli, İzmit'te üretiliyor. Corolla Cross hibritin en ucuzundan bir milyon yüz bin lira daha ucuz. – Ucuz, tamam. Ama benimki SUV, hibrit. Deposunu dolduruyorum, kâğıt üzerinde yedi yüz kilometre gidiyorum. Seninki kışın otoyolda iki yüz kilometreyi bile görmüyor. – Sen her ay benzinciye altı bin üç yüz lira bırakırken ben evde yedi yüz liraya şarj ediyorum Kerem. – Evinde priz varsa. Bende bir koz var, fiyat raundunda söyleyeceğim. – Söyle bakalım, ben de seninkini çürütürüm. – Tamam, tamam, durun! Hakem benim. Biri hibrit SUV, biri elektrikli. Aralarında bir milyonluk fark var ama ikisi de aynı aileye hitap ediyor. Beş raund yapacağız, skoru tutacağım, sonunda da tek bir karar vereceğim. – Karar belli, Corolla Cross. Toyota'nın hibriti boşuna efsane olmadı. – O kadar emin olma. Arkadaşlar, Toyota'nın ve Hyundai'nin resmi verilerine, Ekim fiyat listelerine baktık. Arabaları biz sürmedik, rakamları konuştuk. – Ben Mert, bugün IONIQ'çiyim. Corolla Cross güzel araba, kabul. Ama bu fiyata elektrikliye bakmamak olmaz. – Ben de Kerem, Corolla Cross'çuyum. Toyota yirmi dokuz yıldır hibrit yapıyor Mert. Fişe takmıyorsun, kendi kendini şarj ediyor. Bu araba düşünmeden kullanılır. – IONIQ üç de Avrupa için tasarlandı, İzmit'te üretiliyor. Yani benimki bir de yerli. – Yerliliği sana bırakıyorum. Ama gerisini bırakmıyorum. – Birinci raund: boy ve bagaj. Kerem, başla. – Corolla Cross dört metre kırk altı santim, yüksekliği bir metre…
+
+### Togg T10X V2 Uzun Menzil mi, KGM Torres EVX mi? 839 Litre Bagaj, Hakem Kararı (2026)
+
+Sayfa: https://araba911.com/film/togg-t10x-mi-kgm-torres-evx-mi-ayni-para-839-litre-bagaj-hakem-karari.html · YouTube: https://www.youtube.com/watch?v=-Nt3zUVryLo · Yayın: 21 Ekim 2026 · Süre: 4:36 dk
+Fiyatlar (29 Kasım 2026): Togg T10X 1.909.048 TL'den; KGM Torres EVX 2.474.830 TL'den
+Konuşma metni (alıntı): Aynı para... iki elektrikli SUV. Biri Gemlik'ten... öbürü Kore'den. Bir yanda neredeyse iki kat bagaj. Öbür yanda daha uzun menzil. Üç arkadaş. Beş raund. Tek hakem. Biri kozunu son raunda saklıyor... Ve son söz... bir şartla gelecek. – Arkadaşlar, masada aynı paraya iki elektrikli SUV var: T10X ve Torres EVX. Beş raund, skoru ben tutuyorum, sonda tek karar. Rakamlar Togg'un ve KGM'nin resmi sitelerinden, güncel fiyat listelerinden. – Ben Kerem, bugün Torres'çiyim. Kare kasa, dev bagaj. İki buçuk milyona bundan fazla araba yok. – Ben de Mert, T10X'çiyim. Gemlik'te üretiliyor, şarj ağı her ilde. Torres'i ilk duyunca SsangYong mu o dedim. – Artık adı KGM. Birinci raund: boy ve bagaj. Kerem, buyur. – Torres dört metre yetmiş bir, senin arabadan on iki santim uzun. Bagaj sekiz yüz otuz dokuz litre, koltuklar yatınca bin altı yüz altmış iki. – T10X'inki dört yüz kırk bir, tamam. Ama aks mesafesi yirmi bir santim uzun, arkada dizler rahat. – Dizler rahat da valiz nereye girecek? Bagajım neredeyse iki katı. Üstüne bin beş yüz kilo römork çekiyor. – Bir izleyicimiz yazmış, T10X baya büyük, cip sevenler onu tercih eder diye. – Cip seven kare kasaya bakar Mert. – Bu raund Kerem'in, bir sıfır. İkinci raund: menzil ve şarj. – Benim raundum. Bataryam doksan kilovatsaat, resmi menzil beş yüz yirmi üç kilometre. Hızlı şarjda yüzde yirmiden seksene yirmi altı buçuk dakika. Bir çay, bitti. – Torres'in bataryası seksen kilovatsaat. Katalogda şehir içi menzili altı yüz otuz sekiz kilometre. –…
+
+### Togg mu Tesla mı? T10X vs Model Y Kış Menzili | Erzurum'da 375 km, 340 km
+
+Sayfa: https://araba911.com/film/togg-mu-tesla-mi-t10x-vs-model-y-kis-menzili-erzurum-da-375-km-340-km.html · YouTube: https://www.youtube.com/watch?v=wR-vS09Uvrk · Yayın: 20 Ekim 2026 · Süre: 6:33 dk
+Fiyatlar (29 Kasım 2026): Togg T10X 1.909.048 TL'den; Tesla Model Y (RWD) 2.474.985 TL'den
+Konuşma metni (alıntı): Sıcaklık... eksi on yedi. Çıldır'ın buzunda bir yerli... Norveç'in karında bir Amerikalı. Biri kaba kuvvet... doksan kilovat saate yakın batarya. Öbürü zekâ... ısı pompası. Aynı para. Aynı kar. Ve soğuk... ikisinden de payını alacak. Bu kış... rakamlar konuşuyor. Togg T10X mi... Tesla Model Y mi? Her hikâye kâğıtta başlar. Togg T10X ve Tesla Model Y. İkisi de iki buçuk milyona yakın; aradaki fark altmış dört bin lira, yerlinin lehine. Togg bataryayı büyütmüş: doksan kilovat saate yakın. Tesla tüketimi küçültmüş: altmış kilovat saat kullanılabilir bataryayla, kâğıt üstünde daha uzun menzil. Beş yüz yirmi üç kilometreye karşı beş yüz otuz dört. Yüz kilometrede yirmiye yakın kilovat saate karşı on üç. Biri kaba kuvvet, öbürü zekâ. Kâğıt böyle diyor. Ama kâğıt... kışı bilmez. Soğuk, bir bataryanın en eski düşmanıdır. Hücrelerin içindeki kimya yavaşlar, direnç artar; araba daha az alır, daha az verir. Sonra kabin ısınmak ister... ve o enerji, yoldan çalınır. İki araba bu soruna iki farklı cevap vermiş. Model Y'de ısı pompası standart: dışarıdaki soğuk havadan bile ısı toplayan, aynı sıcaklık için çok daha az elektrik harcayan bir sistem. T10X'in kataloğunda ısı pompası yazmıyor; kabin, akımı doğrudan ısıya çeviren klasik yolla ısınıyor. Bu fark, kışın her kilometrede hesaba yazılır. Ocak, iki bin yirmi altı. Erzurum. Kar yağıyor, hava sıfırın altında. Altı elektrikli araba, aynı anda, aynı yolda... bataryaları bitene kadar. Bu testi biz yapmadık; bir Türk otomobil kanalı yaptı,…
+
+### Renault Boreal İncelemesi: 2,3 Milyona Alınır mı?
+
+Sayfa: https://araba911.com/film/renault-boreal-incelemesi-2-3-milyona-alinir-mi.html · YouTube: https://www.youtube.com/watch?v=5q-LMwBVJ0Q · Yayın: 20 Ekim 2026 · Süre: 3:44 dk
+Fiyatlar (29 Kasım 2026): Renault Boreal 2.379.000 TL'den
+Konuşma metni (alıntı): – İki milyon iki yüz yetmiş bin lira. Bursa'da yapılmış, dört buçuk metrelik bir SUV. – Dur dur. O kampanyalı fiyat. Listede iki milyon üç yüz seksen. – Yine de alınır bence— – Alınır mı? Bakacağız. – Tamam, durun. Hakem benim. Mert hayran, Kerem şüpheci. Beş raund, karar sonda. Birinci raund: fiyat ve donanım. – En ucuz Boreal, evolution. Adaptif hız sabitleyici standart, dur kalk fonksiyonlu. Geri görüş kamerası, önde arkada yanda park sensörü, kablosuz CarPlay. Hepsi var. – Gösterge yedi inç ama. Koltuklar manuel. Kör nokta uyarısı yok. – Kör nokta için techno'ya çıkman lazım, biliyorum— – Techno iki milyon yedi yüz altmış. Arada yarım milyon var. – Bir izleyicimiz yazmış: arada dağlar kadar fark var, kablosuz şarj, cam tavan, Harman Kardon. Doğru, ama hiçbiri en ucuzunda yok. Cam tavan bile opsiyon, yüz bin lira. – Ama soru şu: bu paraya ne alıyorsun. Kamera, sensör, adaptif hız sabitleyici. Birinci raund Mert'in. Bir sıfır. – Motor bir üç turbo, yüz kırk beş beygir. Çift kavramalı otomatik. – Sıfırdan yüze dokuz buçuk saniye. Fena değil. – Tüketim? Katalogda yüz kilometrede altı ile sekiz arası. – Hibriti var ama, dört sekiz! – Hibrit sadece iconic'te. Üç milyon dört yüz. Yani hibrit için bir milyon daha veriyorsun. – Hah. Tamam, o kısmı ben de sevmedim. – Ama hibrit şehirde yolun yüzde sekseninde elektrikle gidebiliyor, Renault öyle diyor. Fişe de takmıyorsun. – Diyor. Biz ölçmedik. Ama dört sekiz kâğıtta iyi rakam, onu kabul. – İkinci raund Kerem'in. Bir bir. Bu…
+
+### Grande Panda, EV2, IONIQ 3: 2 Milyona Alınacak Sıfır Arabalar (Ekim 2026)
+
+Sayfa: https://araba911.com/film/grande-panda-ev2-ioniq-3-2-milyona-alinacak-sifir-arabalar-ekim-2026.html · YouTube: https://www.youtube.com/watch?v=nYh72bXcWOM · Yayın: 19 Ekim 2026 · Süre: 4:08 dk
+Fiyatlar (29 Kasım 2026): Hyundai IONIQ 3 1.799.000 TL'den
+Konuşma metni (alıntı): – Bir milyon beş yüz seksen beş bin, bir milyon yedi yüz, bir milyon sekiz yüz. İki milyonun altında üç sıfır elektrikli. Grande Panda, Kia EV2, IONIQ 3. Hangisi alınır? – Dur, o rakamların hepsinin yanında küçük bir yıldız var. Biri sınırlı sayıda, birinin indirimi otuz bir Ekim'de bitiyor, birinin kampanyası da fiyatta değil, faizde. – Ben IONIQ'i alırım, karar belli. – Bende bir koz var, beşinci raunda saklıyorum. – Tamam, durun! Hakem benim. Beş raund, skoru ben tutuyorum, sonda tek karar. Birinci raund: fiyat ve kampanya. Kerem, başla. – Panda La Prima: bir milyon beş yüz seksen beş bin. Ama bu nakit fiyatı, Fiat sınırlı sayıda diyor, iki Kasım'a kadar. Krediyle alırsan yüz bin lira daha pahalı; Kia EV2 Cool: liste bir milyon yedi yüz altmış dokuz bin. Ekim'e özel yetmiş bin indirimle bir milyon altı yüz doksan dokuz. Otuz bir Ekim'de bitiyor. – IONIQ'te de kampanya var ama, otuz bir Ekim'e kadar. – Var, ama fiyatta değil. Select'in liste fiyatı da kampanyalı fiyatı da aynı: bir milyon yedi yüz doksan dokuz bin. Kampanya kredi faizinde. İki milyon doksan dokuz bin görürseniz, o uzun menzilli Trend. Bayide siz hangi rakamı duydunuz, yorumlara yazın. – İki milyonla girdik. Panda'da cepte dört yüz on beş bin kalıyor, Kia'da kampanyayla üç yüz bir bin, IONIQ'te iki yüz bir bin. Bu raund Panda'nın, bir sıfır. İkinci raund: menzil ve şarj. Mert, buyur. – Resmi menzil: IONIQ 3 yüz kırk üç kilometre, Panda üç yüz yirmi, Kia üç yüz on iki. Hızlı şarjda IONIQ ile Kia yüzde ondan…
+
+### Yeni Audi Q4 e-tron 4.832.664 TL: Bu Fiyata Alınır mı? Benzinli Q3'ten Ucuz, Ama...
+
+Sayfa: https://araba911.com/film/yeni-audi-q4-e-tron-4-832-664-tl-bu-fiyata-alinir-mi-benzinli-q3-ten.html · YouTube: https://www.youtube.com/watch?v=CUk0dhpmVcM · Yayın: 18 Ekim 2026 · Süre: 4:47 dk
+Konuşma metni (alıntı): – Dört milyon sekiz yüz otuz iki bin. Yeni Audi Q4 e-tron Türkiye'de satışa çıktı. Audi'nin buradaki en ucuz elektriklisi. – En ucuzu mu? Bu paraya iki tane T10X alıyorum Mert, üstüne on bin lira da kalıyor. – T10X'le Audi bir mi? Bu Almanya'dan geliyor, kabini bambaşka. – Almanya'da kırk yedi bin beş yüz euro. Bugünkü kurla iki milyon altı yüz bin. Bizde dört milyon sekiz yüz. Bu fiyata alınır mı? – Alınır. Bende bir koz var, fiyat raundunda söyleyeceğim. – Tamam, durun! Hakem benim. Masada tek araba, tek soru var: Audi Q4 e-tron bu fiyata alınır mı? Mert alınır diyor, Kerem alınmaz. Beş raund, skoru ben tutuyorum, sonda tek karar. – Karar belli, alınmaz. – Acele etme. Arkadaşlar, Audi'nin resmi basın bültenine ve on yedi Ekim fiyat listesine baktık. Arabayı biz sürmedik, rakamları konuştuk. – Birinci raund: tasarım ve bagaj. Mert, buyur. – Yenilenen kasada ön ızgara artık gövde renginde. Farların gündüz ışığı için dört ayrı imza var, ekrandan seçiyorsun. Bagaj beş yüz yirmi litre, koltuklar yatınca bin dört yüz doksan. Arka koltuk da öndekilerden yedi santim yüksek, çocuklar yolu görüyor. Bagaj kapağı artık her versiyonda elektrikli. – Beş yüz yirmi fena değil, kabul. Işık imzası için dört milyon vermem ama bagaj güzel. – Bu raund Mert'in, bir sıfır alınır. İkinci raund: menzil ve şarj. Kerem, buyur. – İşte burası. Bu fiyattaki Q4'ün bataryası altmış üç kilovatsaat, kullanılabilir elli dokuz. Resmi menzil dört yüz kırk kilometre. Yarı fiyatına Model Y beş yüz otuz dört,…
+
+### Egea'nın Yerine mi? Yeni Fiat Grizzly ve Grizzly Fastback: 608 Litre Bagaj, 20 Bin Euro
+
+Sayfa: https://araba911.com/film/egea-nin-yerine-mi-yeni-fiat-grizzly-ve-grizzly-fastback-608-litre.html · YouTube: https://www.youtube.com/watch?v=ZLHwkao9LJE · Yayın: 16 Ekim 2026 · Süre: 5:39 dk
+Fiyatlar (29 Kasım 2026): Fiat Fastback 1.699.000 TL'den; Fiat Grizzly 1.799.000 TL'den; Fiat Egea Sedan 1.499.900 TL'den
+Konuşma metni (alıntı): – ...yok, dinle. Benim Egea iki yüz bin kilometreyi geçti, hâlâ ilk günkü gibi. Ben o arabayı bırakmam. – Bırakacaksın Emre, bırakacaksın! Egea yolun sonunda, herkes bunu konuşuyor. Fiat'ın yeni aile arabası geldi. Adı Grizzly. Boz ayı yani! – Ayı mı? Arabaya ayı adı mı konur ya? – Selam arkadaşlar bu arada! Bugün masada yine üç kişiyiz: ben Mert, Egea'sına aşık Emre, bir de birazdan her şeye itiraz edecek olan Kerem. Konu yeni Fiat Grizzly. Egea'nın yerini doldurabilir mi, sonunda siz karar vereceksiniz. – İtiraz etmiyorum, sadece soruyorum: Fiat'tan büyük bir aile arabası mı çıkar? En son ne zamandı, hatırlayan var mı? – Kerem, daha başlamadık! – Başladık başladık. Ama önce şunu söyleyeyim arkadaşlar: biz bu arabayı sürmedik. Fiat'ın Paris fuarında açıkladığı resmi verileri ve basın fotoğraflarını inceledik, ona göre konuşuyoruz. – Paris'te ilk kez Avrupa'nın karşısına çıktı. Yüzden fazla ülkede satılacak, düşünsene. – Yüz ülke demesi kolay. Bakalım bizim ülkeye ne zaman, kaça gelecek. – Önce şu yüze bak. Kare kare, dimdik bir burun, ortada kocaman Fiat yazısı. Grande Panda'nın abisi gibi. – Tamam, bunu kabul ediyorum. Panda'nın o oyuncak havası, büyüyünce daha ciddi durmuş. – Boyu da dört metre kırk santim. Fiat ikisi de dört buçuk metrenin altında diyor. – Egea Cross'la neredeyse aynı boy yani. Dışarıdan iri görünüyor ama park ederken korkutmaz. – İçeride toplam üç buçuk metreküp yer varmış. – Metreküple konuşuyorsa Fiat, araba değil ev satıyor. – Bir dakika. Şu bakır…
+
+### Dacia Striker mı, Duster mı, Renault Boreal mı? Hangisi Alınır | Hakem Kararı Şaşırttı
+
+Sayfa: https://araba911.com/film/dacia-striker-mi-duster-mi-renault-boreal-mi-hangisi-alinir-hakem.html · YouTube: https://www.youtube.com/watch?v=288L7apI0mo · Yayın: 15 Ekim 2026 · Süre: 6:26 dk
+Fiyatlar (29 Kasım 2026): Renault Boreal 2.379.000 TL'den; Dacia Duster 1.865.000 TL'den
+Konuşma metni (alıntı): – Bak, net söylüyorum: Striker Boreal'den pahalı gelirse bu iş biter. Kimse almaz. – Kimse almaz mı? Altı yüz litre bagaj, LPG'li motor, üçünün en uzunu! Striker ikisini de geçer. – Fiyatı yok Mert, fiyatı! Duster bir milyon sekiz yüz altmış beş binden başlıyor. Boreal kampanyayla iki milyon iki yüz altmış dokuz bin. Senin Striker'ın etiketi bile yok. – Etiketi yok ama bir kozu var. Söylediğim an sen de susacaksın. – Neymiş o koz? – Sabret. Fiyat raundunda söyleyeceğim. – Durun bir dakika. Üçü de Bursa'da yapılıyor, üçü de aynı aileden. Biri ucuz, biri büyük, biri daha gelmedi bile. Beş raund yapacağız, sonunda hakem olarak tek bir araba seçeceğim. – Seçeceğin belli, Striker. – Hiç emin olma. Sonuç ikinizi de şaşırtacak. – Selam arkadaşlar! Bugün masada üç Bursa'lı var: Dacia Striker, Duster ve Renault Boreal. Ben Mert, tahmin ettiğiniz gibi Striker'cıyım. – Ben Kerem, Boreal'ciyim. Emre de bugün hakem. Baştan söyleyelim: biz bu arabaları sürmedik. Renault ve Dacia'nın resmi verilerini, bugünkü fiyat listesini ve basın fotoğraflarını inceledik. – Bir de şunu not edin: Türkiye'de Duster artık Renault logosuyla satılıyor. Avrupa'da Dacia, bizde Renault. – Striker ise Paris fuarında tanıtıldı. Türkiye fiyatı da, satış tarihi de henüz açıklanmadı. Siz de yazın bakalım: şu an hangisine yakınsınız? – Birinci raund, boy ve duruş. Striker dört metre altmış iki. Üçünün en uzunu! – Boreal dört metre elli altı, aradaki fark altı santim. Duster ise dört otuz dört, şehirde park eden için…
+
+### Yeni Hyundai Bayon 2026 İnceleme: Yeni Kasa Bayon İzmit'te, İçi Dışı 360° ve Türkiye'ye Ne Zaman?
+
+Sayfa: https://araba911.com/film/yeni-hyundai-bayon-2026-inceleme-yeni-kasa-bayon-izmit-te-ici-disi-360.html · YouTube: https://www.youtube.com/watch?v=UdUquX-1mRU · Yayın: 14 Ekim 2026 · Süre: 3:47 dk
+Konuşma metni (alıntı): – Abi bu gerçekten Bayon mu? Ben bunu Tucson'un küçük kardeşi sandım. – Selam arkadaşlar. Evet, bu yeni nesil Hyundai Bayon. Paris fuarında dünyaya tanıtıldı. – Ve İzmit'te üretilecek, değil mi? – Aynen. Avrupa'ya giden Bayonlar İzmit'ten çıkacak. Bugün önce arabanın etrafında bir tur atıyoruz, sonra içine giriyoruz. Sadece Hyundai'nin açıkladığı bilgiler. – Tam karşısındayız. Şu ince ışık şeridi baştan başa uzanıyor; farlar da projeksiyon LED. – Eski Bayon'un o yuvarlak hali tamamen gitmiş abi. – Gitmiş. Kaput yükselmiş, çamurluklar köşeli. – Şimdi yanındayız. Boyu dört metre yirmi beşe yakın, dingil mesafesi iki metre altmış. – Şu jantlar çok iddialı ama. – N Line'ın on sekiz inçlik jantı. Tavan da siyah. – Arkaya geliyoruz. Öndeki ince ışık arkada da var; ortada da harf harf Bayon yazıyor. – Bak bak, çift egzoz! – N Line'a özel; altında difüzör de var. – Renk ne var abi? – On renk, üçü mat: mavi, açık mavi ve kırmızı. – Ben mat kırmızı alırdım. Siz hangisini alırdınız? Yorumlara yazın. – Ve bir tur attık, yine tam karşısındayız. – Gelelim içeriye. Karşımızda iki tane on iki inçlik kavisli ekran; biri gösterge, biri multimedya. Bu donanıma göre değişiyor. – Ekranda YouTube açık gibi duruyor abi. – Doğru gördün. İsteğe bağlı eğlence paketiyle YouTube da var. Kablosuz CarPlay ve Android Auto, kablosuz şarj da var. – Anahtar? – Dijital anahtar. Telefonla, hatta saatle kapıyı açıp arabayı çalıştırabiliyorsun. – Tavana bak, cam tavan! – Panoramik ve açılabiliyor. Çift bölgeli…
+
+### Beklenen Dacia Striker Bu mu? Bursa'da Üretilecek, Fiyatı Ne Olmalı?
+
+Sayfa: https://araba911.com/film/beklenen-dacia-striker-bu-mu-bursa-da-uretilecek-fiyati-ne-olmali.html · YouTube: https://www.youtube.com/watch?v=qtyugGEIE78 · Yayın: 13 Ekim 2026 · Süre: 4:47 dk
+Konuşma metni (alıntı): – Beklenen Dacia bu mu? Kerem, Bursa'da yapılacak, Avrupa'da yirmi beş bin avronun altında. Bizde kaça olur? – Selam arkadaşlar. Mert'in sorusu herkesin sorusu. Karşımızda Dacia Striker; bugün Paris fuarında sahneye çıktı. – Ve dünyada sadece Türkiye'de üretilecek, onu da söyle. – Söyleyeceğim. Ama önce Dacia'nın resmi verilerini inceledik; abartı yok, sadece açıklananlar. – Önce şekline bakalım. Önden bakınca SUV, yandan bakınca station, arkadan bakınca biraz hatchback. – Ben bunu çok beğendim abi. Şu tavan çizgisi çok iyi. – Boyu dört metre altmış iki. Yani bir C sınıfı station kadar uzun. Ama yüksekliği bir buçuk metre; SUV'lardan belirgin alçak. – Yerden yüksekliği nasıl peki? Köy yoluna girer mi? – On dokuz santim, dört çekerde yirmi. Yani bir C SUV kadar. Kâğıt üstünde girer. – Farlara bak, T harfi gibi. – Dacia'nın yeni ışık imzası. İlk kez bu arabada var; dört köşede de aynı T. – Gece arkandan gelse hemen tanırsın. – Jant on yedi inçten başlıyor, on dokuza kadar çıkıyor. Yedi renk var. Ağırlık da yaklaşık bin dört yüz kilo; ama bu daha kesinleşmiş rakam değil. – Siz buna ne dersiniz, SUV mu, station mı? Yorumlara yazın, biz burada anlaşamadık. – Gelelim içeriye. Ortada on inçlik dokunmatik ekran; bu her donanımda standart. – Göstergede bir şey var ama, havada duruyor gibi. – Dacia buna LightVisio diyor. Yedi inç, yansımayla bilgiyi üç boyutlu gibi gösteriyor. Ben bunu görmeden karar vermem açıkçası. – Bir de torpidoda buz kazıyıcı varmış, doğru mu? – Doğru. Kapının…
+
+### 2 Milyona En İyi 5 Elektrikli Araba (Ekim 2026) | Kış Menzili, Şarj, Aylık Masraf
+
+Sayfa: https://araba911.com/film/2-milyona-en-iyi-5-elektrikli-araba-ekim-2026-kis-menzili-sarj-aylik.html · YouTube: https://www.youtube.com/watch?v=eJpOjZKajVg · Yayın: 11 Ekim 2026 · Süre: 7:09 dk
+
+### Togg mu BYD mi? Arada 1 Milyon TL Var… Hangisi Değer? | T10X vs Sealion 7
+
+Sayfa: https://araba911.com/film/togg-mu-byd-mi-arada-1-milyon-tl-var-hangisi-deger-t10x-vs-sealion-7.html · YouTube: https://www.youtube.com/watch?v=Lil61SXrtxE · Yayın: 11 Ekim 2026 · Süre: 4:33 dk
+Fiyatlar (29 Kasım 2026): Togg T10X 1.909.048 TL'den
+Konuşma metni (alıntı): – Selam arkadaşlar! Bugün masada bir yerli, bir de Çinli var: Togg T10X ve BYD Sealion 7. Kerem Togg'cu, Ali BYD'ci, ben de hakemim. Kavga çıkmadan başlayalım. – Kavga çıkmaz, Togg kazanır, o kadar. – Başladı yine. Sealion 7 beş yüz otuz beygir Kerem, ilk lafı ben söyledim. – Tamam, sakin. Kurallar basit: beş raund, rakamlar markaların resmi verileri, ikisini de henüz biz sürmedik. Birinci raund, tasarım. Kerem, başla. – Togg'un tasarımı Pininfarina'yla birlikte yapıldı. Önde boydan boya bir ışık bandı, ortada logo, arkada da aynı çizgi. Yolda görünce hemen Togg olduğunu anlıyorsun. – Sealion 7 de dört metre seksen üç santim, tavanı kupe gibi iniyor. Daha uzun, daha alçak, daha sportif. – Sportif ama biraz tanıdık değil mi? Bizimkinin renk isimleri bile bizden: Ayder, Gemlik, Kapadokya. – Renk ismiyle araba mı satılıyor kardeşim? – Satılıyor, sokağa bak, her köşede bir tane var! – Tasarım raundu Togg'un, bir sıfır. İkinci raund: iç mekân ve teknoloji. Ali, sende. – Sealion 7'de on beş virgül altı inçlik ekran var ve dönüyor: yatay, dikey, nasıl istersen. Önde head-up display, on iki hoparlörlü Dynaudio ses sistemi. – Bizde uçtan uca ekran var: on iki virgül üç artı yirmi dokuz, toplam kırk bir virgül üç inç. Ön yolcu kendi tarafını kullanıyor. – Ekran büyük, tamam. Bagaj kaç litre? – Dört yüz kırk bir. – Bizde beş yüz yirmi, önde de elli sekiz litrelik ön bagaj. Sizde ön bagaj? – Yok. Ama aks mesafesi iki metre seksen dokuz, arkada diz mesafesi bol. – Bizimki iki metre…
+
+### Togg T10F Ayder: 1.885.000 TL'den, Ekim'de %0 Faiz | İnceleme, Fiyat Listesi, Artıları ve Eksileri
+
+Sayfa: https://araba911.com/film/togg-t10f-ayder-1-885-000-tl-den-ekim-de-0-faiz-inceleme-fiyat-listesi.html · YouTube: https://www.youtube.com/watch?v=6A0VPQGlpzc · Yayın: 10 Ekim 2026 · Süre: 4:31 dk
+Fiyatlar (29 Kasım 2026): Togg T10F 1.884.980 TL'den
+
+### Yeni BMW i3: Türkiye'ye Kaça Gelir? | İnceleme, Artıları ve Eksileri | 912 km Menzil, 400 kW Şarj
+
+Sayfa: https://araba911.com/film/yeni-bmw-i3-turkiye-ye-kaca-gelir-inceleme-artilari-ve-eksileri-912-km.html · YouTube: https://www.youtube.com/watch?v=NH9MQ-QnaOY · Yayın: 9 Ekim 2026 · Süre: 5:49 dk
+Konuşma metni (alıntı): – Arkadaşlar herkese merhaba, hoş geldiniz. Bugün yine Mert'le beraberiz. – Selam millet! Abi elektrikli Mercedes C-Serisi videomuzun altında en çok sorulan araba bugün burada. – Evet: yeni BMW i3. Ama bu bildiğimiz o küçük şehir arabası i3 değil. Bu, elektrikli 3 Serisi; BMW'nin Neue Klasse, yani Yeni Sınıf dediği dönemin ikinci modeli. – Yani 3 Serisi'nin elektriklisi. Bu videoyu hem BMW'ciler hem Tesla'cılar izleyecek. – Bugün tasarımdan menzile, şarjdan fiyata kadar hepsini konuşacağız. Baştan söyleyeyim: aracı biz sürmedik; BMW'nin kendi görüntüleri ve resmi verileri üzerinden konuşuyoruz. – Önden başlayalım. Böbrek ızgara yine orada ama artık ince ve dikey; farlarla birleşmiş, tek parça gibi duruyor. – Abi bu çok güzel olmuş. Son yıllarda BMW'nin kocaman ızgaralarına alışmıştık, bu içimi ferahlattı. – Gece ızgaranın kenarları da ışıkla çiziliyor. Bir de eski BMW'lerin öne eğik, köpekbalığı burnu dediğimiz duruşunu geri getirmişler. – Yani hem eski hem yeni. Eski BMW sevenler de sever bence. – Yandan bak: dört metre yetmiş altı santim uzunluk, iki metre doksan santim aks mesafesi. Benzinli 3 Serisi'nden yaklaşık beş santim daha uzun bir aks mesafesi bu. – Uzun ama yine de sportif duruyor. Tavan arkaya doğru güzel iniyor. – Arkada da ince, uzun stoplar var; ortada BMW logosu. Görüntülerdeki beyaz renk Alpine White, mavi olan da lansman rengi. – Ben maviyi seçerim, net. – Gelelim içeriye. En büyük yenilik BMW Panoramic Vision: ön camın dibinde, bir kapıdan öbür kapıya…
+
+### Kia EV2 mi, Hyundai IONIQ 3 mü? Üç Arkadaş Tartışıyor | Aynı Batarya, Aynı Para, Hangisi Alınır?
+
+Sayfa: https://araba911.com/film/kia-ev2-mi-hyundai-ioniq-3-mu-uc-arkadas-tartisiyor-ayni-batarya-ayni.html · YouTube: https://www.youtube.com/watch?v=1-pGk2YUqvo · Yayın: 8 Ekim 2026 · Süre: 5:51 dk
+Fiyatlar (29 Kasım 2026): Hyundai IONIQ 3 1.799.000 TL'den
+Konuşma metni (alıntı): – ...yok ya, tamam da ben hâlâ kararsızım. İkisi de kırk iki kilovat saat batarya, ikisi de aşağı yukarı aynı para. Nasıl seçeyim ben bunu? – EV2. Bitti, kapandı. Dün bayide gördüm, kutu gibi ama bir tatlı ki... – Kutu gibi, kutu. Bak Kerem'e sorma, o da İzmit diyecek şimdi. – Mert gibi yapma bari. Adam üç haftadır Clio'ya karar veremedi, kararı yorumlara bıraktı. – Bugün karar vereceğim. Söz. – İzmit derim tabii. IONIQ 3 İzmit'te üretiliyor, yabancı markanın Türkiye'de ürettiği ilk tam elektrikli araba bu. – EV2 de Slovakya'da üretiliyor, Žilina. Ne olmuş? Avrupa arabası. – Olmuş şu: Kocaeli'de iş demek, parça demek. Bir de... şekline bak ya. Piksel farlar, arkaya doğru inen tavan, Hyundai buna Aero Hatch diyor. – Tamam, vatan millet, anladık. Sen de EV2'nin önüne bak: dikey farlar, dimdik duruş, küçük SUV gibi. Yanına park ettiğinde IONIQ çok... yumuşak kalıyor. – Yumuşak değil, aerodinamik. Sürtünme katsayısı sıfır virgül iki altı üç. Seninki sıfır virgül yirmi dokuz. – Rakam konuşmaya başladı, hazırlanın. – Dışarıdan ikisi de güzel ya, ben içine bakıyorum. Arkaya bebek koltuğu takacağım, onu söyleyeyim. – O zaman iş yarı yarıya bitti. IONIQ 3'ün aks mesafesi iki metre altmış sekiz, EV2'ninki iki metre elli altı buçuk. On iki santim. – On iki santim çok mu şimdi? – Bebek koltuğu takıp ön koltuğu geri çekebilmek demek. Bir de IONIQ'in zemini dümdüz, arkada ortaya oturan da rahat. – Hmm. Bunu dün bayide düşünmedim. – Hoop, dur dur. EV2 dört metre altı santim, IONIQ dört…
+
+### Elektrikli Mercedes C mi, BMW i3 mü? Arada 150 km Var, Hangisi Alınır?
+
+Sayfa: https://araba911.com/film/elektrikli-mercedes-c-mi-bmw-i3-mu-arada-150-km-var-hangisi-alinir.html · YouTube: https://www.youtube.com/watch?v=ej1KY0UBjg4 · Yayın: 7 Ekim 2026 · Süre: 5:37 dk
+Konuşma metni (alıntı): – Arkadaşlar herkese merhaba! Bugün çay demlendi, ortam hazır. Karşımda iki inatçı var. – İnatçı değil, haklı. Elektrikli Mercedes C-Serisi, başka soru var mı? – Haklı olan benim. Yeni BMW i3, Neue Klasse. Kerem birazdan susacak, şimdiden söyleyeyim. – Tamam, kurallar basit: beş raund. Tasarım, iç mekân, menzil ve şarj, performans, fiyat. Her raundu ben puanlıyorum, itiraz yok! – Birinci raund, tasarım. Kerem, başla. – Önüne bak Emre. Bin elli tane ışıklı nokta, ortada ışıklı yıldız. Kapıyı açınca animasyon yapıyor. Gece geldiğini kilometrelerce öteden anlıyorsun. – Yılbaşı ağacı gibi abi. Herkes anlıyor, doğru. – Kıskançlık bu, kıskançlık! – Bak i3'e: ince böbrek ızgara, dört gözlü yüz, sade ve temiz. BMW şov yapmıyor, duruşuyla konuşuyor. Sürtünme katsayısı da sıfır virgül yirmi bir. – Mercedes sıfır virgül yirmi iki. Yüzde bir fark için bu kadar havaya girme. – Bir de arkaya geç: dört tane yuvarlak, yıldız desenli stop. Hangi açıdan bakarsan bak, Mercedes olduğu belli. – Bizimkinin arkası yatay bir ışık çizgisiyle tertemiz. Zaman geçtikçe daha da güzel duracak, göreceksin. – Tasarım zevk meselesi çocuklar. Bu raund berabere. – Ama bence BMW kazandı. – Bence demiştim, itiraz yok! İkinci raund: iç mekân. Kerem? – Opsiyonel Hyperscreen: otuz dokuz virgül bir inç, ön paneli boydan boya kaplıyor. Tavanda yüz altmış iki tane ışıklı yıldız. Koltuklarda masaj var, şekerleme programı var. – Abi araba mı satıyorsun, otel mi? i3'te Panoramic Vision var: bilgiler ön camın altında…
+
+### Kia EV2 İnceleme: Artıları ve Eksileri | Türkiye Fiyatı, 448 km Menzil, Geniş İç Mekân
+
+Sayfa: https://araba911.com/film/kia-ev2-inceleme-artilari-ve-eksileri-turkiye-fiyati-448-km-menzil.html · YouTube: https://www.youtube.com/watch?v=YZscnoc2h_Y · Yayın: 6 Ekim 2026 · Süre: 4:49 dk
+
+### Hyundai IONIQ 3 İnceleme: Türkiye Fiyatı 1.799.000 TL | Artıları ve Eksileri, İzmit Üretimi | 4K
+
+Sayfa: https://araba911.com/film/hyundai-ioniq-3-inceleme-turkiye-fiyati-1-799-000-tl-artilari-ve.html · YouTube: https://www.youtube.com/watch?v=-q0ZnU-3tW4 · Yayın: 5 Ekim 2026 · Süre: 5:51 dk
+Fiyatlar (29 Kasım 2026): Hyundai IONIQ 3 1.799.000 TL'den
+Konuşma metni (alıntı): – Arkadaşlar herkese merhaba, hoş geldiniz. Bugün yanımda Mert var. – Selam millet! Abi bugün ne var, söyle bakalım. – Bugün çok konuşulacak bir araba var: yeni Hyundai IONIQ 3. – İzmit'te üretilen o mu? – Aynen o. Yabancı bir markanın Türkiye'de ürettiği ilk tam elektrikli otomobil. – Valla güzel haber. Hadi o zaman, tepeden tırnağa bakalım. – Önce sınıfını söyleyelim. B segmenti; yani Renault 5, Volkswagen'in yeni ID Polo'su ve Kia EV2 ile kapışıyor. Boyu dört metre on beş santim. – Yani şehir arabası. Park yeri derdi yok. – Aynen. Şimdi önüne bak. Şu piksel farlar IONIQ ailesinin imzası. – Abi ortadaki şu dört nokta ne? Süs mü? – Süs değil. Mors alfabesinde H harfi demek. Hyundai'nin H'si. – Ha! Bunu kimse fark etmez ama. Hoşuma gitti. – Farlar projeksiyon LED. Karşıdan gelen aracı algılayıp ışığı ona göre ayarlıyor, karşıdakinin gözünü almıyor. – Bir de yaklaşınca selam veriyormuş, doğru mu? – Doğru, küçük bir karşılama animasyonu var. Şimdi yandan bak. Tavan arka koltukların üzerinden düz gidiyor, sonra spoylere doğru birden iniyor. Buna Aero Hatch diyorlar. – Neden böyle yapmışlar abi? Arkadakinin kafası tavana değmesin diye mi? – Yok yok, aerodinamik için. Sürtünme katsayısı sıfır virgül iki altı üç. Bu boyda bir araba için çok iyi. – O rakam bana ne kazandırıyor? – Menzil. Rüzgârı ne kadar kolay yararsan, aynı bataryayla o kadar uzağa gidersin. – Jantlar da güzelmiş ama. – On altıdan on dokuz inçe kadar var. Ama bir uyarı: büyük jant menzili biraz düşürür. Açıklanan…
+
+### Yeni BMW i3 2026 İnceleme: 912 km Menzil, 469 HP, Neue Klasse Tasarım | 4K
+
+Sayfa: https://araba911.com/film/yeni-bmw-i3-2026-inceleme-912-km-menzil-469-hp-neue-klasse-tasarim-4k.html · YouTube: https://www.youtube.com/watch?v=4sB9tnIfSCY · Yayın: 4 Ekim 2026 · Süre: 5:00 dk
+Konuşma metni (alıntı): Sessiz bir sedan. Ama bu, BMW'nin son on yılda yaptığı en önemli otomobil olabilir: yeni BMW i3. Neue Klasse ailesinin ikinci üyesi. İsim tanıdık; ama eski, küçük karbon şehir aracıyla hiçbir ilgisi yok. Bu, baştan sona elektrikli bir 3 Serisi. Ve on sekiz Mart iki bin yirmi altıda dünyaya tanıtıldı. Peki BMW yıllardır neyin üzerinde çalıştı? Tasarımına, kabinine ve rakamlarına tek tek bakalım. Önce yüz. Böbrek ızgara ve farlar tek bir ışık imzasında birleşiyor; BMW buna 'dört gözlü yüz' diyor. Izgara artık hava almıyor; geceleri ince çizgiler hâlinde aydınlanıyor. Yandan bakınca klasik 3 Serisi silüeti: uzun aks mesafesi, arkaya kaymış kabin, kısa çıkıntılar. Ve belirgin şekilde dışarı taşan çamurluklar. Rakamlarla: dört metre yetmiş altı santim uzunluk, bir seksen altı genişlik, bir kırk sekiz yükseklik. Aks mesafesi iki seksen dokuz. Giden 3 Serisi'nden her yönde biraz daha büyük. Arkada, boydan boya yatay bir ışık çizgisi. Egzoz ucu aramayın; yok. Sürtünme katsayısı sıfır virgül yirmi bir: BMW'nin bugüne kadarki en aerodinamik gövdelerinden biri. Jantlar on dokuz ve yirmi inç; rüzgârı yaran, iki tonlu tasarımlar. M Sport paketiyle daha agresif tamponlar ve siyah detaylar geliyor. Bizim rengimiz Le Castellet Mavisi. Işık altında derin, parlak bir yüzey; keskin hatları en iyi gösteren renklerden biri. Toplam on bir dış renk arasından seçiliyor. Şimdi içeri. Kapılar açıldığında sizi sade, geometrik bir kabin karşılıyor. Gösterge paneli iki yana, kapı panellerine akıyor;…
