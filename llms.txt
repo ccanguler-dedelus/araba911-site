@@ -36,7 +36,6 @@ Alıntılarken: "Araba911, <sayfa adı>, <tarih>, <adres>". Sitenin tüm metni t
 ## Filmler
 
 - [Tüm filmler](https://araba911.com/filmler.html): 73 karşılaştırma ve inceleme filmi, en yeniden eskiye
-- [Koreli Usta Torres'i Lifte Kaldırdı: 1 Aylık Araba Altında Ne Var?](https://araba911.com/film/koreli-usta-torres-i-lifte-kaldirdi-1-aylik-araba-altinda-ne-var.html): 11 Aralık 2026, 12:50 dk
 - [Almanya'daki Usta Togg'u Lifte Kaldırdı: Altından Ne Çıktı? "Önü Qashqai, Arkası BMW"](https://araba911.com/film/almanya-daki-usta-togg-u-lifte-kaldirdi-altindan-ne-cikti-onu-qashqai.html): 8 Aralık 2026, 8:26 dk
 - [Almanlar En Ucuz Tesla Model Y Test Etti:534 km Otoyolda 272 km](https://araba911.com/film/almanlar-en-ucuz-tesla-model-y-test-etti-534-km-otoyolda-272-km.html): 6 Aralık 2026, 14:35 dk
 - [Togg T10X mi Kia EV3 mü? Aynı Paraya Kışın 55 Km Fark (2026)](https://araba911.com/film/togg-t10x-mi-kia-ev3-mu-ayni-paraya-kisin-55-km-fark-2026.html): 6 Aralık 2026, 8:35 dk
@@ -51,6 +50,7 @@ Alıntılarken: "Araba911, <sayfa adı>, <tarih>, <adres>". Sitenin tüm metni t
 - [Corolla Hybrid mi Togg T10F mi? 8 Soruda Sana Hangisi Uygun (2026)](https://araba911.com/film/corolla-hybrid-mi-togg-t10f-mi-8-soruda-sana-hangisi-uygun-2026.html): 29 Kasım 2026, 8:45 dk
 - [Passat B8 1.6 TDI, 1.4 TSI DSG Bozulur mu? B7, B6 Kuru ve Yağlı DSG Arızaları (2026)](https://araba911.com/film/passat-b8-1-6-tdi-1-4-tsi-dsg-bozulur-mu-b7-b6-kuru-ve-yagli-dsg.html): 29 Kasım 2026, 9:56 dk
 - [Togg Bataryası Kaç Yıl Dayanır? 200.000 km Testi ve Gerçek Veriler (2026)](https://araba911.com/film/togg-bataryasi-kac-yil-dayanir-200-000-km-testi-ve-gercek-veriler-2026.html): 28 Kasım 2026, 8:03 dk
+- [Son Egea mı, Yeni Fiat Fastback mi? (2026) Fiyat, Bagaj, Motor, Kronik Sorunlar](https://araba911.com/film/son-egea-mi-yeni-fiat-fastback-mi-2026-fiyat-bagaj-motor-kronik.html): 27 Kasım 2026, 5:52 dk
 - [Fiat Fastback 1.2 Turbo: 3 Silindirli Motora Güvenilir mi? (2026)](https://araba911.com/film/fiat-fastback-3-silindirli-motora-guvenilir-mi-fiat-fastback-in-motoru.html): 26 Kasım 2026, 9:18 dk
 - [Fiat Fastback'in İçi Gerçekten Kalitesiz mi? (2026) 1.499.000 TL, Fransız Gazeteci İnceledi](https://araba911.com/film/fiat-fastback-in-ici-gercekten-kalitesiz-mi-2026-1-499-000-tl-fransiz.html): 25 Kasım 2026, 8:25 dk
 - [Fiat Fastback mi Grizzly mi? (2026) Türkiye Fiyatı 1.499.000 TL, ÖTV Hesabı, Bagaj, Arka Koltuk](https://araba911.com/film/fiat-fastback-mi-grizzly-mi-2026-turkiye-fiyati-1-499-000-tl-otv.html): 23 Kasım 2026, 8:38 dk
