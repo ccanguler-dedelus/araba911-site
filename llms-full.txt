@@ -2,7 +2,7 @@
 
 > Araba911, Türkiye'de satılan sıfır ve ikinci el arabaları karşılaştıran bağımsız bir Türkçe YouTube kanalı ve sitesidir. Sitede markaların Türkiye fiyat listelerinden derlenen güncel anahtar teslim fiyatlar, Araba911 videolarının altındaki izleyici yorumlarından derlenen model bazında artı/eksi özetleri ve her karşılaştırma filminin sayfası (video, konuşma metni, ilgili fiyatlar) bulunur. Sponsorlu içerik yoktur; her rakamın tarihi ve kaynağı sayfada yazar.
 
-Kaynak: https://araba911.com · Bu dosyanın tarihi: 20 Aralık 2026 · Alıntı: "Araba911, <sayfa adı>, <tarih>, <adres>"
+Kaynak: https://araba911.com · Bu dosyanın tarihi: 30 Aralık 2026 · Alıntı: "Araba911, <sayfa adı>, <tarih>, <adres>"
 
 ## Sıfır araba fiyatları Aralık 2026
 
@@ -140,7 +140,7 @@ Adres: https://araba911.com/rehber/en-az-yakan-arabalar-2026.html
 
 ### Togg T10X
 
-Adres: https://araba911.com/model/togg-t10x.html · Güncelleme: 20 Aralık 2026
+Adres: https://araba911.com/model/togg-t10x.html · Güncelleme: 30 Aralık 2026
 
 - Fiyat (3 Aralık 2026): Togg T10X anahtar teslim 1.909.048 TL'den, en üst donanım 3.218.137 TL. Kampanya: 0 faiz: 4More 1,5 milyon TL 10 ay, V2 800 bin TL 6 ay (sınırlı adet)
 - İzleyici kanaati: Şartlı alınır (%70 olumlu, 857 yorumdan). Araç olarak beğeniliyor, ancak servis ağı ve yazılım sorunları çözülmeden alınması risk taşıyor.
@@ -150,12 +150,12 @@ Adres: https://araba911.com/model/togg-t10x.html · Güncelleme: 20 Aralık 2026
 - Bataryası kaç km dayanır, kronik sorunları: Togg'un resmi sitesine göre batarya garantisi 8 yıl ya da 160.000 km, aracın genel garantisi 3 yıl ya da 100.000 km. Sitede bataryanın hangi kapasitenin altına düşünce değiştirileceği yazmıyor; bunu satış sözleşmesinde sormak gerekiyor. Elimizdeki tek gerçek Togg verisi bir menzil karşılaştırması: Ankara'da aynı rotada 200.000 km'lik T10X 362 km, 40.000 km'lik T10X 371 km gitti. Fark 9 km, ama bu tek araba ve kapasite ölçümü değil. Haziran 2026'dan beri uzun menzilde LFP batarya kullanılıyor; kılavuz her 10 şarjda bir %100'e doldurmayı öneriyor. Kronik sorun için yeterli veri yok. Sahiplerden tek tek şikâyetler var: bir sahip OBC arızasında 3 ay parça beklediğini yazdı. Şikâyetvar kayıtlarında kaza sonrası serviste kalma genelde 3-8 hafta. (Kaynak: Togg sıkça sorulan sorular https://www.togg.com.tr/faq, Araba911 filmi: Togg Bataryası Kaç Yıl Dayanır? 200.000 km Testi ve Gerçek Veriler (2026) https://www.youtube.com/watch?v=Y45yUrxoC54, Araba911 filmi: Togg %9, Passat %24 Kaybetti! Sıfır Togg mu, 2. El Passat mı? (2026) https://www.youtube.com/watch?v=9uNzNxKsO5U, Araba911 filmi: Togg ile Kaza Yaptı, 274.000 TL'yi Cebinden Ödedi: Neden? (2026) https://www.youtube.com/watch?v=-0yyopoD1TM)
 - Hangi donanım alınır?: Aralık 2026 anahtar teslim fiyatları: V1 Standart Menzil 1.909.048 TL, V1 Uzun Menzil 2.219.668 TL, V2 Uzun Menzil 2.411.000 TL, V2 4More Obsidiyen 3.218.137 TL. Standart menzil WLTP'de 314 km, uzun menzil 523 km. V1 Uzun ile V2 Uzun arasında 191.332 TL var; batarya ve motor aynı. V2'de elektrikli hafızalı ön koltuklar, 360 derece kamera, ön ve arka park sensörü, suni deri döşeme standart. V1'e 50.000 TL'lik Teknoloji ve Konfor Paketi (kablosuz şarj, anahtarsız giriş, ambiyans) eklenebiliyor. Bizim değerlendirmemiz: uzun yol yapacaksanız standart menzil dar kalır, uzun menzil alın. V1 Uzun + Teknoloji ve Konfor Paketi 2.269.668 TL eder, V2'den 141 bin ucuz. 360 kamera ve elektrikli koltuk sizin için önemliyse V2 mantıklı. (Kaynak: Webtekno, Togg Aralık 2026 fiyat listesi https://webtekno.com/togg-aralik-2026-fiyat-listesi-h229819.html, Aydınlık, Togg T10X versiyon karşılaştırması (Ağustos 2026) https://www.aydinlik.com.tr/haber/togg-t10x-versiyon-karsilastirmasi-531066, Teknoblog, Togg T10X ve T10F Kasım 2026 karşılaştırma https://teknoblog.com/togg-t10x-t10f-kasim-2026-karsilastirma)
 - Rakiplerinden farkı: Aynı paraya en yakın rakip Kia EV3. T10X V2 Uzun 2.411.000 TL, EV3 Cool uzun menzil 2.450.000 TL (Kia listesi, 1 Aralık). T10X 4,60 m, EV3 4,30 m; bagaj 441 L'ye 460 L. Güç 218 HP'ye 204 HP. Katalog menzili 523 km'ye 604 km. Ocak 2026 Erzurum kış testinde eski bataryalı T10X 375 km, EV3 430 km gitti. Euro NCAP'te T10X 5 yıldız; EV3 standart donanımla 4, güvenlik paketiyle 5 yıldız. EV Database'e göre T10X uzun menzilin gerçek menzili ortalama 440 km, soğukta 375 km; %10-80 şarj 33 dakika. (Kaynak: Araba911 filmi: Togg T10X mi Kia EV3 mü? Aynı Paraya Kışın 55 Km Fark (2026) https://www.youtube.com/watch?v=v-j2p2LYTro, EV Database, TOGG T10X Long Range RWD https://ev-database.org/car/3302/TOGG-T10X-Long-Range-RWD, Togg T10X resmi sayfa https://www.togg.com.tr/t10x)
-- Filmler: Türk Arabası mı Çin Arabası mı? Togg ve Chery'yi Avrupa'da Test Edenler Ne Diyor (https://araba911.com/film/turk-arabasi-mi-cin-arabasi-mi-togg-ve-chery-yi-avrupa-da-test-edenler.html); Almanya'daki Usta Togg'u Lifte Kaldırdı: Altından Ne Çıktı? "Önü Qashqai, Arkası BMW" (https://araba911.com/film/almanya-daki-usta-togg-u-lifte-kaldirdi-altindan-ne-cikti-onu-qashqai.html); Togg T10X mi Kia EV3 mü? Aynı Paraya Kışın 55 Km Fark (2026) (https://araba911.com/film/togg-t10x-mi-kia-ev3-mu-ayni-paraya-kisin-55-km-fark-2026.html); Togg ile Kaza Yaptı, 274.000 TL'yi Cebinden Ödedi: Neden? (2026) (https://araba911.com/film/togg-ile-kaza-yapti-274-000-tl-yi-cebinden-odedi-neden-2026.html); Togg T10X mı Dacia Striker mı? Hangisi Daha Az Yakıyor, Hangisi Sana Uygun (2026) (https://araba911.com/film/togg-t10x-mi-dacia-striker-mi-hangisi-daha-az-yakiyor-hangisi-sana.html); Togg mu Tesla mı KGM Torres mi? Aynı Paraya Hangisi?  Model Y T10X EVX (https://araba911.com/film/togg-mu-tesla-mi-kgm-torres-mi-ayni-paraya-hangisi-model-y-t10x-evx.html)
+- Filmler: İngilizler Togg İçin “Bu Bir Araba Değil” Dedi: 5 Yılda Ne Oldu? (https://araba911.com/film/ingilizler-togg-icin-bu-bir-araba-degil-dedi-5-yilda-ne-oldu.html); Togg'un Bataryası ev için devrede: 2 Gün mü 2 Hafta mı? V2L (https://araba911.com/film/togg-un-bataryasi-ev-icin-devrede-2-gun-mu-2-hafta-mi-v2l.html); Togg Yanlış Bataryayı mı Aldın? LFP mi NMC mi, Elektrikli Arabada Hangisi? (https://araba911.com/film/togg-yanlis-bataryayi-mi-aldin-lfp-mi-nmc-mi-elektrikli-arabada.html); Togg OBC Arızası: Nasıl Anlaşılır, Tamiri Kaç Gün, Kaç Para? Çözüldü mü? (2026) (https://araba911.com/film/togg-obc-arizasi-nasil-anlasilir-tamiri-kac-gun-kac-para-cozuldu-mu.html); Togg bataryası Kaç Yıl Gider, Arızada Ne Olur? 2026 Bataryasının İçi: NMC mi LFP mi (https://araba911.com/film/togg-bataryasi-kac-yil-gider-arizada-ne-olur-2026-bataryasinin-ici-nmc.html); Türk Arabası mı Çin Arabası mı? Togg ve Chery'yi Avrupa'da Test Edenler Ne Diyor (https://araba911.com/film/turk-arabasi-mi-cin-arabasi-mi-togg-ve-chery-yi-avrupa-da-test-edenler.html)
 - Not: yorumlar kullanıcı görüşüdür, test sonucu değildir.
 
 ### Nissan Qashqai
 
-Adres: https://araba911.com/model/nissan-qashqai.html · Güncelleme: 20 Aralık 2026
+Adres: https://araba911.com/model/nissan-qashqai.html · Güncelleme: 30 Aralık 2026
 
 - Fiyat (4 Aralık 2026): Nissan Qashqai anahtar teslim 2.855.800 TL'den, en üst donanım 4.542.800 TL. Kampanya: Kampanyalı 2.269.000 TL'den
 - İzleyici kanaati: Alınır (%80 olumlu, 202 yorumdan). Az sayıdaki yorumun büyük kısmı güvenilirliği ve kaliteyi övüp aracı tavsiye ediyor.
@@ -167,19 +167,19 @@ Adres: https://araba911.com/model/nissan-qashqai.html · Güncelleme: 20 Aralık
 
 ### KGM Torres EVX
 
-Adres: https://araba911.com/model/kgm-torres-evx.html · Güncelleme: 20 Aralık 2026
+Adres: https://araba911.com/model/kgm-torres-evx.html · Güncelleme: 30 Aralık 2026
 
 - Fiyat (4 Aralık 2026): KGM Torres EVX anahtar teslim 2.487.520 TL'den
 - İzleyici kanaati: Şartlı alınır (%47 olumlu, 162 yorumdan). Sorunsuzluk, geniş iç ve bagaj alanı ile donanım öne çıkıyor; ancak çekiş, menzil ve satış sonrası hizmetle ilgili şikayetler göz ardı edilemeyecek kadar sık.
 - Özet: Torres EVX sahipleri araçtan genelde memnun. En çok övülen yanları arıza çıkarmaması, geniş bagajı, LFP bataryası ve fiyatına göre zengin standart donanımı. Eleştiriler ise yokuşta ve kaygan zeminde patinaj, sert süspansiyon, beklenenden düşük menzil, abartılı bulunan bagaj hacmi ve distribütörün satış sonrası tutumu üzerinde toplanıyor.
 - Beğenilenler: Kullanıcılar arıza ve yazılım sorunu yaşamadığını söylüyor; Geniş bagaj ve büyük D segment SUV gövdesi; Uzun garantili LFP batarya; Koltuk ısıtma-soğutma ve cam tavan standart; Fiyatına göre donanım ve boyut avantajı
 - Şikâyet edilenler: Yokuşta ve arazide patinaj, önden çekişin yetersizliği; Sert süspansiyon ve yol tutuş şikayetleri; Yüksek tüketim, beklenenden düşük menzil; Bagaj hacmi ve ısı pompası bilgileri yanıltıcı bulunuyor; Distribütör ve servis tutumu, çarpışma testi verisi olmaması
-- Filmler: Yeni Torres koreli inceleme Neler Değişti KGM 1 Ayda Düzeltti! Makyajlı Torres Alınır mı? (https://araba911.com/film/yeni-torres-koreli-inceleme-neler-degisti-kgm-1-ayda-duzeltti-makyajli.html); Togg mu Tesla mı KGM Torres mi? Aynı Paraya Hangisi?  Model Y T10X EVX (https://araba911.com/film/togg-mu-tesla-mi-kgm-torres-mi-ayni-paraya-hangisi-model-y-t10x-evx.html); Togg T10X mi KGM Torres EVX mi? Aynı Para: 839 Litre Bagaj mı, Arkadan İtiş mi? (2026) (https://araba911.com/film/togg-t10x-mi-kgm-torres-evx-mi-ayni-para-839-litre-bagaj-mi-arkadan.html); IONIQ 3 mü Torres EVX mi? 2,4 Milyona Elektrikli SUV, Aradaki Fark 125 Bin (2026) (https://araba911.com/film/ioniq-3-mu-torres-evx-mi-2-4-milyona-elektrikli-suv-aradaki-fark-125.html); KGM Torres EVX mi, Tesla Model Y mi? Almanlar Test Etti: Arada 155 Lira (2026) (https://araba911.com/film/kgm-torres-evx-mi-tesla-model-y-mi-almanlar-test-etti-arada-155-lira.html); Togg T10X V2 Uzun Menzil mi, KGM Torres EVX mi? 839 Litre Bagaj, Hakem Kararı (2026) (https://araba911.com/film/togg-t10x-mi-kgm-torres-evx-mi-ayni-para-839-litre-bagaj-hakem-karari.html)
+- Filmler: Elektrikli Torres mi Benzinli Torres mi? Arada 655 Bin TL Var (https://araba911.com/film/elektrikli-torres-mi-benzinli-torres-mi-arada-655-bin-tl-var.html); Yeni Torres koreli inceleme Neler Değişti KGM 1 Ayda Düzeltti! Makyajlı Torres Alınır mı? (https://araba911.com/film/yeni-torres-koreli-inceleme-neler-degisti-kgm-1-ayda-duzeltti-makyajli.html); Togg mu Tesla mı KGM Torres mi? Aynı Paraya Hangisi?  Model Y T10X EVX (https://araba911.com/film/togg-mu-tesla-mi-kgm-torres-mi-ayni-paraya-hangisi-model-y-t10x-evx.html); Togg T10X mi KGM Torres EVX mi? Aynı Para: 839 Litre Bagaj mı, Arkadan İtiş mi? (2026) (https://araba911.com/film/togg-t10x-mi-kgm-torres-evx-mi-ayni-para-839-litre-bagaj-mi-arkadan.html); IONIQ 3 mü Torres EVX mi? 2,4 Milyona Elektrikli SUV, Aradaki Fark 125 Bin (2026) (https://araba911.com/film/ioniq-3-mu-torres-evx-mi-2-4-milyona-elektrikli-suv-aradaki-fark-125.html); KGM Torres EVX mi, Tesla Model Y mi? Almanlar Test Etti: Arada 155 Lira (2026) (https://araba911.com/film/kgm-torres-evx-mi-tesla-model-y-mi-almanlar-test-etti-arada-155-lira.html)
 - Not: yorumlar kullanıcı görüşüdür, test sonucu değildir.
 
 ### BMW 3 Serisi / i3
 
-Adres: https://araba911.com/model/bmw-3-serisi-i3.html · Güncelleme: 20 Aralık 2026
+Adres: https://araba911.com/model/bmw-3-serisi-i3.html · Güncelleme: 30 Aralık 2026
 
 - İzleyici kanaati: Şartlı alınır (%35 olumlu, 161 yorumdan). Menzil ve marka güveni beğeniliyor, ancak sıfır araçta fiyat ve donanım, ikinci elde ise bakım masrafı alım kararını şarta bağlıyor.
 - Özet: Yeni i3, uzun menzili ve verimliliği nedeniyle ilgi görüyor. İzleyiciler fiyat ve vergi yüksekliğinden, dokunmatik klima kontrollerinden ve koltuk havalandırma ile cam tavan gibi eksik donanımlardan şikâyet ediyor. İkinci el 3 Serisi için ise öne çıkan endişe yüksek bakım ve servis masrafı.
@@ -190,7 +190,7 @@ Adres: https://araba911.com/model/bmw-3-serisi-i3.html · Güncelleme: 20 Aralı
 
 ### Renault / Dacia Duster
 
-Adres: https://araba911.com/model/dacia-duster.html · Güncelleme: 20 Aralık 2026
+Adres: https://araba911.com/model/dacia-duster.html · Güncelleme: 30 Aralık 2026
 
 - Fiyat (2 Aralık 2026): Dacia Duster anahtar teslim 1.865.000 TL'den, en üst donanım 2.920.000 TL
 - İzleyici kanaati: Şartlı alınır (%55 olumlu, 145 yorumdan). Kullanıcılar sağlamlık ve yakıttan memnun, ancak araç bayi indirimiyle ve doğru motor-paket seçimiyle mantıklı bulunuyor.
@@ -205,7 +205,7 @@ Adres: https://araba911.com/model/dacia-duster.html · Güncelleme: 20 Aralık 2
 
 ### Fiat Fastback
 
-Adres: https://araba911.com/model/fiat-fastback.html · Güncelleme: 20 Aralık 2026
+Adres: https://araba911.com/model/fiat-fastback.html · Güncelleme: 30 Aralık 2026
 
 - Fiyat (4 Aralık 2026): Fiat Fastback anahtar teslim 1.699.000 TL'den, en üst donanım 2.099.000 TL. Kampanya: Lansman: 200 bin TL indirim, 1.499.000 TL'den
 - İzleyici kanaati: Alınmaz (%22 olumlu, 95 yorumdan). Motorun güvenilirliği ve iç mekân kalitesiyle ilgili kaygılar, uygun fiyatın sağladığı avantajın önüne geçiyor.
@@ -220,7 +220,7 @@ Adres: https://araba911.com/model/fiat-fastback.html · Güncelleme: 20 Aralık 
 
 ### Hyundai IONIQ 3
 
-Adres: https://araba911.com/model/hyundai-ioniq-3.html · Güncelleme: 20 Aralık 2026
+Adres: https://araba911.com/model/hyundai-ioniq-3.html · Güncelleme: 30 Aralık 2026
 
 - Fiyat (4 Aralık 2026): Hyundai IONIQ 3 anahtar teslim 1.799.000 TL'den, en üst donanım 3.220.000 TL
 - İzleyici kanaati: Şartlı alınır (%25 olumlu, 80 yorumdan). Araç beğeniliyor ama çoğu izleyici fiyat EV2 ile aynı ya da daha düşük olmadıkça almayı düşünmüyor.
@@ -232,7 +232,7 @@ Adres: https://araba911.com/model/hyundai-ioniq-3.html · Güncelleme: 20 Aralı
 
 ### Renault Boreal
 
-Adres: https://araba911.com/model/renault-boreal.html · Güncelleme: 20 Aralık 2026
+Adres: https://araba911.com/model/renault-boreal.html · Güncelleme: 30 Aralık 2026
 
 - Fiyat (2 Aralık 2026): Renault Boreal anahtar teslim 2.379.000 TL'den, en üst donanım 3.399.000 TL. Kampanya: Kampanyalı 2.269.000 TL'den
 - İzleyici kanaati: Şartlı alınır (%40 olumlu, 77 yorumdan). Üst paketi ve fiyatı rakiplere yakın olursa mantıklı bulunuyor, ancak fiyatı ve alt paketlerin işçiliği çekince yaratıyor.
@@ -247,7 +247,7 @@ Adres: https://araba911.com/model/renault-boreal.html · Güncelleme: 20 Aralık
 
 ### Dacia Striker
 
-Adres: https://araba911.com/model/dacia-striker.html · Güncelleme: 20 Aralık 2026
+Adres: https://araba911.com/model/dacia-striker.html · Güncelleme: 30 Aralık 2026
 
 - Fiyat (4 Aralık 2026): Dacia Striker anahtar teslim 2.199.000 TL'den, en üst donanım 2.449.000 TL. Kampanya: Lansman fiyatı 1.999.000 TL'den (ilk 1.000 alıcı, 11 Aralık'a kadar)
 - İzleyici kanaati: Şartlı alınır (%35 olumlu, 76 yorumdan). Araç beğeniliyor ama satın alma kararı büyük ölçüde fiyatın 2 milyon TL'nin altında kalmasına bağlanıyor.
@@ -259,19 +259,19 @@ Adres: https://araba911.com/model/dacia-striker.html · Güncelleme: 20 Aralık 
 
 ### Tesla Model Y
 
-Adres: https://araba911.com/model/tesla-model-y.html · Güncelleme: 20 Aralık 2026
+Adres: https://araba911.com/model/tesla-model-y.html · Güncelleme: 30 Aralık 2026
 
 - Fiyat (7 Aralık 2026): Tesla Model Y (RWD) anahtar teslim 3.229.332 TL'den, en üst donanım 4.966.500 TL
 - İzleyici kanaati: Şartlı alınır (%60 olumlu, 67 yorumdan). Yazılım, verimlilik ve ikinci el değeri güçlü, ama fiyatına göre donanım ve malzeme kalitesi tartışmalı.
 - Özet: İzleyiciler Tesla Model Y'nin yazılımını, verimliliğini ve kışın bile tatmin edici menzilini öne çıkarıyor. Sahipleri de genel olarak memnun. Buna karşılık standart sürüm donanımına göre pahalı bulunuyor, iç malzeme kalitesi zayıf görülüyor ve yağmur sensörü ile otopilot zaman zaman şikâyet konusu oluyor. Türkiye'ye az araç gelmesi ve uzun teslim süresi de satın almayı zorlaştırıyor.
 - Beğenilenler: Rakiplerinden önde yazılım ve uzaktan erişim; Yüksek verimlilik ve kışın da yeterli menzil; Doğru menzil tahmini yapan navigasyon ve şarj planlama; Yüksek ikinci el değeri; Sahiplerinin memnun kaldığı konfor ve teknoloji
 - Şikâyet edilenler: Standart sürüm donanımına göre pahalı; İç malzeme kalitesi zayıf, açık renk döşemeler soyulabiliyor; Yağmur sensörü ve otopilotta tutarsızlık; Fiziksel tuş yok, her şey dokunmatik ekranda; Türkiye'ye az araç geliyor, teslim süresi uzun
-- Filmler: Tesla Model Y'nin Altında Ne Var? Batarya Açıldı (https://araba911.com/film/tesla-model-y-nin-altinda-ne-var-batarya-acildi.html); Almanlar En Ucuz Tesla Model Y Test Etti:534 km Otoyolda 272 km (https://araba911.com/film/almanlar-en-ucuz-tesla-model-y-test-etti-534-km-otoyolda-272-km.html); Togg mu Tesla mı KGM Torres mi? Aynı Paraya Hangisi?  Model Y T10X EVX (https://araba911.com/film/togg-mu-tesla-mi-kgm-torres-mi-ayni-paraya-hangisi-model-y-t10x-evx.html); KGM Torres EVX mi, Tesla Model Y mi? Almanlar Test Etti: Arada 155 Lira (2026) (https://araba911.com/film/kgm-torres-evx-mi-tesla-model-y-mi-almanlar-test-etti-arada-155-lira.html); Almanlar Togg T10X mi, Tesla Model Y mi? Arada 64 Bin Var, Hangisi Alınır? (https://araba911.com/film/almanlar-togg-t10x-mi-tesla-model-y-mi-arada-64-bin-var-hangisi-alinir.html); Togg mu Tesla mı? T10X vs Model Y Kış Menzili | Erzurum'da 375 km, 340 km (https://araba911.com/film/togg-mu-tesla-mi-t10x-vs-model-y-kis-menzili-erzurum-da-375-km-340-km.html)
+- Filmler: Kazalı Tesla'yı Topladı: Asıl sorun Neydi ? (https://araba911.com/film/kazali-tesla-yi-topladi-asil-sorun-neydi.html); Tesla Model Y Evi Kaç Gün Aydınlatır ? V2L (https://araba911.com/film/tesla-model-y-evi-kac-gun-aydinlatir-v2l.html); Tesla Model Y'nin Altında Ne Var? Batarya Açıldı (https://araba911.com/film/tesla-model-y-nin-altinda-ne-var-batarya-acildi.html); Almanlar En Ucuz Tesla Model Y Test Etti:534 km Otoyolda 272 km (https://araba911.com/film/almanlar-en-ucuz-tesla-model-y-test-etti-534-km-otoyolda-272-km.html); Togg mu Tesla mı KGM Torres mi? Aynı Paraya Hangisi?  Model Y T10X EVX (https://araba911.com/film/togg-mu-tesla-mi-kgm-torres-mi-ayni-paraya-hangisi-model-y-t10x-evx.html); KGM Torres EVX mi, Tesla Model Y mi? Almanlar Test Etti: Arada 155 Lira (2026) (https://araba911.com/film/kgm-torres-evx-mi-tesla-model-y-mi-almanlar-test-etti-arada-155-lira.html)
 - Not: yorumlar kullanıcı görüşüdür, test sonucu değildir.
 
 ### Mercedes C-Serisi / CLA
 
-Adres: https://araba911.com/model/mercedes-c-serisi-cla.html · Güncelleme: 20 Aralık 2026
+Adres: https://araba911.com/model/mercedes-c-serisi-cla.html · Güncelleme: 30 Aralık 2026
 
 - İzleyici kanaati: Şartlı alınır (%66 olumlu, 60 yorumdan). Kalite, konfor ve menzil beğeniliyor ama yüksek fiyat birçok izleyiciyi Togg ya da GLC gibi seçeneklere yöneltiyor.
 - Özet: Yorumların büyük kısmı Togg karşılaştırması ve marka tartışmasına ayrılmış. Mercedes hakkında görüş bildirenler kaliteyi, konforu, mühendislik birikimini ve iç tasarımı öne çıkarıyor; CLA'nın menzili ve aerodinamiği de övülüyor. En sık eleştiri yüksek fiyat; videodaki yazılım hatası ve cam tavanın olmaması da anılıyor.
@@ -282,7 +282,7 @@ Adres: https://araba911.com/model/mercedes-c-serisi-cla.html · Güncelleme: 20 
 
 ### Toyota Corolla
 
-Adres: https://araba911.com/model/toyota-corolla.html · Güncelleme: 20 Aralık 2026
+Adres: https://araba911.com/model/toyota-corolla.html · Güncelleme: 30 Aralık 2026
 
 - Fiyat (1 Aralık 2026): Toyota Corolla anahtar teslim 2.554.000 TL'den, en üst donanım 3.306.000 TL. Kampanya: Aralık kampanyası 1.973.500 TL'den
 - Fiyat (1 Aralık 2026): Toyota Corolla Hybrid anahtar teslim 2.976.000 TL'den, en üst donanım 3.305.000 TL. Kampanya: Aralık kampanyası 2.548.000 TL'den (Dream X-Pack)
@@ -293,12 +293,12 @@ Adres: https://araba911.com/model/toyota-corolla.html · Güncelleme: 20 Aralık
 - Motoru kaç km dayanır, kronik sorunları: Almanya'nın TÜV-Report 2027'sinde Corolla'nın Avrupa'daki önceki adı Auris, 12-13 yaşta %21,3 ciddi kusur oranıyla bu yaş grubunda 9. oldu; yaş ortalaması %26,8. Toyota 10-11 yaş marka sıralamasında %18,7 ile ikinci. Ama ADAC'ın 2026 arıza istatistiği Corolla'yı kısmen sık yolda kalanlar arasında sayıyor. Ana sebep 12V akü; Toyota Şubat 2026'dan beri Corolla'da daha büyük akü kullanıyor. Türkiye'de iki motor var: 1.5 benzinli 3 silindir 125 HP ve 1.8 hibrit 140 HP. Garanti ON programıyla yetkili serviste yıllık bakımı yapılan araçlarda garanti 10 yıl ya da 160.000 km'ye kadar yıllık uzatılıyor. (Kaynak: TÜV SÜD, TÜV-Report 2027 https://www.tuvsud.com/de-de/publikationen/tuev-report/maengelzwerge-und-fehlerriesen, Araba911 filmi: TÜV 2027: 2. Elde Uzak Durun! En Sorunsuz 8 Araba https://www.youtube.com/watch?v=Tha0K3Ln-PA, auto motor und sport, ADAC Pannenstatistik 2026: Toyota https://www.auto-motor-und-sport.de/verkehr/adac-pannenstatistik-2026-warum-ausgerechnet-toyota-schlecht-abschneidet/, Toyota Corolla teknik ve donanım özellikleri https://www.toyota.com.tr/content/dam/toyota/nmsc/turkey/cars/e-brosur/corolla/Corolla-Teknik-ve-Donanim-Ozellikleri.pdf, Toyota Satış Sonrası Hizmetler Rehberi (Garanti ON) https://www.toyota.com.tr/content/dam/toyota/nmsc/turkey/satış-sonrası-hizmetler/ssh-kitapçığı/Toyota_SatışSonrasıHizmetlerRehberi_2024.pdf)
 - Hangi donanım alınır?: Aralık 2026 (liste / kampanyalı): 1.5 benzinli Vision Plus 2.554.000 / 1.973.500, Dream 2.762.000 / 2.158.500, Dream X-Pack 2.913.500 / 2.283.500, Flame X-Pack 3.134.500 / 2.296.500, Passion X-Pack 3.306.000 / 2.388.000 TL. Hybrid Dream 2.976.000 (kampanya yok), Dream X-Pack 3.061.000 / 2.548.000, Flame X-Pack 3.305.000 / 2.566.500 TL. Katalog: Dream çift bölgeli otomatik klima, kablosuz şarj, 12,3 inç gösterge ekliyor. X-Pack 10,5 inç ekran, sunroof, anahtarsız giriş; Flame LED ön far, 17 inç jant, karartılmış cam ekliyor. Bizim değerlendirmemiz: kampanyalı fiyatlarla Flame X-Pack, Dream X-Pack'ten benzinlide 13.000, hibritte 18.500 TL pahalı; ikisinde de Flame mantıklı. Hibritte kampanyasız Dream'i almayın, X-Pack kampanyayla daha ucuz. (Kaynak: Webtekno, Toyota Aralık 2026 fiyat listesi https://webtekno.com/toyota-aralik-2026-fiyat-listesi-h229723.html, Toyota Corolla teknik ve donanım özellikleri https://www.toyota.com.tr/content/dam/toyota/nmsc/turkey/cars/e-brosur/corolla/Corolla-Teknik-ve-Donanim-Ozellikleri.pdf)
 - Rakiplerinden farkı: Corolla Hybrid ile Togg T10F: Corolla Hybrid Dream X-Pack kampanyalı 2.548.000 TL, T10F V2 Uzun 2.370.930 TL. Corolla 140 HP, WLTP 4,5-4,7 L; T10F 218 HP, elektrikli. Corolla 4,63 m ve 471 L bagaj; T10F 4,83 m ve 505 L. Corolla yaklaşık 800 kg hafif, deposu 5 dakikada doluyor. 1.5 benzinli Corolla ile Egea Sedan: Corolla Vision Plus otomatik kampanyalı 1.973.500 TL, Egea Lounge DCT kampanyalı 1.990.900 TL. Corolla 125 HP benzinli, Egea 130 HP dizel; bagaj 471 L'ye 520 L. (Kaynak: Araba911 filmi: Corolla Hybrid mi Togg T10F mi? 8 Soruda Sana Hangisi Uygun (2026) https://www.youtube.com/watch?v=p-XQTiPydYo, Toyota Corolla teknik ve donanım özellikleri https://www.toyota.com.tr/content/dam/toyota/nmsc/turkey/cars/e-brosur/corolla/Corolla-Teknik-ve-Donanim-Ozellikleri.pdf, Webtekno, Toyota Aralık 2026 fiyat listesi https://webtekno.com/toyota-aralik-2026-fiyat-listesi-h229723.html, Webtekno, Togg Aralık 2026 fiyat listesi https://webtekno.com/togg-aralik-2026-fiyat-listesi-h229819.html, Webtekno, Fiat Aralık 2026 fiyat listesi https://webtekno.com/fiat-aralik-2026-fiyat-listesi-h229858.html)
-- Filmler: Corolla Hybrid mi Togg T10F mi? 8 Soruda Sana Hangisi Uygun (2026) (https://araba911.com/film/corolla-hybrid-mi-togg-t10f-mi-8-soruda-sana-hangisi-uygun-2026.html); TÜV 2027: 2. Elde Uzak Durun! Clio, Megane, Sandero | En Sorunsuz 8 Araba: Corolla, i20, Golf (https://araba911.com/film/tuv-2027-2-elde-uzak-durun-clio-megane-sandero-en-sorunsuz-8-araba.html); ÖTV İndirimi Teklifi Geçerse Corolla 603 Bin, Egea 442 Bin Ucuzlar! Kimler Alabilir? (2026) (https://araba911.com/film/otv-indirimi-teklifi-gecerse-corolla-603-bin-egea-442-bin-ucuzlar.html); Megane 124 Bin Ucuz Ama Manuel! Otomatikte Corolla 234 Bin Ucuz: Hangisi Alınır? (2026) (https://araba911.com/film/megane-124-bin-ucuz-ama-manuel-otomatikte-corolla-234-bin-ucuz-hangisi.html); Toyota Corolla 2026 Türk mü Amerikan mı? Motor, Donanım Farkları ve ABD Yorumları (https://araba911.com/film/toyota-corolla-2026-turk-mu-amerikan-mi-motor-donanim-farklari-ve-abd.html)
+- Filmler: Kazalı Corolla Hybrid'i Aldı, Söktü: İçinden Ne Çıktı? (https://araba911.com/film/kazali-corolla-hybrid-i-aldi-soktu-icinden-ne-cikti.html); Corolla Hybrid mi Togg T10F mi? 8 Soruda Sana Hangisi Uygun (2026) (https://araba911.com/film/corolla-hybrid-mi-togg-t10f-mi-8-soruda-sana-hangisi-uygun-2026.html); TÜV 2027: 2. Elde Uzak Durun! Clio, Megane, Sandero | En Sorunsuz 8 Araba: Corolla, i20, Golf (https://araba911.com/film/tuv-2027-2-elde-uzak-durun-clio-megane-sandero-en-sorunsuz-8-araba.html); ÖTV İndirimi Teklifi Geçerse Corolla 603 Bin, Egea 442 Bin Ucuzlar! Kimler Alabilir? (2026) (https://araba911.com/film/otv-indirimi-teklifi-gecerse-corolla-603-bin-egea-442-bin-ucuzlar.html); Megane 124 Bin Ucuz Ama Manuel! Otomatikte Corolla 234 Bin Ucuz: Hangisi Alınır? (2026) (https://araba911.com/film/megane-124-bin-ucuz-ama-manuel-otomatikte-corolla-234-bin-ucuz-hangisi.html); Toyota Corolla 2026 Türk mü Amerikan mı? Motor, Donanım Farkları ve ABD Yorumları (https://araba911.com/film/toyota-corolla-2026-turk-mu-amerikan-mi-motor-donanim-farklari-ve-abd.html)
 - Not: yorumlar kullanıcı görüşüdür, test sonucu değildir.
 
 ### Togg T10F
 
-Adres: https://araba911.com/model/togg-t10f.html · Güncelleme: 20 Aralık 2026
+Adres: https://araba911.com/model/togg-t10f.html · Güncelleme: 30 Aralık 2026
 
 - Fiyat (3 Aralık 2026): Togg T10F anahtar teslim 1.884.980 TL'den, en üst donanım 3.217.937 TL. Kampanya: 0 faiz: 4More 1,5 milyon TL 10 ay, V2 1 milyon TL 6 ay (sınırlı adet)
 - İzleyici kanaati: Şartlı alınır (%45 olumlu, 38 yorumdan). Araç genel olarak kaliteli ve güzel bulunuyor, ama CarPlay eksikliği, şarj hızı, servis ve fiyat konusundaki çekinceler alım kararını koşullu hale getiriyor.
@@ -313,7 +313,7 @@ Adres: https://araba911.com/model/togg-t10f.html · Güncelleme: 20 Aralık 2026
 
 ### Kia EV2
 
-Adres: https://araba911.com/model/kia-ev2.html · Güncelleme: 20 Aralık 2026
+Adres: https://araba911.com/model/kia-ev2.html · Güncelleme: 30 Aralık 2026
 
 - Fiyat (7 Aralık 2026): Kia EV2 anahtar teslim 1.819.000 TL'den, en üst donanım 2.199.000 TL. Kampanya: Kampanyalı 1.749.000 TL'den
 - İzleyici kanaati: Alınır (%68 olumlu, 38 yorumdan). Yorum yapanların çoğu fiyat ve donanım dengesi yüzünden EV2'yi seçiyor, bir kısmı kaporayı vermiş ya da aracı almış.
@@ -325,7 +325,7 @@ Adres: https://araba911.com/model/kia-ev2.html · Güncelleme: 20 Aralık 2026
 
 ### Jaecoo 7
 
-Adres: https://araba911.com/model/jaecoo-7.html · Güncelleme: 20 Aralık 2026
+Adres: https://araba911.com/model/jaecoo-7.html · Güncelleme: 30 Aralık 2026
 
 - Fiyat (4 Aralık 2026): Jaecoo 7 anahtar teslim 2.350.000 TL'den, en üst donanım 2.900.000 TL
 - İzleyici kanaati: Alınmaz (%15 olumlu, 34 yorumdan). Görüş bildirenlerin büyük çoğunluğu yüksek yakıt maliyeti, abartılı bulunan menzil ve uzun vadeli dayanıklılık kaygısı nedeniyle araca mesafeli.
@@ -337,7 +337,7 @@ Adres: https://araba911.com/model/jaecoo-7.html · Güncelleme: 20 Aralık 2026
 
 ### Fiat Grizzly
 
-Adres: https://araba911.com/model/fiat-grizzly-fastback.html · Güncelleme: 20 Aralık 2026
+Adres: https://araba911.com/model/fiat-grizzly-fastback.html · Güncelleme: 30 Aralık 2026
 
 - Fiyat (4 Aralık 2026): Fiat Grizzly anahtar teslim 1.799.000 TL'den, en üst donanım 2.199.000 TL. Kampanya: Lansman: 200 bin TL indirim, 1.599.000 TL'den
 - İzleyici kanaati: Alınmaz (%15 olumlu, 33 yorumdan). Yorumcuların çoğunu motor, iç kalite ve fiyat caydırıyor; ancak fiyat belirgin şekilde düşük olursa satabileceği düşünülüyor.
@@ -349,7 +349,7 @@ Adres: https://araba911.com/model/fiat-grizzly-fastback.html · Güncelleme: 20 
 
 ### Fiat Egea Cross
 
-Adres: https://araba911.com/model/fiat-egea.html · Güncelleme: 20 Aralık 2026
+Adres: https://araba911.com/model/fiat-egea.html · Güncelleme: 30 Aralık 2026
 
 - Fiyat (4 Aralık 2026): Fiat Egea Sedan anahtar teslim 1.499.900 TL'den, en üst donanım 2.090.900 TL. Kampanya: Lounge DCT kampanyalı 1.990.900 TL
 - Fiyat (4 Aralık 2026): Fiat Egea Cross anahtar teslim 1.990.900 TL'den, en üst donanım 2.099.900 TL. Kampanya: Kampanyalı 1.890.900 TL'den
@@ -365,7 +365,7 @@ Adres: https://araba911.com/model/fiat-egea.html · Güncelleme: 20 Aralık 2026
 
 ### Kia Sportage
 
-Adres: https://araba911.com/model/kia-sportage.html · Güncelleme: 20 Aralık 2026
+Adres: https://araba911.com/model/kia-sportage.html · Güncelleme: 30 Aralık 2026
 
 - Fiyat (7 Aralık 2026): Kia Sportage anahtar teslim 2.249.000 TL'den, en üst donanım 3.500.000 TL. Kampanya: Kampanyalı 2.139.000 TL'den
 - İzleyici kanaati: Şartlı alınır (%30 olumlu, 27 yorumdan). Giriş paketi zayıf ve pahalı bulunuyor, üst paket ya da hibrit tercih edilirse alınabilir görülüyor.
@@ -377,135 +377,192 @@ Adres: https://araba911.com/model/kia-sportage.html · Güncelleme: 20 Aralık 2
 
 ### Hyundai Tucson
 
-Adres: https://araba911.com/model/hyundai-tucson.html · Güncelleme: 20 Aralık 2026
+Adres: https://araba911.com/model/hyundai-tucson.html · Güncelleme: 30 Aralık 2026
 
 - Fiyat (4 Aralık 2026): Hyundai Tucson anahtar teslim 2.552.935 TL'den, en üst donanım 3.770.000 TL. Kampanya: Kampanyalı 2.349.000 TL'den
 - Filmler: Kia Sportage mı Hyundai Tucson mu? Kampanyayla Fark 110 Bine İndi: Aynı Paraya Hangisi? (2026) (https://araba911.com/film/kia-sportage-mi-hyundai-tucson-mu-kampanyayla-fark-110-bine-indi-ayni.html)
 
 ### Kia EV3
 
-Adres: https://araba911.com/model/kia-ev3.html · Güncelleme: 20 Aralık 2026
+Adres: https://araba911.com/model/kia-ev3.html · Güncelleme: 30 Aralık 2026
 
 - Fiyat (7 Aralık 2026): Kia EV3 (Long Range) anahtar teslim 2.450.000 TL'den, en üst donanım 3.790.000 TL
 - Filmler: Togg T10X mi Kia EV3 mü? Aynı Paraya Kışın 55 Km Fark (2026) (https://araba911.com/film/togg-t10x-mi-kia-ev3-mu-ayni-paraya-kisin-55-km-fark-2026.html); Kia EV3 Long Range Kışın 300 Km! Kâğıtta 600, 2,45 Milyona Alınır mı? 3 Ülke Test Etti (2026) (https://araba911.com/film/kia-ev3-alinir-mi-3-ulke-test-etti-almanya-polonya-belcika-yorumlari.html)
 
 ### Kia Seltos
 
-Adres: https://araba911.com/model/kia-seltos.html · Güncelleme: 20 Aralık 2026
+Adres: https://araba911.com/model/kia-seltos.html · Güncelleme: 30 Aralık 2026
 
 - Fiyat (7 Aralık 2026): Kia Seltos anahtar teslim 2.549.000 TL'den, en üst donanım 3.399.000 TL. Kampanya: 300 bin TL indirim, kampanyalı 2.249.000 TL'den
 - Filmler: Kia Seltos mu Sportage mı? Polonya Testi: Aynı Cool Pakette Arada 401 Bin Var (https://araba911.com/film/kia-seltos-mu-sportage-mi-polonya-testi-ayni-cool-pakette-arada-401.html)
 
 ### Renault Clio
 
-Adres: https://araba911.com/model/renault-clio.html · Güncelleme: 20 Aralık 2026
+Adres: https://araba911.com/model/renault-clio.html · Güncelleme: 30 Aralık 2026
 
 - Fiyat (2 Aralık 2026): Renault Clio anahtar teslim 1.830.000 TL'den, en üst donanım 2.035.000 TL
 - Filmler: TÜV 2027: 2. Elde Uzak Durun! Clio, Megane, Sandero | En Sorunsuz 8 Araba: Corolla, i20, Golf (https://araba911.com/film/tuv-2027-2-elde-uzak-durun-clio-megane-sandero-en-sorunsuz-8-araba.html); Benzinli Clio mu, Elektrikli Grande Panda mı? 2 Milyona Hangisi? (https://araba911.com/film/benzinli-clio-mu-elektrikli-grande-panda-mi-2-milyona-hangisi.html)
 
 ### Renault Megane Sedan
 
-Adres: https://araba911.com/model/renault-megane-sedan.html · Güncelleme: 20 Aralık 2026
+Adres: https://araba911.com/model/renault-megane-sedan.html · Güncelleme: 30 Aralık 2026
 
 - Fiyat (2 Aralık 2026): Renault Megane Sedan anahtar teslim 1.841.000 TL'den, en üst donanım 2.699.000 TL
 - Filmler: TÜV 2027: 2. Elde Uzak Durun! Clio, Megane, Sandero | En Sorunsuz 8 Araba: Corolla, i20, Golf (https://araba911.com/film/tuv-2027-2-elde-uzak-durun-clio-megane-sandero-en-sorunsuz-8-araba.html); Megane 124 Bin Ucuz Ama Manuel! Otomatikte Corolla 234 Bin Ucuz: Hangisi Alınır? (2026) (https://araba911.com/film/megane-124-bin-ucuz-ama-manuel-otomatikte-corolla-234-bin-ucuz-hangisi.html)
 
 ### Volkswagen Passat
 
-Adres: https://araba911.com/model/volkswagen-passat.html · Güncelleme: 20 Aralık 2026
+Adres: https://araba911.com/model/volkswagen-passat.html · Güncelleme: 30 Aralık 2026
 
 - Fiyat (7 Aralık 2026): Volkswagen Passat anahtar teslim 4.010.100 TL'den, en üst donanım 7.805.100 TL
 - Filmler: Passat B8 1.6 TDI, 1.4 TSI DSG Bozulur mu? B7, B6 Kuru ve Yağlı DSG Arızaları (2026) (https://araba911.com/film/passat-b8-1-6-tdi-1-4-tsi-dsg-bozulur-mu-b7-b6-kuru-ve-yagli-dsg.html); Togg %9, Passat %24 Kaybetti! Sıfır Togg mu, 2. El Passat mı? 3 Yılda 512 Bin Fark (2026) (https://araba911.com/film/togg-9-passat-24-kaybetti-sifir-togg-mu-2-el-passat-mi-3-yilda-512-bin.html)
 
 ### Volkswagen T-Roc
 
-Adres: https://araba911.com/model/volkswagen-t-roc.html · Güncelleme: 20 Aralık 2026
+Adres: https://araba911.com/model/volkswagen-t-roc.html · Güncelleme: 30 Aralık 2026
 
 - Fiyat (7 Aralık 2026): Volkswagen T-Roc anahtar teslim 2.916.100 TL'den, en üst donanım 3.620.100 TL
 - Filmler: VW T-Roc Yıl Bitmeden Alınır mı? Aralık Kampanyası ve Gerçek Tüketim (2026) (https://araba911.com/film/vw-t-roc-yil-bitmeden-alinir-mi-aralik-kampanyasi-ve-gercek-tuketim.html); Dacia Striker mı, Fiat Grizzly mi, VW T-Roc mu? Hangisini Almak Mantıklı (2026) (https://araba911.com/film/dacia-striker-mi-fiat-grizzly-mi-vw-t-roc-mu-hangisini-almak-mantikli.html)
 
 ### Toyota Yaris Cross
 
-Adres: https://araba911.com/model/toyota-yaris-cross.html · Güncelleme: 20 Aralık 2026
+Adres: https://araba911.com/model/toyota-yaris-cross.html · Güncelleme: 30 Aralık 2026
 
 - Fiyat (1 Aralık 2026): Toyota Yaris Cross Hybrid anahtar teslim 2.935.000 TL'den, en üst donanım 3.646.000 TL. Kampanya: Aralık kampanyası 2.545.000 TL'den
 - Filmler: Kamiq 1,96 Milyon, Yaris Cross 2,55! Aynı Paraya Hangisi? Kamiq mi Taigo mu Yaris Cross mu (2026) (https://araba911.com/film/kamiq-1-96-milyon-yaris-cross-2-55-ayni-paraya-hangisi-kamiq-mi-taigo.html)
 
 ### Toyota C-HR
 
-Adres: https://araba911.com/model/toyota-c-hr.html · Güncelleme: 20 Aralık 2026
+Adres: https://araba911.com/model/toyota-c-hr.html · Güncelleme: 30 Aralık 2026
 
 - Fiyat (1 Aralık 2026): Toyota C-HR Hybrid anahtar teslim 2.867.000 TL'den, en üst donanım 3.658.000 TL. Kampanya: Aralık kampanyası 2.290.000 TL'den
 
 ### Toyota Corolla Cross
 
-Adres: https://araba911.com/model/toyota-corolla-cross.html · Güncelleme: 20 Aralık 2026
+Adres: https://araba911.com/model/toyota-corolla-cross.html · Güncelleme: 30 Aralık 2026
 
 - Filmler: Corolla Cross Hybrid mi, IONIQ 3 mü? Arada 1,1 Milyon Var, Hangisi Alınır? (https://araba911.com/film/corolla-cross-hybrid-mi-ioniq-3-mu-arada-1-1-milyon-var-hangisi-alinir.html)
 
 ### Toyota GR Yaris / VW Golf R
 
-Adres: https://araba911.com/model/toyota-gr-yaris-vw-golf-r.html · Güncelleme: 20 Aralık 2026
+Adres: https://araba911.com/model/toyota-gr-yaris-vw-golf-r.html · Güncelleme: 30 Aralık 2026
 
 - Filmler: GR Yaris mi Golf R mı? 1,5 Milyon Fark, Aynı Adam İkisini de Test Etti (2026) (https://araba911.com/film/gr-yaris-mi-golf-r-mi-1-5-milyon-fark-ayni-adam-ikisini-de-test-etti.html)
 
 ### Chery Tiggo 7
 
-Adres: https://araba911.com/model/chery-tiggo-7.html · Güncelleme: 20 Aralık 2026
+Adres: https://araba911.com/model/chery-tiggo-7.html · Güncelleme: 30 Aralık 2026
 
 - Fiyat (4 Aralık 2026): Chery Tiggo 7 anahtar teslim 2.180.000 TL'den, en üst donanım 2.720.000 TL. Kampanya: Kampanyalı 1.999.900 TL'den (31 Aralık'a kadar, 200 araçla sınırlı)
 - Filmler: Togg T10X mi, Chery Tiggo 7 mi? Arada 260 Bin Var, Hangisi Alınır? (https://araba911.com/film/togg-t10x-mi-chery-tiggo-7-mi-arada-260-bin-var-hangisi-alinir.html)
 
 ### Omoda 5
 
-Adres: https://araba911.com/model/omoda-5.html · Güncelleme: 20 Aralık 2026
+Adres: https://araba911.com/model/omoda-5.html · Güncelleme: 30 Aralık 2026
 
 - Fiyat (4 Aralık 2026): Omoda 5 anahtar teslim 2.015.000 TL'den
 
 ### BYD Sealion 7
 
-Adres: https://araba911.com/model/byd-sealion-7.html · Güncelleme: 20 Aralık 2026
+Adres: https://araba911.com/model/byd-sealion-7.html · Güncelleme: 30 Aralık 2026
 
 - Filmler: Togg mu BYD mi? Arada 1 Milyon TL Var… Hangisi Değer? | T10X vs Sealion 7 (https://araba911.com/film/togg-mu-byd-mi-arada-1-milyon-tl-var-hangisi-deger-t10x-vs-sealion-7.html)
 
 ### Volvo EX30
 
-Adres: https://araba911.com/model/volvo-ex30.html · Güncelleme: 20 Aralık 2026
+Adres: https://araba911.com/model/volvo-ex30.html · Güncelleme: 30 Aralık 2026
 
 - Filmler: Volvo EX30 mi Togg T10X mi? Hangisi Daha Sağlam? 2026 (https://araba911.com/film/volvo-ex30-mi-togg-t10x-mi-hangisi-daha-saglam-2026.html); Volvo EX30 vs Mini Countryman vs Skoda Elroq 2026: Hangisi Alınır? Fiyat, Menzil, 10 Soru (https://araba911.com/film/volvo-ex30-vs-mini-countryman-vs-skoda-elroq-2026-hangisi-alinir-fiyat.html)
 
 ### Skoda Kamiq
 
-Adres: https://araba911.com/model/skoda-kamiq.html · Güncelleme: 20 Aralık 2026
+Adres: https://araba911.com/model/skoda-kamiq.html · Güncelleme: 30 Aralık 2026
 
 - Filmler: Kamiq 1,96 Milyon, Yaris Cross 2,55! Aynı Paraya Hangisi? Kamiq mi Taigo mu Yaris Cross mu (2026) (https://araba911.com/film/kamiq-1-96-milyon-yaris-cross-2-55-ayni-paraya-hangisi-kamiq-mi-taigo.html)
 
 ### Hyundai Bayon
 
-Adres: https://araba911.com/model/hyundai-bayon.html · Güncelleme: 20 Aralık 2026
+Adres: https://araba911.com/model/hyundai-bayon.html · Güncelleme: 30 Aralık 2026
 
 - Fiyat (4 Aralık 2026): Hyundai Bayon anahtar teslim 1.672.000 TL'den, en üst donanım 2.212.000 TL. Kampanya: Kampanyalı 1.645.000 TL'den (31 Aralık'a kadar)
 - Filmler: Yeni Hyundai Bayon 2026 İnceleme: Yeni Kasa Bayon İzmit'te, İçi Dışı 360° ve Türkiye'ye Ne Zaman? (https://araba911.com/film/yeni-hyundai-bayon-2026-inceleme-yeni-kasa-bayon-izmit-te-ici-disi-360.html)
 
 ### Porsche 911 Turbo S
 
-Adres: https://araba911.com/model/porsche-911-turbo-s.html · Güncelleme: 20 Aralık 2026
+Adres: https://araba911.com/model/porsche-911-turbo-s.html · Güncelleme: 30 Aralık 2026
 
 - Filmler: Porsche 911 Turbo S 2026: 711 Beygir, 0-100 2,5 Saniye! Nürburgring'de 7:03 (İnceleme) (https://araba911.com/film/porsche-911-turbo-s-2026-711-beygir-0-100-2-5-saniye-nurburgring-de-7.html)
 
 ### Audi Q4 e-tron
 
-Adres: https://araba911.com/model/audi-q4-e-tron.html · Güncelleme: 20 Aralık 2026
+Adres: https://araba911.com/model/audi-q4-e-tron.html · Güncelleme: 30 Aralık 2026
 
 - Filmler: Yeni Audi Q4 e-tron 4.832.664 TL: Bu Fiyata Alınır mı? Benzinli Q3'ten Ucuz, Ama... (https://araba911.com/film/yeni-audi-q4-e-tron-4-832-664-tl-bu-fiyata-alinir-mi-benzinli-q3-ten.html)
 
 ### Fiat Grande Panda
 
-Adres: https://araba911.com/model/fiat-grande-panda.html · Güncelleme: 20 Aralık 2026
+Adres: https://araba911.com/model/fiat-grande-panda.html · Güncelleme: 30 Aralık 2026
 
 - Filmler: Benzinli Clio mu, Elektrikli Grande Panda mı? 2 Milyona Hangisi? (https://araba911.com/film/benzinli-clio-mu-elektrikli-grande-panda-mi-2-milyona-hangisi.html); Grande Panda, EV2, IONIQ 3: 2 Milyona Alınacak Sıfır Arabalar (Ekim 2026) (https://araba911.com/film/grande-panda-ev2-ioniq-3-2-milyona-alinacak-sifir-arabalar-ekim-2026.html)
 
 ## Filmler
+
+### Kazalı Tesla'yı Topladı: Asıl sorun Neydi ?
+
+Sayfa: https://araba911.com/film/kazali-tesla-yi-topladi-asil-sorun-neydi.html · YouTube: https://www.youtube.com/watch?v=5-wHqSWFjp8 · Yayın: 29 Aralık 2026 · Süre: 20:09 dk
+Fiyatlar: Tesla Model Y (RWD) 3.229.332 TL'den (7 Aralık 2026)
+
+### İngilizler Togg İçin “Bu Bir Araba Değil” Dedi: 5 Yılda Ne Oldu?
+
+Sayfa: https://araba911.com/film/ingilizler-togg-icin-bu-bir-araba-degil-dedi-5-yilda-ne-oldu.html · YouTube: https://www.youtube.com/watch?v=BO8OZ2hNnfw · Yayın: 28 Aralık 2026 · Süre: 10:53 dk
+Fiyatlar: Togg T10X 1.909.048 TL'den (3 Aralık 2026)
+
+### Tesla Model Y Evi Kaç Gün Aydınlatır ? V2L
+
+Sayfa: https://araba911.com/film/tesla-model-y-evi-kac-gun-aydinlatir-v2l.html · YouTube: https://www.youtube.com/watch?v=rjkj7VaRZHY · Yayın: 27 Aralık 2026 · Süre: 8:34 dk
+Fiyatlar: Tesla Model Y (RWD) 3.229.332 TL'den (7 Aralık 2026)
+
+### Kazalı Corolla Hybrid'i Aldı, Söktü: İçinden Ne Çıktı?
+
+Sayfa: https://araba911.com/film/kazali-corolla-hybrid-i-aldi-soktu-icinden-ne-cikti.html · YouTube: https://www.youtube.com/watch?v=Evb20upoc1s · Yayın: 26 Aralık 2026 · Süre: 8:37 dk
+Fiyatlar: Toyota Corolla Hybrid 2.976.000 TL'den (1 Aralık 2026)
+
+### Togg'un Bataryası ev için devrede: 2 Gün mü 2 Hafta mı? V2L
+
+Sayfa: https://araba911.com/film/togg-un-bataryasi-ev-icin-devrede-2-gun-mu-2-hafta-mi-v2l.html · YouTube: https://www.youtube.com/watch?v=agL9asTL_9Q · Yayın: 25 Aralık 2026 · Süre: 8:10 dk
+Fiyatlar: Togg T10X 1.909.048 TL'den (3 Aralık 2026)
+
+### Togg Yanlış Bataryayı mı Aldın? LFP mi NMC mi, Elektrikli Arabada Hangisi?
+
+Sayfa: https://araba911.com/film/togg-yanlis-bataryayi-mi-aldin-lfp-mi-nmc-mi-elektrikli-arabada.html · YouTube: https://www.youtube.com/watch?v=qsCGERBUCDw · Yayın: 24 Aralık 2026 · Süre: 11:01 dk
+Fiyatlar: Togg T10X 1.909.048 TL'den (3 Aralık 2026)
+
+### Arabayı %100 Şarj Etmek Bataryayı Bozar mı? Alman Uzman Grafikle Gösterdi
+
+Sayfa: https://araba911.com/film/arabayi-100-sarj-etmek-bataryayi-bozar-mi-alman-uzman-grafikle.html · YouTube: https://www.youtube.com/watch?v=hA7j4Ja92cw · Yayın: 23 Aralık 2026 · Süre: 9:03 dk
+
+### Togg OBC Arızası: Nasıl Anlaşılır, Tamiri Kaç Gün, Kaç Para? Çözüldü mü? (2026)
+
+Sayfa: https://araba911.com/film/togg-obc-arizasi-nasil-anlasilir-tamiri-kac-gun-kac-para-cozuldu-mu.html · YouTube: https://www.youtube.com/watch?v=GXSZrwslMT4 · Yayın: 23 Aralık 2026 · Süre: 8:50 dk
+Fiyatlar: Togg T10X 1.909.048 TL'den (3 Aralık 2026)
+
+### Elektrikli Torres mi Benzinli Torres mi? Arada 655 Bin TL Var
+
+Sayfa: https://araba911.com/film/elektrikli-torres-mi-benzinli-torres-mi-arada-655-bin-tl-var.html · YouTube: https://www.youtube.com/watch?v=Wr2nRaGTgB0 · Yayın: 22 Aralık 2026 · Süre: 13:56 dk
+Fiyatlar: KGM Torres EVX 2.487.520 TL'den (4 Aralık 2026)
+
+### Togg bataryası Kaç Yıl Gider, Arızada Ne Olur? 2026 Bataryasının İçi: NMC mi LFP mi
+
+Sayfa: https://araba911.com/film/togg-bataryasi-kac-yil-gider-arizada-ne-olur-2026-bataryasinin-ici-nmc.html · YouTube: https://www.youtube.com/watch?v=ylB-gy3Tjms · Yayın: 21 Aralık 2026 · Süre: 9:30 dk
+Fiyatlar: Togg T10X 1.909.048 TL'den (3 Aralık 2026)
+
+### Benzinli mi Elektrikli mi? 100 km: 487 TL'ye Karşı 84 TL. Hesaptaki Tuzak (Alman Uzman Hesapladı)
+
+Sayfa: https://araba911.com/film/benzinli-mi-elektrikli-mi-100-km-487-tl-ye-karsi-84-tl-hesaptaki-tuzak.html · YouTube: https://www.youtube.com/watch?v=o3IFdnf4vOs · Yayın: 21 Aralık 2026 · Süre: 15:16 dk
+
+### Multijet mi, PureTech mi, dCi mi? Ustalar Söktü, Biri Daha İyi
+
+Sayfa: https://araba911.com/film/multijet-mi-puretech-mi-dci-mi-ustalar-soktu-biri-daha-iyi.html · YouTube: https://www.youtube.com/watch?v=sF8EiM5CLFY · Yayın: 20 Aralık 2026 · Süre: 16:40 dk
 
 ### Elektrikli Araba Benzinliden Çok mu Yanar? 3 Ülkenin Resmî Yangın Kayıtları
 
@@ -647,6 +704,10 @@ Fiyatlar: Renault Megane Sedan 1.841.000 TL'den (2 Aralık 2026); Renault Clio 1
 
 Sayfa: https://araba911.com/film/togg-4more-kagitta-468-km-alman-testinde-319-15-elektrikli-arabanin.html · YouTube: https://www.youtube.com/watch?v=4RS1YdhL2Cs · Yayın: 22 Kasım 2026 · Süre: 4:35 dk
 Fiyatlar: Togg T10X 1.909.048 TL'den (3 Aralık 2026)
+
+### GTA 6 Tempesta in Real Life: Which Car Is It? (Game vs Real)
+
+Sayfa: https://araba911.com/film/gta-6-tempesta-in-real-life-which-car-is-it-game-vs-real.html · YouTube: https://www.youtube.com/watch?v=a_JADNAxFWs · Yayın: 21 Kasım 2026 · Süre: 4:40 dk
 
 ### Kia Sportage mı Hyundai Tucson mu? Kampanyayla Fark 110 Bine İndi: Aynı Paraya Hangisi? (2026)
 

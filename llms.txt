@@ -2,7 +2,7 @@
 
 > Araba911, Türkiye'de satılan sıfır ve ikinci el arabaları karşılaştıran bağımsız bir Türkçe YouTube kanalı ve sitesidir. Sitede markaların Türkiye fiyat listelerinden derlenen güncel anahtar teslim fiyatlar, Araba911 videolarının altındaki izleyici yorumlarından derlenen model bazında artı/eksi özetleri ve her karşılaştırma filminin sayfası (video, konuşma metni, ilgili fiyatlar) bulunur. Sponsorlu içerik yoktur; her rakamın tarihi ve kaynağı sayfada yazar.
 
-Dil: Türkçe. Ülke: Türkiye. Para birimi: TL. Fiyat listesi tarihi: 7 Aralık 2026. Bu dosyanın tarihi: 20 Aralık 2026.
+Dil: Türkçe. Ülke: Türkiye. Para birimi: TL. Fiyat listesi tarihi: 7 Aralık 2026. Bu dosyanın tarihi: 30 Aralık 2026.
 Alıntılarken: "Araba911, <sayfa adı>, <tarih>, <adres>". Sitenin tüm metni tek dosyada: https://araba911.com/llms-full.txt
 
 ## Fiyatlar
@@ -64,7 +64,19 @@ Alıntılarken: "Araba911, <sayfa adı>, <tarih>, <adres>". Sitenin tüm metni t
 
 ## Filmler
 
-- [Tüm filmler](https://araba911.com/filmler.html): 84 karşılaştırma ve inceleme filmi, en yeniden eskiye
+- [Tüm filmler](https://araba911.com/filmler.html): 97 karşılaştırma ve inceleme filmi, en yeniden eskiye
+- [Kazalı Tesla'yı Topladı: Asıl sorun Neydi ?](https://araba911.com/film/kazali-tesla-yi-topladi-asil-sorun-neydi.html): 29 Aralık 2026, 20:09 dk
+- [İngilizler Togg İçin “Bu Bir Araba Değil” Dedi: 5 Yılda Ne Oldu?](https://araba911.com/film/ingilizler-togg-icin-bu-bir-araba-degil-dedi-5-yilda-ne-oldu.html): 28 Aralık 2026, 10:53 dk
+- [Tesla Model Y Evi Kaç Gün Aydınlatır ? V2L](https://araba911.com/film/tesla-model-y-evi-kac-gun-aydinlatir-v2l.html): 27 Aralık 2026, 8:34 dk
+- [Kazalı Corolla Hybrid'i Aldı, Söktü: İçinden Ne Çıktı?](https://araba911.com/film/kazali-corolla-hybrid-i-aldi-soktu-icinden-ne-cikti.html): 26 Aralık 2026, 8:37 dk
+- [Togg'un Bataryası ev için devrede: 2 Gün mü 2 Hafta mı? V2L](https://araba911.com/film/togg-un-bataryasi-ev-icin-devrede-2-gun-mu-2-hafta-mi-v2l.html): 25 Aralık 2026, 8:10 dk
+- [Togg Yanlış Bataryayı mı Aldın? LFP mi NMC mi, Elektrikli Arabada Hangisi?](https://araba911.com/film/togg-yanlis-bataryayi-mi-aldin-lfp-mi-nmc-mi-elektrikli-arabada.html): 24 Aralık 2026, 11:01 dk
+- [Arabayı %100 Şarj Etmek Bataryayı Bozar mı? Alman Uzman Grafikle Gösterdi](https://araba911.com/film/arabayi-100-sarj-etmek-bataryayi-bozar-mi-alman-uzman-grafikle.html): 23 Aralık 2026, 9:03 dk
+- [Togg OBC Arızası: Nasıl Anlaşılır, Tamiri Kaç Gün, Kaç Para? Çözüldü mü? (2026)](https://araba911.com/film/togg-obc-arizasi-nasil-anlasilir-tamiri-kac-gun-kac-para-cozuldu-mu.html): 23 Aralık 2026, 8:50 dk
+- [Elektrikli Torres mi Benzinli Torres mi? Arada 655 Bin TL Var](https://araba911.com/film/elektrikli-torres-mi-benzinli-torres-mi-arada-655-bin-tl-var.html): 22 Aralık 2026, 13:56 dk
+- [Togg bataryası Kaç Yıl Gider, Arızada Ne Olur? 2026 Bataryasının İçi: NMC mi LFP mi](https://araba911.com/film/togg-bataryasi-kac-yil-gider-arizada-ne-olur-2026-bataryasinin-ici-nmc.html): 21 Aralık 2026, 9:30 dk
+- [Benzinli mi Elektrikli mi? 100 km: 487 TL'ye Karşı 84 TL. Hesaptaki Tuzak (Alman Uzman Hesapladı)](https://araba911.com/film/benzinli-mi-elektrikli-mi-100-km-487-tl-ye-karsi-84-tl-hesaptaki-tuzak.html): 21 Aralık 2026, 15:16 dk
+- [Multijet mi, PureTech mi, dCi mi? Ustalar Söktü, Biri Daha İyi](https://araba911.com/film/multijet-mi-puretech-mi-dci-mi-ustalar-soktu-biri-daha-iyi.html): 20 Aralık 2026, 16:40 dk
 - [Elektrikli Araba Benzinliden Çok mu Yanar? 3 Ülkenin Resmî Yangın Kayıtları](https://araba911.com/film/elektrikli-araba-benzinliden-cok-mu-yanar-3-ulkenin-resmi-yangin.html): 20 Aralık 2026, 13:51 dk
 - [Elektrikli araba bataryası ne kadar dayanır? Kimsenin duymak istemediği şey](https://araba911.com/film/elektrikli-araba-bataryasi-ne-kadar-dayanir-kimsenin-duymak-istemedigi.html): 18 Aralık 2026, 16:03 dk
 - [Elektrikli Arabayı %80'de Kesmek Boşuna mı? Alman batarya uzmanı Batarya Kaç Yıl Dayanır?](https://araba911.com/film/elektrikli-arabayi-80-de-kesmek-bosuna-mi-alman-batarya-uzmani-batarya.html): 17 Aralık 2026, 14:13 dk
@@ -94,6 +106,7 @@ Alıntılarken: "Araba911, <sayfa adı>, <tarih>, <adres>". Sitenin tüm metni t
 - [Fiat Fastback mi Grizzly mi? (2026) Türkiye Fiyatı 1.499.000 TL, ÖTV Hesabı, Bagaj, Arka Koltuk](https://araba911.com/film/fiat-fastback-mi-grizzly-mi-2026-turkiye-fiyati-1-499-000-tl-otv.html): 23 Kasım 2026, 8:38 dk
 - [TÜV 2027: 2. Elde Uzak Durun! Clio, Megane, Sandero | En Sorunsuz 8 Araba: Corolla, i20, Golf](https://araba911.com/film/tuv-2027-2-elde-uzak-durun-clio-megane-sandero-en-sorunsuz-8-araba.html): 23 Kasım 2026, 5:03 dk
 - [Togg 4More Kâğıtta 468 Km, Alman Testinde 319! 15 Elektrikli Arabanın Menzil Testinde Neden Yok?](https://araba911.com/film/togg-4more-kagitta-468-km-alman-testinde-319-15-elektrikli-arabanin.html): 22 Kasım 2026, 4:35 dk
+- [GTA 6 Tempesta in Real Life: Which Car Is It? (Game vs Real)](https://araba911.com/film/gta-6-tempesta-in-real-life-which-car-is-it-game-vs-real.html): 21 Kasım 2026, 4:40 dk
 - [Kia Sportage mı Hyundai Tucson mu? Kampanyayla Fark 110 Bine İndi: Aynı Paraya Hangisi? (2026)](https://araba911.com/film/kia-sportage-mi-hyundai-tucson-mu-kampanyayla-fark-110-bine-indi-ayni.html): 21 Kasım 2026, 4:45 dk, konuşma metni sayfada
 - [GR Yaris mi Golf R mı? 1,5 Milyon Fark, Aynı Adam İkisini de Test Etti (2026)](https://araba911.com/film/gr-yaris-mi-golf-r-mi-1-5-milyon-fark-ayni-adam-ikisini-de-test-etti.html): 20 Kasım 2026, 5:53 dk
 - [Elektrikli Mercedes C 6,36 Milyon TL: 762 km Gerçek mi? Artıları ve Eksileri (2026)](https://araba911.com/film/elektrikli-mercedes-c-6-36-milyon-tl-762-km-gercek-mi-artilari-ve.html): 19 Kasım 2026, 7:29 dk
