@@ -64,7 +64,7 @@ Alıntılarken: "Araba911, <sayfa adı>, <tarih>, <adres>". Sitenin tüm metni t
 
 ## Filmler
 
-- [Tüm filmler](https://araba911.com/filmler.html): 97 karşılaştırma ve inceleme filmi, en yeniden eskiye
+- [Tüm filmler](https://araba911.com/filmler.html): 96 karşılaştırma ve inceleme filmi, en yeniden eskiye
 - [Kazalı Tesla'yı Topladı: Asıl sorun Neydi ?](https://araba911.com/film/kazali-tesla-yi-topladi-asil-sorun-neydi.html): 29 Aralık 2026, 20:09 dk
 - [İngilizler Togg İçin “Bu Bir Araba Değil” Dedi: 5 Yılda Ne Oldu?](https://araba911.com/film/ingilizler-togg-icin-bu-bir-araba-degil-dedi-5-yilda-ne-oldu.html): 28 Aralık 2026, 10:53 dk
 - [Tesla Model Y Evi Kaç Gün Aydınlatır ? V2L](https://araba911.com/film/tesla-model-y-evi-kac-gun-aydinlatir-v2l.html): 27 Aralık 2026, 8:34 dk
@@ -106,7 +106,6 @@ Alıntılarken: "Araba911, <sayfa adı>, <tarih>, <adres>". Sitenin tüm metni t
 - [Fiat Fastback mi Grizzly mi? (2026) Türkiye Fiyatı 1.499.000 TL, ÖTV Hesabı, Bagaj, Arka Koltuk](https://araba911.com/film/fiat-fastback-mi-grizzly-mi-2026-turkiye-fiyati-1-499-000-tl-otv.html): 23 Kasım 2026, 8:38 dk
 - [TÜV 2027: 2. Elde Uzak Durun! Clio, Megane, Sandero | En Sorunsuz 8 Araba: Corolla, i20, Golf](https://araba911.com/film/tuv-2027-2-elde-uzak-durun-clio-megane-sandero-en-sorunsuz-8-araba.html): 23 Kasım 2026, 5:03 dk
 - [Togg 4More Kâğıtta 468 Km, Alman Testinde 319! 15 Elektrikli Arabanın Menzil Testinde Neden Yok?](https://araba911.com/film/togg-4more-kagitta-468-km-alman-testinde-319-15-elektrikli-arabanin.html): 22 Kasım 2026, 4:35 dk
-- [GTA 6 Tempesta in Real Life: Which Car Is It? (Game vs Real)](https://araba911.com/film/gta-6-tempesta-in-real-life-which-car-is-it-game-vs-real.html): 21 Kasım 2026, 4:40 dk
 - [Kia Sportage mı Hyundai Tucson mu? Kampanyayla Fark 110 Bine İndi: Aynı Paraya Hangisi? (2026)](https://araba911.com/film/kia-sportage-mi-hyundai-tucson-mu-kampanyayla-fark-110-bine-indi-ayni.html): 21 Kasım 2026, 4:45 dk, konuşma metni sayfada
 - [GR Yaris mi Golf R mı? 1,5 Milyon Fark, Aynı Adam İkisini de Test Etti (2026)](https://araba911.com/film/gr-yaris-mi-golf-r-mi-1-5-milyon-fark-ayni-adam-ikisini-de-test-etti.html): 20 Kasım 2026, 5:53 dk
 - [Elektrikli Mercedes C 6,36 Milyon TL: 762 km Gerçek mi? Artıları ve Eksileri (2026)](https://araba911.com/film/elektrikli-mercedes-c-6-36-milyon-tl-762-km-gercek-mi-artilari-ve.html): 19 Kasım 2026, 7:29 dk
